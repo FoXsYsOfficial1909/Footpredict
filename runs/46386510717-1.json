@@ -1,0 +1,64 @@
+{
+  "schemaVersion": 1,
+  "protocol": "nightly-fixed-settings-1",
+  "status": "success",
+  "asOf": "2026-11-30",
+  "generatedAt": "2026-11-30T09:00:53.586348+00:00",
+  "trainingCutoffExclusive": "2026-11-29",
+  "latestTrainingMatch": "2026-11-28",
+  "trainingMatches": 4294,
+  "poissonTrainingMatches": 1124,
+  "modelVersion": "ensemble-candidate-2026-11-30-8d8d6e0ab8c7",
+  "modelSha256": "cbded5e3a72746b29d3ae01acf6d3c2b9cb3409997386fe92fbd97f06fbc4737",
+  "dataSha256": "053d515f026f011cad74a5f3dc8681a47c72f76ed857238a38e6cb4c768667f8",
+  "settingsSha256": "bdc6f29f3ab8db55cbdcd861fee4cd280103b18c5dcf231a96575decff8b96cd",
+  "codeSha256": "934eeebbabd2b60effb47d65859b1b2adbb16fcfa2c036730ec51cc21390ed37",
+  "evaluation": {
+    "kind": "rolling_historical_procedure",
+    "requestedMatches": 120,
+    "targets": 124,
+    "commonMatches": 113,
+    "excludedFromAll": 11,
+    "from": "2026-05-24",
+    "to": "2026-11-28",
+    "metrics": {
+      "candidate": {
+        "n": 113,
+        "brier": 0.6341945654536307,
+        "logloss": 1.0544110790412324,
+        "accuracy": 0.45132743362831856
+      },
+      "v1": {
+        "n": 113,
+        "brier": 0.6599357710076643,
+        "logloss": 1.0885016310657916,
+        "accuracy": 0.415929203539823
+      },
+      "base": {
+        "n": 113,
+        "brier": 0.6611208543812489,
+        "logloss": 1.0908762583089335,
+        "accuracy": 0.4336283185840708
+      }
+    },
+    "poissonFitSeconds": 0.11680604500000413
+  },
+  "durationSeconds": 1.2060358980000103,
+  "promotedToDefault": false,
+  "prospectiveValidationRequired": true,
+  "computeSeconds": 1.133386640999987,
+  "timings": {
+    "referencePreparationSeconds": 0.9941594480000049,
+    "historicalValidationSeconds": 0.1260480379999933,
+    "finalFitSeconds": 0.004756549999996196,
+    "dataLoadSeconds": 0.07263034900000775
+  },
+  "trainingFingerprint": "b6a9c943f09712a5eb094e605b8b07795b93ef7f7ed5cbf37049c5599ee6adbe",
+  "repository": "FoXsYsOfficial1909/Footpredict",
+  "runId": "46386510717",
+  "runAttempt": "1",
+  "sourceCommit": "29b83dece2a31257f126620b59209524ae6098a6",
+  "runUrl": "https://github.com/FoXsYsOfficial1909/Footpredict/actions/runs/46386510717",
+  "artifactsUrl": "https://github.com/FoXsYsOfficial1909/Footpredict/actions/runs/46386510717#artifacts",
+  "modelUrl": "https://raw.githubusercontent.com/FoXsYsOfficial1909/Footpredict/training-reports/models/cbded5e3a72746b29d3ae01acf6d3c2b9cb3409997386fe92fbd97f06fbc4737.json"
+}
