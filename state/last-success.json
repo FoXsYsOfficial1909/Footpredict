@@ -1,18 +1,18 @@
 {
   "schemaVersion": 1,
-  "inputFingerprint": "13fa1818bb9a7c706bc42bc43259b332b85af67ff3158cd73d03f06c37d864fd",
-  "reportSha256": "d052b635c91d65ebe23c3f73de1216e8f204c9e836954274c5a84492caca46db",
+  "inputFingerprint": "e577cc313851921e0a10ebf81cc24a79f50b49615f7aaca162826c7eb01f03fb",
+  "reportSha256": "7206810f4e94ee07172c493f10ea525b261c660963b296c51a25c2253eb30c65",
   "report": {
     "schemaVersion": 1,
     "protocol": "automatic-experiments-1",
     "status": "success",
-    "generatedAt": "2026-11-30T09:01:23.256709+00:00",
-    "evaluatedAt": "2026-11-30T09:01:23.256709+00:00",
-    "inputFingerprint": "13fa1818bb9a7c706bc42bc43259b332b85af67ff3158cd73d03f06c37d864fd",
-    "dataSha256": "811705dde4b2938d9290fd716b4fea89b36f08d2aa098f3bff7a3809d89d9674",
+    "generatedAt": "2026-12-01T03:11:50.115696+00:00",
+    "evaluatedAt": "2026-12-01T03:11:50.115696+00:00",
+    "inputFingerprint": "e577cc313851921e0a10ebf81cc24a79f50b49615f7aaca162826c7eb01f03fb",
+    "dataSha256": "807d5e35175db40cb10299c8e327bd0a99cd9c55233205d0abb361b7e2ddfe3d",
     "planSha256": "3f419f00e4084dda224fad419f4add21afe151dee14cdcbeff0c50fc3a42fd78",
     "codeSha256": "a7afbee42a7e473e079d7f7e17b6a151d9b158e004c7b622a49c4be049e32914",
-    "evaluationCutoffExclusive": "2026-11-29",
+    "evaluationCutoffExclusive": "2026-11-30",
     "selection": {
       "baseline": {
         "n": 736,
@@ -57,7 +57,7 @@
         }
       ],
       "chosen": null,
-      "inputFingerprint": "13fa1818bb9a7c706bc42bc43259b332b85af67ff3158cd73d03f06c37d864fd",
+      "inputFingerprint": "e577cc313851921e0a10ebf81cc24a79f50b49615f7aaca162826c7eb01f03fb",
       "planSha256": "3f419f00e4084dda224fad419f4add21afe151dee14cdcbeff0c50fc3a42fd78",
       "codeSha256": "a7afbee42a7e473e079d7f7e17b6a151d9b158e004c7b622a49c4be049e32914",
       "auditComputedAfterSelection": true
@@ -69,20 +69,20 @@
       "missingXg": 40,
       "latestXgDate": "2026-10-25",
       "latestResultDate": "2026-11-29",
-      "dataAgeDays": 36,
+      "dataAgeDays": 37,
       "incomplete": true,
       "sourceStatus": "stale",
-      "sourceCheckedAt": "2026-11-29T09:23:23.832764Z",
+      "sourceCheckedAt": "2026-11-30T10:33:32.674590Z",
       "sourceDataStatus": "stale",
-      "cohortCutoffExclusive": "2026-11-29",
+      "cohortCutoffExclusive": "2026-11-30",
       "eligibleForEvaluation": {
         "season": 2026,
-        "completedMatches": 114,
+        "completedMatches": 120,
         "matchedXg": 80,
-        "missingXg": 34,
+        "missingXg": 40,
         "latestXgDate": "2026-10-25",
-        "latestResultDate": "2026-11-28",
-        "dataAgeDays": 36,
+        "latestResultDate": "2026-11-29",
+        "dataAgeDays": 37,
         "incomplete": true
       }
     },
@@ -286,9 +286,9 @@
       "xgSource": {
         "schemaVersion": 1,
         "normalizedMatchesSha256": "4fc439e87c145c44bd0d970c8ccb2339be91b0a64d360285c3716097d0254153",
-        "preparedAt": "2026-11-30T09:01:22.847325+00:00",
+        "preparedAt": "2026-12-01T03:11:49.632461+00:00",
         "sourceUrl": "https://raw.githubusercontent.com/FoXsYsOfficial1909/Footpredict/xg-data-reports/datasets/4fc439e87c145c44bd0d970c8ccb2339be91b0a64d360285c3716097d0254153.json",
-        "sourceReportSha256": "95316b9f8c794a7c1cfabc3c33c14a1a4b06f905fdda6443624bf2070ccefd69",
+        "sourceReportSha256": "7b23e95c1615c0ff0a07f1608a0b1fc5ba131fefc7765a4784f267f037158325",
         "acceptedSource": {
           "schemaVersion": 1,
           "status": "success",
@@ -379,10 +379,10 @@
         },
         "sourceFreshness": {
           "sourceStatus": "stale",
-          "sourceCheckedAt": "2026-11-29T09:23:23.832764Z",
+          "sourceCheckedAt": "2026-11-30T10:33:32.674590Z",
           "lastAcceptedAt": "2026-11-06T04:05:14.787131Z",
           "dataLastMatchDate": "2026-10-25",
-          "dataAgeDays": 36,
+          "dataAgeDays": 37,
           "season": 2026,
           "completedMatches": 120,
           "matchedXg": 80,
@@ -832,19 +832,19 @@
       }
     },
     "recentMonitoring": {
-      "commonMatches": 103,
-      "targets": 114,
+      "commonMatches": 109,
+      "targets": 120,
       "metrics": {
         "baseline": {
-          "n": 103,
-          "brier": 0.6144479826245258,
-          "logloss": 1.022395092625667,
-          "accuracy": 0.4854368932038835
+          "n": 109,
+          "brier": 0.6227055376083386,
+          "logloss": 1.0339435668260617,
+          "accuracy": 0.46788990825688076
         }
       },
       "errorAnalysis": {
-        "commonMatches": 103,
-        "incorrectTopOutcomes": 53,
+        "commonMatches": 109,
+        "incorrectTopOutcomes": 58,
         "confusionMatrix": {
           "labels": [
             "home",
@@ -856,8 +856,8 @@
           "counts": [
             [
               38,
-              22,
-              17
+              23,
+              20
             ],
             [
               0,
@@ -866,13 +866,25 @@
             ],
             [
               7,
-              7,
-              12
+              8,
+              13
             ]
           ]
         },
         "incorrectWithConfidenceAtLeast60Percent": 0,
         "largestProbabilityErrors": [
+          {
+            "date": "2026-11-29",
+            "home": "Brighton",
+            "away": "Newcastle",
+            "actual": 2,
+            "probabilities": [
+              0.540447055378703,
+              0.2460443933565924,
+              0.2135085512647046
+            ],
+            "logloss": 1.5440783943534657
+          },
           {
             "date": "2026-10-24",
             "home": "Chelsea",
@@ -920,28 +932,16 @@
               0.18177776457666078
             ],
             "logloss": 1.466991827602497
-          },
-          {
-            "date": "2026-10-10",
-            "home": "Man United",
-            "away": "Tottenham",
-            "actual": 1,
-            "probabilities": [
-              0.5849462085526155,
-              0.23465578062698633,
-              0.18039801082039814
-            ],
-            "logloss": 1.4496356019418624
           }
         ]
       }
     },
     "cacheStats": {
-      "hits": 2770,
-      "misses": 4,
+      "hits": 2774,
+      "misses": 6,
       "corrupt": 0,
-      "fits": 2
+      "fits": 1
     },
-    "durationSeconds": 8.047356031
+    "durationSeconds": 10.634885601999997
   }
 }
