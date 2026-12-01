@@ -7,7 +7,7 @@ import {comparisonSchema,registerComparison,settleComparisons,comparisonReport,N
 import {warmEvidenceCache} from './ai-cache.mjs';
 import {AI_MODEL} from './research.mjs';
 
-export const AUTOMATION_VERSION = 'automation-1.3.1';
+export const AUTOMATION_VERSION = 'automation-1.3.2';
 export const AUTOMATION_CRONS = Object.freeze(['17 */2 * * *', '7,37 * * * *', '50 4 * * *']);
 const HOUR = 3600000, DAY = 24 * HOUR;
 const initialization = new WeakMap();

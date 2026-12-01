@@ -100,6 +100,35 @@ test('settlement uses one common result for all four models and corrections pres
   assert.equal(JSON.stringify(await evidence(state)),frozen);state.db.close();
 });
 
+test('a full batch of old results cannot hide a new result or delay the next recheck',async()=>{
+  const state=await environment();
+  await register(state);
+  const packet=await evidence(state),frozen=JSON.stringify(packet);
+  const oldKickoff='2030-01-04T15:00:00Z',oldCheckedAt='2030-01-04T20:00:00.000Z';
+  const score={duration:'REGULAR',fullTime:{home:2,away:1}};
+  const oldGames=[];
+  for(let offset=1;offset<=20;offset++){
+    const id=fixture.id+offset;
+    oldGames.push({...fixture,id,utcDate:oldKickoff,status:'FINISHED',score});
+    state.db.sqlite.prepare('INSERT INTO nightly_predictions VALUES (?,?,?,?,?)')
+      .run(id,oldKickoff,packet.savedAt,PROTOCOL,JSON.stringify({...packet,fixtureId:id,kickoff:oldKickoff}));
+    state.db.sqlite.prepare('INSERT INTO nightly_results (fixture_id,checked_at,payload) VALUES (?,?,?)')
+      .run(id,oldCheckedAt,JSON.stringify({checkedAt:oldCheckedAt,kickoff:oldKickoff,provider:'football-data.org',
+        providerStatus:'FINISHED',status:'settled',score:score.fullTime}));
+  }
+  const now=Date.parse(fixture.utcDate)+8*3600000;
+  state.setTime(now);state.setGames([...oldGames,{...fixture,status:'FINISHED',score}]);
+  assert.deepEqual(await settleComparisons(state.db,state.services,PROTOCOL),{selected:20,checked:20});
+  assert.equal((await report(state)).totals.settled,21);
+  assert.equal(JSON.stringify(await evidence(state)),frozen);
+
+  state.setTime(now+2*3600000);
+  assert.deepEqual(await settleComparisons(state.db,state.services,PROTOCOL),{selected:1,checked:1});
+  assert.equal(state.db.sqlite.prepare('SELECT COUNT(*) AS n FROM nightly_results').get().n,21);
+  assert.deepEqual(await settleComparisons(state.db,state.services,PROTOCOL),{selected:0,checked:0});
+  state.db.close();
+});
+
 test('versions are separate cohorts and an incomplete candidate excludes a fixture for every model',async()=>{
   const state=await environment();await register(state);
   const other={...fixture,id:900002};state.setGames([fixture,other]);state.setBundle(await nightlyFixture({tail:'bbbbbbbbbbbb',movement:.01}));

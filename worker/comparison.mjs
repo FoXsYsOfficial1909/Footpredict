@@ -34,7 +34,9 @@ export function comparisonSchema(protocol=COMPARISON_PROTOCOL){const config=seri
     fixture_id INTEGER PRIMARY KEY,kickoff_at TEXT NOT NULL,saved_at TEXT NOT NULL,protocol TEXT NOT NULL,payload TEXT NOT NULL)`,
   `CREATE TABLE IF NOT EXISTS ${config.results} (
     seq INTEGER PRIMARY KEY AUTOINCREMENT,fixture_id INTEGER NOT NULL,checked_at TEXT NOT NULL,payload TEXT NOT NULL)`,
-  `CREATE INDEX IF NOT EXISTS ${config.results}_fixture ON ${config.results}(fixture_id,seq DESC)`
+  `CREATE INDEX IF NOT EXISTS ${config.results}_fixture ON ${config.results}(fixture_id,seq DESC)`,
+  `CREATE TABLE IF NOT EXISTS ${config.results}_checks (
+    fixture_id INTEGER PRIMARY KEY,last_checked_at TEXT NOT NULL)`
 ];}
 
 function upcoming(game,now){
@@ -128,11 +130,22 @@ export function observeComparison(packet,game,checkedAt){
 
 export async function settleComparisons(db,services,protocol=COMPARISON_PROTOCOL){
   const now=services.now(),config=series(protocol);
-  const rows=await db.prepare(`SELECT p.fixture_id,p.payload,(SELECT payload FROM ${config.results} WHERE fixture_id=p.fixture_id ORDER BY seq DESC LIMIT 1) AS latest
-    FROM ${config.predictions} p WHERE kickoff_at<=?1 AND kickoff_at>=?2 AND (NOT EXISTS(SELECT 1 FROM ${config.results} WHERE fixture_id=p.fixture_id)
-      OR (SELECT checked_at FROM ${config.results} WHERE fixture_id=p.fixture_id ORDER BY seq DESC LIMIT 1)<?3)
-    ORDER BY kickoff_at LIMIT 20`).bind(iso(now-4*HOUR),iso(now-30*DAY),iso(now-DAY)).all();
-  const seasons=new Map();let checked=0;
+  const rows=await db.prepare(`WITH checks AS (
+    SELECT p.fixture_id,p.payload,p.kickoff_at,r.payload AS latest,
+      COALESCE(c.last_checked_at,r.checked_at,'') AS last_checked,
+      COALESCE(json_extract(r.payload,'$.status'),'pending')='pending' AS pending
+    FROM ${config.predictions} p
+    LEFT JOIN ${config.results} r ON r.seq=(
+      SELECT seq FROM ${config.results} WHERE fixture_id=p.fixture_id ORDER BY seq DESC LIMIT 1)
+    LEFT JOIN ${config.results}_checks c ON c.fixture_id=p.fixture_id
+    WHERE p.kickoff_at<=?1 AND p.kickoff_at>=?2
+  )
+  SELECT fixture_id,payload,latest FROM checks
+  WHERE last_checked<=CASE WHEN pending THEN ?3 ELSE ?4 END
+  ORDER BY pending DESC,last_checked,kickoff_at,fixture_id LIMIT 20`)
+    .bind(iso(now-4*HOUR),iso(now-30*DAY),iso(now-2*HOUR),iso(now-DAY)).all();
+  if(!rows.results.length)return {selected:0,checked:0};
+  const seasons=new Map(),fixtureIds=[],observations=[];
   for(const row of rows.results){
     const packet=parse(row.payload);
     if(!seasons.has(packet.year))seasons.set(packet.year,await services.upstream('fd',`/competitions/PL/matches?season=${packet.year}`));
@@ -142,11 +155,21 @@ export async function settleComparisons(db,services,protocol=COMPARISON_PROTOCOL
     const observation=observeComparison(packet,game,source.fetchedAt),before=parse(row.latest);
     const state={...observation};delete state.checkedAt;
     const old=before?{...before}:null;if(old)delete old.checkedAt;
-    if(JSON.stringify(state)!==JSON.stringify(old))await db.prepare(`INSERT INTO ${config.results} (fixture_id,checked_at,payload) VALUES (?1,?2,?3)`)
-      .bind(packet.fixtureId,source.fetchedAt,JSON.stringify(observation)).run();
-    checked++;
+    if(JSON.stringify(state)!==JSON.stringify(old))observations.push({fixtureId:row.fixture_id,observation});
+    fixtureIds.push(row.fixture_id);
   }
-  return {selected:rows.results.length,checked};
+  // Record successful checks even when the score is unchanged, without
+  // adding result versions or changing the time a score became known.
+  const writes=[];
+  if(observations.length)writes.push(db.prepare(`INSERT INTO ${config.results} (fixture_id,checked_at,payload)
+    SELECT json_extract(value,'$.fixtureId'),json_extract(value,'$.observation.checkedAt'),json_extract(value,'$.observation')
+    FROM json_each(?1)`).bind(JSON.stringify(observations)));
+  writes.push(db.prepare(`INSERT INTO ${config.results}_checks (fixture_id,last_checked_at)
+    SELECT value,?2 FROM json_each(?1) WHERE true
+    ON CONFLICT(fixture_id) DO UPDATE SET last_checked_at=MAX(last_checked_at,excluded.last_checked_at)`)
+    .bind(JSON.stringify(fixtureIds),iso(now)));
+  await db.batch(writes);
+  return {selected:rows.results.length,checked:fixtureIds.length};
 }
 
 export async function comparisonReport(db,now=Date.now(),protocol=COMPARISON_PROTOCOL,{paused=false,includeRelease=false}={}){
