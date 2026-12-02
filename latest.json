@@ -2,14 +2,14 @@
   "schemaVersion": 1,
   "latestAttempt": {
     "schemaVersion": 1,
-    "generatedAt": "2026-12-01T18:03:02.892524Z",
+    "generatedAt": "2026-12-02T23:20:58.717896Z",
     "status": "stale",
     "dataStatus": "stale",
     "normalizedMatchesSha256": "4fc439e87c145c44bd0d970c8ccb2339be91b0a64d360285c3716097d0254153",
     "lastSuccessfulAcceptedAt": "2026-11-06T04:05:14.787131Z",
     "lastSuccessfulAvailable": true,
     "dataLastMatchDate": "2026-10-25",
-    "dataAgeDays": 37,
+    "dataAgeDays": 38,
     "retainedPreviousSnapshot": true,
     "newMatchesAdded": 0,
     "coverage": {
@@ -527,10 +527,10 @@
     "promotedToDefault": false,
     "repository": "FoXsYsOfficial1909/Footpredict",
     "sourceCommit": "e4469d0994817436814f68781d2d789b0b6326c1",
-    "runId": "46710153320",
+    "runId": "46993742706",
     "runAttempt": "1",
-    "runUrl": "https://github.com/FoXsYsOfficial1909/Footpredict/actions/runs/46710153320",
-    "reportUrl": "https://raw.githubusercontent.com/FoXsYsOfficial1909/Footpredict/xg-data-reports/runs/46710153320-1.json"
+    "runUrl": "https://github.com/FoXsYsOfficial1909/Footpredict/actions/runs/46993742706",
+    "reportUrl": "https://raw.githubusercontent.com/FoXsYsOfficial1909/Footpredict/xg-data-reports/runs/46993742706-1.json"
   },
   "lastAccepted": {
     "schemaVersion": 1,
