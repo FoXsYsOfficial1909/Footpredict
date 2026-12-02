@@ -4093,6 +4093,105 @@
         "away": 0
       },
       "actual": 0
+    },
+    "560658": {
+      "status": "settled",
+      "checkedAt": "2026-12-01T04:37:36.329Z",
+      "score": {
+        "home": 3,
+        "away": 2
+      },
+      "actual": 0
+    },
+    "560652": {
+      "status": "settled",
+      "checkedAt": "2026-12-01T04:37:36.329Z",
+      "score": {
+        "home": 3,
+        "away": 0
+      },
+      "actual": 0
+    },
+    "560655": {
+      "status": "settled",
+      "checkedAt": "2026-12-01T04:37:36.329Z",
+      "score": {
+        "home": 0,
+        "away": 4
+      },
+      "actual": 2
+    },
+    "560653": {
+      "status": "settled",
+      "checkedAt": "2026-12-01T04:37:36.329Z",
+      "score": {
+        "home": 2,
+        "away": 2
+      },
+      "actual": 1
+    },
+    "560656": {
+      "status": "settled",
+      "checkedAt": "2026-12-01T04:37:36.329Z",
+      "score": {
+        "home": 1,
+        "away": 1
+      },
+      "actual": 1
+    },
+    "560657": {
+      "status": "settled",
+      "checkedAt": "2026-12-01T04:37:36.329Z",
+      "score": {
+        "home": 1,
+        "away": 2
+      },
+      "actual": 2
+    },
+    "560659": {
+      "status": "settled",
+      "checkedAt": "2026-12-01T04:37:36.329Z",
+      "score": {
+        "home": 0,
+        "away": 1
+      },
+      "actual": 2
+    },
+    "560660": {
+      "status": "settled",
+      "checkedAt": "2026-12-01T04:37:36.329Z",
+      "score": {
+        "home": 0,
+        "away": 2
+      },
+      "actual": 2
+    },
+    "560661": {
+      "status": "settled",
+      "checkedAt": "2026-12-01T04:37:36.329Z",
+      "score": {
+        "home": 2,
+        "away": 3
+      },
+      "actual": 2
+    },
+    "560654": {
+      "status": "settled",
+      "checkedAt": "2026-12-01T04:37:36.329Z",
+      "score": {
+        "home": 2,
+        "away": 2
+      },
+      "actual": 1
+    },
+    "560668": {
+      "status": "settled",
+      "checkedAt": "2026-12-02T01:37:26.938Z",
+      "score": {
+        "home": 2,
+        "away": 0
+      },
+      "actual": 0
     }
   },
   "training": {
