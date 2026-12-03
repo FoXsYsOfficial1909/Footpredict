@@ -4192,6 +4192,78 @@
         "away": 0
       },
       "actual": 0
+    },
+    "560663": {
+      "status": "settled",
+      "checkedAt": "2026-12-03T00:07:37.223Z",
+      "score": {
+        "home": 2,
+        "away": 1
+      },
+      "actual": 0
+    },
+    "560664": {
+      "status": "settled",
+      "checkedAt": "2026-12-03T00:07:37.223Z",
+      "score": {
+        "home": 1,
+        "away": 1
+      },
+      "actual": 1
+    },
+    "560665": {
+      "status": "settled",
+      "checkedAt": "2026-12-03T00:07:37.223Z",
+      "score": {
+        "home": 2,
+        "away": 1
+      },
+      "actual": 0
+    },
+    "560669": {
+      "status": "settled",
+      "checkedAt": "2026-12-03T00:07:37.223Z",
+      "score": {
+        "home": 2,
+        "away": 0
+      },
+      "actual": 0
+    },
+    "560666": {
+      "status": "settled",
+      "checkedAt": "2026-12-03T06:37:33.212Z",
+      "score": {
+        "home": 2,
+        "away": 1
+      },
+      "actual": 0
+    },
+    "560667": {
+      "status": "settled",
+      "checkedAt": "2026-12-03T06:37:33.212Z",
+      "score": {
+        "home": 1,
+        "away": 1
+      },
+      "actual": 1
+    },
+    "560670": {
+      "status": "settled",
+      "checkedAt": "2026-12-03T06:37:33.212Z",
+      "score": {
+        "home": 2,
+        "away": 1
+      },
+      "actual": 0
+    },
+    "560671": {
+      "status": "settled",
+      "checkedAt": "2026-12-03T06:37:33.212Z",
+      "score": {
+        "home": 0,
+        "away": 0
+      },
+      "actual": 1
     }
   },
   "training": {
