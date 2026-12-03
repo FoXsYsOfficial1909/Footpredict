@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "protocol": "continuous-training-1",
+  "checkedAt": "2026-12-03T08:16:16.409372+00:00",
+  "asOf": "2026-12-03",
+  "league": "ELC",
+  "division": "E1",
+  "method": "shots_on_target",
+  "promotedToDefault": false,
+  "trainingFingerprint": "29a9a67e615c0706db73ef353e9cc830b59e98a9542ff4a6d4c1fcc6bd521101",
+  "inputMatches": 6288,
+  "trainingCutoffExclusive": "2026-12-02",
+  "latestInputMatch": "2026-11-29",
+  "status": "trained",
+  "modelSha256": "d861cb6288b9005851d78e09d22ada7d4939775616cf6f00d645946daf62231e",
+  "reason": "inputs_settings_code_or_daily_cutoff_changed",
+  "repository": "FoXsYsOfficial1909/Footpredict",
+  "runId": "47064987845",
+  "runAttempt": "1",
+  "sourceCommit": "e4469d0994817436814f68781d2d789b0b6326c1",
+  "runUrl": "https://github.com/FoXsYsOfficial1909/Footpredict/actions/runs/47064987845"
+}
