@@ -1,18 +1,18 @@
 {
   "schemaVersion": 1,
-  "inputFingerprint": "e577cc313851921e0a10ebf81cc24a79f50b49615f7aaca162826c7eb01f03fb",
-  "reportSha256": "7206810f4e94ee07172c493f10ea525b261c660963b296c51a25c2253eb30c65",
+  "inputFingerprint": "d1c3d693f97e85eb2312ffe4b96c232d0126cb01932c10f0f41f7451613d9ef5",
+  "reportSha256": "0b36cc3d5d5ba64560f909397fb0725e91922ac9cf1062c04e91a3b6bf2289be",
   "report": {
     "schemaVersion": 1,
     "protocol": "automatic-experiments-1",
     "status": "success",
-    "generatedAt": "2026-12-01T03:11:50.115696+00:00",
-    "evaluatedAt": "2026-12-01T03:11:50.115696+00:00",
-    "inputFingerprint": "e577cc313851921e0a10ebf81cc24a79f50b49615f7aaca162826c7eb01f03fb",
-    "dataSha256": "807d5e35175db40cb10299c8e327bd0a99cd9c55233205d0abb361b7e2ddfe3d",
+    "generatedAt": "2026-12-04T02:32:34.951339+00:00",
+    "evaluatedAt": "2026-12-04T02:32:34.951339+00:00",
+    "inputFingerprint": "d1c3d693f97e85eb2312ffe4b96c232d0126cb01932c10f0f41f7451613d9ef5",
+    "dataSha256": "a039b152e5f9937dc08cbf2d0b9839588297924b0dfb0efef459228f7ad4e20d",
     "planSha256": "3f419f00e4084dda224fad419f4add21afe151dee14cdcbeff0c50fc3a42fd78",
     "codeSha256": "a7afbee42a7e473e079d7f7e17b6a151d9b158e004c7b622a49c4be049e32914",
-    "evaluationCutoffExclusive": "2026-11-30",
+    "evaluationCutoffExclusive": "2026-12-03",
     "selection": {
       "baseline": {
         "n": 736,
@@ -57,32 +57,32 @@
         }
       ],
       "chosen": null,
-      "inputFingerprint": "e577cc313851921e0a10ebf81cc24a79f50b49615f7aaca162826c7eb01f03fb",
+      "inputFingerprint": "d1c3d693f97e85eb2312ffe4b96c232d0126cb01932c10f0f41f7451613d9ef5",
       "planSha256": "3f419f00e4084dda224fad419f4add21afe151dee14cdcbeff0c50fc3a42fd78",
       "codeSha256": "a7afbee42a7e473e079d7f7e17b6a151d9b158e004c7b622a49c4be049e32914",
       "auditComputedAfterSelection": true
     },
     "sourceFreshness": {
       "season": 2026,
-      "completedMatches": 120,
+      "completedMatches": 129,
       "matchedXg": 80,
-      "missingXg": 40,
+      "missingXg": 49,
       "latestXgDate": "2026-10-25",
-      "latestResultDate": "2026-11-29",
-      "dataAgeDays": 37,
+      "latestResultDate": "2026-12-02",
+      "dataAgeDays": 40,
       "incomplete": true,
       "sourceStatus": "stale",
-      "sourceCheckedAt": "2026-11-30T10:33:32.674590Z",
+      "sourceCheckedAt": "2026-12-04T02:31:37.761742Z",
       "sourceDataStatus": "stale",
-      "cohortCutoffExclusive": "2026-11-30",
+      "cohortCutoffExclusive": "2026-12-03",
       "eligibleForEvaluation": {
         "season": 2026,
-        "completedMatches": 120,
+        "completedMatches": 129,
         "matchedXg": 80,
-        "missingXg": 40,
+        "missingXg": 49,
         "latestXgDate": "2026-10-25",
-        "latestResultDate": "2026-11-29",
-        "dataAgeDays": 37,
+        "latestResultDate": "2026-12-02",
+        "dataAgeDays": 40,
         "incomplete": true
       }
     },
@@ -189,10 +189,10 @@
         },
         {
           "season": 2026,
-          "rows": 120,
-          "sha256": "2d43c5eaa6a398f74c050463d3f87ebb5527ac1f6f1c675af3a2e8c5da7df058",
-          "shotsRows": 120,
-          "xgRows": 120,
+          "rows": 129,
+          "sha256": "5e260242d3dc868bc7b9ef7772a1b3617543b971fe98456ab54b4fcc14a0da69",
+          "shotsRows": 129,
+          "xgRows": 129,
           "invalidStatisticsRows": 0,
           "source": "https://www.football-data.co.uk/mmz4281/2627/E0.csv"
         }
@@ -201,7 +201,7 @@
       "join": {
         "source": "Validated Understat match observations",
         "providerMixing": false,
-        "referenceMatches": 4300,
+        "referenceMatches": 4309,
         "archiveMatches": 2740,
         "matched": 2740,
         "unmatchedArchiveMatches": 0,
@@ -274,9 +274,9 @@
             "scoreConflicts": 0
           },
           "2026": {
-            "referenceMatches": 120,
+            "referenceMatches": 129,
             "matched": 80,
-            "missing": 40,
+            "missing": 49,
             "scoreConflicts": 0
           }
         },
@@ -286,9 +286,9 @@
       "xgSource": {
         "schemaVersion": 1,
         "normalizedMatchesSha256": "4fc439e87c145c44bd0d970c8ccb2339be91b0a64d360285c3716097d0254153",
-        "preparedAt": "2026-12-01T03:11:49.632461+00:00",
+        "preparedAt": "2026-12-04T02:32:34.462038+00:00",
         "sourceUrl": "https://raw.githubusercontent.com/FoXsYsOfficial1909/Footpredict/xg-data-reports/datasets/4fc439e87c145c44bd0d970c8ccb2339be91b0a64d360285c3716097d0254153.json",
-        "sourceReportSha256": "7b23e95c1615c0ff0a07f1608a0b1fc5ba131fefc7765a4784f267f037158325",
+        "sourceReportSha256": "1c0a57195f30bc304b9ca1b6e6136931649845c4954d3c73f1f18ab11d11b0b0",
         "acceptedSource": {
           "schemaVersion": 1,
           "status": "success",
@@ -379,14 +379,14 @@
         },
         "sourceFreshness": {
           "sourceStatus": "stale",
-          "sourceCheckedAt": "2026-11-30T10:33:32.674590Z",
+          "sourceCheckedAt": "2026-12-04T02:31:37.761742Z",
           "lastAcceptedAt": "2026-11-06T04:05:14.787131Z",
           "dataLastMatchDate": "2026-10-25",
-          "dataAgeDays": 37,
+          "dataAgeDays": 40,
           "season": 2026,
-          "completedMatches": 120,
+          "completedMatches": 129,
           "matchedXg": 80,
-          "missingXg": 40,
+          "missingXg": 49,
           "status": "stale"
         },
         "referenceSources": [
@@ -615,10 +615,10 @@
             "division": "E0",
             "league": "PL",
             "url": "https://www.football-data.co.uk/mmz4281/2627/E0.csv",
-            "sha256": "2d43c5eaa6a398f74c050463d3f87ebb5527ac1f6f1c675af3a2e8c5da7df058",
-            "rows": 120,
+            "sha256": "5e260242d3dc868bc7b9ef7772a1b3617543b971fe98456ab54b4fcc14a0da69",
+            "rows": 129,
             "first_date": "2026-08-21",
-            "last_date": "2026-11-29",
+            "last_date": "2026-12-02",
             "used_columns": [
               "Div",
               "Date",
@@ -634,7 +634,7 @@
         "join": {
           "source": "Validated Understat match observations",
           "providerMixing": false,
-          "referenceMatches": 4300,
+          "referenceMatches": 4309,
           "archiveMatches": 2740,
           "matched": 2740,
           "unmatchedArchiveMatches": 0,
@@ -707,9 +707,9 @@
               "scoreConflicts": 0
             },
             "2026": {
-              "referenceMatches": 120,
+              "referenceMatches": 129,
               "matched": 80,
-              "missing": 40,
+              "missing": 49,
               "scoreConflicts": 0
             }
           },
@@ -717,9 +717,9 @@
           "excludedNearDateCandidates": []
         },
         "promotedToDefault": false,
-        "referenceSnapshotSha256": "5de33ef62d97b2401cd55c08c38936fa7ae9a195060b6bba649a2b62490d7adc",
-        "referenceSnapshotUncompressedSha256": "2cdc34f84d9c0e06842432d861d91cf00ec1d373c3b6efb12676609bdeed1b85",
-        "referenceSnapshotRows": 4300
+        "referenceSnapshotSha256": "256ef66db4ec16d4a0046266a67e13982c1b6684156ed9f882c2a857ad13da54",
+        "referenceSnapshotUncompressedSha256": "4b7977fcae479451b055932d3b500cd9175eadf561dfd89c538799f9c25d3ff9",
+        "referenceSnapshotRows": 4309
       }
     },
     "promotedToDefault": false,
@@ -832,19 +832,19 @@
       }
     },
     "recentMonitoring": {
-      "commonMatches": 109,
-      "targets": 120,
+      "commonMatches": 118,
+      "targets": 129,
       "metrics": {
         "baseline": {
-          "n": 109,
-          "brier": 0.6227055376083386,
-          "logloss": 1.0339435668260617,
-          "accuracy": 0.46788990825688076
+          "n": 118,
+          "brier": 0.6140706614101376,
+          "logloss": 1.022447473154268,
+          "accuracy": 0.4830508474576271
         }
       },
       "errorAnalysis": {
-        "commonMatches": 109,
-        "incorrectTopOutcomes": 58,
+        "commonMatches": 118,
+        "incorrectTopOutcomes": 61,
         "confusionMatrix": {
           "labels": [
             "home",
@@ -855,8 +855,8 @@
           "columns": "actual",
           "counts": [
             [
-              38,
-              23,
+              44,
+              25,
               20
             ],
             [
@@ -866,7 +866,7 @@
             ],
             [
               7,
-              8,
+              9,
               13
             ]
           ]
@@ -937,11 +937,11 @@
       }
     },
     "cacheStats": {
-      "hits": 2774,
-      "misses": 6,
+      "hits": 2780,
+      "misses": 9,
       "corrupt": 0,
-      "fits": 1
+      "fits": 2
     },
-    "durationSeconds": 10.634885601999997
+    "durationSeconds": 10.634448273999993
   }
 }
