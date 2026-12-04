@@ -4195,7 +4195,7 @@
     },
     "560663": {
       "status": "settled",
-      "checkedAt": "2026-12-03T00:07:37.223Z",
+      "checkedAt": "2026-12-04T03:07:33.313Z",
       "score": {
         "home": 2,
         "away": 1
@@ -4204,7 +4204,7 @@
     },
     "560664": {
       "status": "settled",
-      "checkedAt": "2026-12-03T00:07:37.223Z",
+      "checkedAt": "2026-12-04T03:07:33.313Z",
       "score": {
         "home": 1,
         "away": 1
@@ -4213,7 +4213,7 @@
     },
     "560665": {
       "status": "settled",
-      "checkedAt": "2026-12-03T00:07:37.223Z",
+      "checkedAt": "2026-12-04T03:07:33.313Z",
       "score": {
         "home": 2,
         "away": 1
@@ -4222,7 +4222,7 @@
     },
     "560669": {
       "status": "settled",
-      "checkedAt": "2026-12-03T00:07:37.223Z",
+      "checkedAt": "2026-12-04T03:07:33.313Z",
       "score": {
         "home": 2,
         "away": 0
@@ -4264,14 +4264,23 @@
         "away": 0
       },
       "actual": 1
+    },
+    "560662": {
+      "status": "settled",
+      "checkedAt": "2026-12-04T00:37:39.189Z",
+      "score": {
+        "home": 1,
+        "away": 1
+      },
+      "actual": 1
     }
   },
   "training": {
-    "inputFingerprint": "21cc1a199ec17d343c6e4f3684eaa33c7565bc005357bd6c42355e559c07d500",
-    "modelSha256": "76ee347588e00fca46ebfed87f2518693749eda7b37c206150196dd62b329f97",
-    "modelVersion": "neural-agent-2026-12-01-5071d4a2d2d5",
-    "trainedAt": "2026-12-01T03:16:58.222839+00:00",
-    "monitoringEvaluatedAt": "2026-12-01T03:16:58.222839+00:00",
-    "trainingMatches": 13159
+    "inputFingerprint": "e882941d5a51d8257109e0426f226f2630b305758384858da16e1cfd2aa47bd5",
+    "modelSha256": "943c0defd714d1db612b9104ad23baab75613c149daf0d431722fe672aefeb7b",
+    "modelVersion": "neural-agent-2026-12-04-85b0573bdbfc",
+    "trainedAt": "2026-12-04T08:12:40.584210+00:00",
+    "monitoringEvaluatedAt": "2026-12-04T08:12:40.584210+00:00",
+    "trainingMatches": 13180
   }
 }
