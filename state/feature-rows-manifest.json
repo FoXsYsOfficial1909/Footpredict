@@ -58,9 +58,9 @@
     "log_base_away",
     "v1_available"
   ],
-  "sourceDataSha256": "77195f1fe981741e5efb5d31742d866b3c887d01822de7476417997c4c0dee26",
-  "dataSha256": "18dbf26aec5238b87b96cf04936b521360824b6455ed42a6fa9f2c9e8cf2b8fe",
-  "compressedSha256": "648c1e4e9f08db18f15936fad38b87c399c0f39acbb726fbd0a69ee6c7483427",
+  "sourceDataSha256": "8c88ba11ee6433a0e80726309edf21fa677467826a57be600353b945cbf7ec7d",
+  "dataSha256": "3ae24aca714b68a6eb677012a420d4f369f1953a1c0b34b8cc93e80cd45e4139",
+  "compressedSha256": "22d697e62e3c6e05fa4d3cc0b68611b1debc6903e91b77f0619f1edd060de67f",
   "codeHashes": {
     "research/neural_features.py": "0c8e96f71f960a1f460aca4b1f055c2930bd50124d3b2bbd5ae849c4bf2149fa",
     "research/performance.py": "d9ceeb9e8d4da013817c3d7e4cc6ba3f5dfb410abfd97678e52247bf631bd31d",
