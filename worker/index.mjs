@@ -410,6 +410,77 @@ async function listHistory(env,cursor){
   const last=page.at(-1);
   return {items,nextCursor:r.results.length>20?btoa(JSON.stringify([last.saved_at,last.id])):null};
 }
+const plArchivePath = '/fixtures?league=39&season=2024';
+const plArchiveKey = 'fp:archive:af:39:2024';
+
+function completePlArchive(snapshot) {
+  const {data, fetchedAt} = snapshot ?? {};
+  const time = Date.parse(fetchedAt);
+  if (typeof fetchedAt !== 'string' || !Number.isFinite(time) || time > Date.now() ||
+      data?.get !== 'fixtures' || !data.errors || Object.keys(data.errors).length ||
+      !Array.isArray(data.response) || data.response.length !== 380 ||
+      data.results !== 380 || data.paging?.current !== 1 || data.paging?.total !== 1) return false;
+
+  const ids = new Set(), clubs = new Set(), pairings = new Set();
+  for (const match of data.response) {
+    const {fixture, league, teams, goals} = match ?? {};
+    const kickoff = Date.parse(fixture?.date);
+    if (league?.id !== 39 || league?.season !== 2024 || fixture?.status?.short !== 'FT' ||
+        !Number.isSafeInteger(fixture.id) || fixture.id <= 0 ||
+        !Number.isFinite(kickoff) || kickoff < Date.UTC(2024, 6, 1) ||
+        kickoff >= Date.UTC(2025, 6, 1) || kickoff >= time ||
+        !Number.isInteger(goals?.home) || goals.home < 0 ||
+        !Number.isInteger(goals?.away) || goals.away < 0) return false;
+    for (const team of [teams?.home, teams?.away]) {
+      if (!Number.isSafeInteger(team?.id) || team.id <= 0 ||
+          typeof team.name !== 'string' || !team.name.trim()) return false;
+      clubs.add(team.id);
+    }
+    if (teams.home.id === teams.away.id) return false;
+    ids.add(fixture.id);
+    pairings.add(teams.home.id + '/' + teams.away.id);
+  }
+  return ids.size === 380 && clubs.size === 20 && pairings.size === 380;
+}
+
+async function keepPlArchive(env, snapshot) {
+  if (!env.FOOTPREDICT_CACHE) return;
+  try {
+    await reserve(env, 'kv:day:' + new Date().toISOString().slice(0,10),
+      setting(env, 'KV_DAILY_WRITES', 700, 1, 900));
+    await env.FOOTPREDICT_CACHE.put(plArchiveKey, JSON.stringify(snapshot));
+  } catch { /* The verified copy can still be served if persistence fails. */ }
+}
+
+async function publicPlArchive(env, ttl) {
+  const kv = env.FOOTPREDICT_CACHE;
+  let saved;
+  try { saved = await kv?.get(plArchiveKey, 'json'); } catch { /* Continue to provider. */ }
+  if (!completePlArchive(saved)) {
+    saved = null;
+    // The old timestamped cache can seed this key. An undated legacy body cannot.
+    let cached;
+    try { cached = await kv?.get('fp10:cache:af:' + plArchivePath, 'json'); } catch { /* Optional cache. */ }
+    if (completePlArchive(cached)) {
+      saved = cached;
+      await keepPlArchive(env, cached);
+    }
+  }
+  if (saved && Date.now() - Date.parse(saved.fetchedAt) < ttl * 1000)
+    return {...saved, source: 'KV_CACHE'};
+
+  try {
+    // The usual provider budget applies to every refresh, even with a verified fallback.
+    const live = await upstream(env, 'af', plArchivePath, {fresh: true});
+    if (!completePlArchive(live)) fail(502, 'Получен неполный или некорректный архив АПЛ 2024/25.');
+    await keepPlArchive(env, live);
+    return live;
+  } catch (error) {
+    if (!saved || !(error instanceof HttpError) || ![403,413,422,429,502,503].includes(error.status)) throw error;
+    return {...saved, source: 'ARCHIVE_FALLBACK', refreshStatus: error.status};
+  }
+}
+
 function proxyRoute(url){
   const single=url.pathname.match(/^\/fd\/matches\/(\d{1,12})$/);
   if(single){if(url.search)fail(400,'Неизвестный параметр запроса.');return {provider:'fd',path:'/matches/'+positiveId(single[1]),ttl:300};}
@@ -486,7 +557,7 @@ export default {
   const headers={'Content-Type':'application/json; charset=utf-8','Cache-Control':'no-store','X-Content-Type-Options':'nosniff','Vary':'Origin'};
   const origin=req.headers.get('Origin');
   const allowedOrigins=new Set([env.ALLOWED_ORIGIN,'http://127.0.0.1:8000',new URL(req.url).origin]);
-  if(origin&&allowedOrigins.has(origin)){headers['Access-Control-Allow-Origin']=origin;headers['Access-Control-Allow-Methods']='GET, POST, OPTIONS';headers['Access-Control-Allow-Headers']='Content-Type, Authorization';headers['Access-Control-Expose-Headers']='X-FootPredict-Source, X-FootPredict-Fetched-At';}
+  if(origin&&allowedOrigins.has(origin)){headers['Access-Control-Allow-Origin']=origin;headers['Access-Control-Allow-Methods']='GET, POST, OPTIONS';headers['Access-Control-Allow-Headers']='Content-Type, Authorization';headers['Access-Control-Expose-Headers']='X-FootPredict-Source, X-FootPredict-Fetched-At, X-FootPredict-Refresh-Status';}
   const reply=(data,status=200)=>new Response(JSON.stringify(data),{status,headers});
   try{
     if(origin&&!allowedOrigins.has(origin))fail(403,'Этот origin не разрешён.');
@@ -565,6 +636,13 @@ export default {
     if(m&&req.method==='POST'){await authorize(req,env);await jsonBody(req);return reply(await checkPrediction(env,decodeURIComponent(m[1])));}
     if(req.method!=='GET')fail(405,'Метод не разрешён.');
     const proxy=proxyRoute(u);
+    if (proxy.provider === 'af' && proxy.path === plArchivePath) {
+      const result = await publicPlArchive(env, proxy.ttl);
+      headers['X-FootPredict-Source'] = result.source;
+      headers['X-FootPredict-Fetched-At'] = result.fetchedAt;
+      if (result.refreshStatus) headers['X-FootPredict-Refresh-Status'] = String(result.refreshStatus);
+      return reply(result.data);
+    }
     // Only the public legacy display routes may reuse V5.1's still-unexpired KV entries.
     // Prediction creation never passes here: its inputs require recorded fetchedAt provenance.
     if(proxy.legacyCacheKey&&env.FOOTPREDICT_CACHE){

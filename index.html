@@ -1194,7 +1194,11 @@ $('loadMatches').addEventListener('click',event=>guarded(async()=>{
     setStatus(previousAvailable?'':'Расписание загружено. Предыдущий сезон недоступен, для расчётов используется выбранный сезон.');
   } else {
     clearSelectionData();$('v2Filters').hidden=true;
-    const d=await apiGet('/fixtures',{league:s.league,season:s.season,next:'15'});
+    const archive=String(s.league)==='39' && Number(s.season)===2024;
+    const params={league:s.league,season:s.season};
+    if(!archive) params.next='15';
+    const provenance={};
+    const d=await apiGet('/fixtures',params,provenance);
     const games=d.response||[];
     for(const g of games) {
       row((g.teams?.home?.name||'Хозяева')+' — '+(g.teams?.away?.name||'Гости'),
@@ -1208,7 +1212,9 @@ $('loadMatches').addEventListener('click',event=>guarded(async()=>{
         });
     }
     if(!games.length) row('Матчи не найдены','Попробуй другой сезон');
-    setStatus('Загружено матчей: '+games.length+'. Для этого источника расчёт ручной.');
+    const note=provenance.source==='ARCHIVE_FALLBACK'
+      ? ' Сохранённая копия от '+dateRu(provenance.fetchedAt)+'. Обновить данные источника не удалось.' : '';
+    setStatus('Загружено матчей: '+games.length+'.'+note+' Для этого источника расчёт ручной.');
   }
 }));
 
