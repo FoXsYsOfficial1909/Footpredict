@@ -1,18 +1,18 @@
 {
   "schemaVersion": 1,
-  "inputFingerprint": "d1c3d693f97e85eb2312ffe4b96c232d0126cb01932c10f0f41f7451613d9ef5",
-  "reportSha256": "0b36cc3d5d5ba64560f909397fb0725e91922ac9cf1062c04e91a3b6bf2289be",
+  "inputFingerprint": "61c7800b0c32826611f2b270b91a0db69b88fe9eeb1c5f7a07ac904950bb8d1a",
+  "reportSha256": "e7a53d02c5de7c71abeb73b43cfdbc1f91bf2dc3507133b1082e2dc92f3fbb19",
   "report": {
     "schemaVersion": 1,
     "protocol": "automatic-experiments-1",
     "status": "success",
-    "generatedAt": "2026-12-04T02:32:34.951339+00:00",
-    "evaluatedAt": "2026-12-04T02:32:34.951339+00:00",
-    "inputFingerprint": "d1c3d693f97e85eb2312ffe4b96c232d0126cb01932c10f0f41f7451613d9ef5",
-    "dataSha256": "a039b152e5f9937dc08cbf2d0b9839588297924b0dfb0efef459228f7ad4e20d",
+    "generatedAt": "2026-12-05T08:27:31.088232+00:00",
+    "evaluatedAt": "2026-12-05T08:27:31.088232+00:00",
+    "inputFingerprint": "61c7800b0c32826611f2b270b91a0db69b88fe9eeb1c5f7a07ac904950bb8d1a",
+    "dataSha256": "afaead16aa127a9bd6ad01bc9dda8560039d1e9828b59b9ec690a4dde2dd95dd",
     "planSha256": "3f419f00e4084dda224fad419f4add21afe151dee14cdcbeff0c50fc3a42fd78",
     "codeSha256": "a7afbee42a7e473e079d7f7e17b6a151d9b158e004c7b622a49c4be049e32914",
-    "evaluationCutoffExclusive": "2026-12-03",
+    "evaluationCutoffExclusive": "2026-12-04",
     "selection": {
       "baseline": {
         "n": 736,
@@ -57,32 +57,32 @@
         }
       ],
       "chosen": null,
-      "inputFingerprint": "d1c3d693f97e85eb2312ffe4b96c232d0126cb01932c10f0f41f7451613d9ef5",
+      "inputFingerprint": "61c7800b0c32826611f2b270b91a0db69b88fe9eeb1c5f7a07ac904950bb8d1a",
       "planSha256": "3f419f00e4084dda224fad419f4add21afe151dee14cdcbeff0c50fc3a42fd78",
       "codeSha256": "a7afbee42a7e473e079d7f7e17b6a151d9b158e004c7b622a49c4be049e32914",
       "auditComputedAfterSelection": true
     },
     "sourceFreshness": {
       "season": 2026,
-      "completedMatches": 129,
+      "completedMatches": 130,
       "matchedXg": 80,
-      "missingXg": 49,
+      "missingXg": 50,
       "latestXgDate": "2026-10-25",
-      "latestResultDate": "2026-12-02",
-      "dataAgeDays": 40,
+      "latestResultDate": "2026-12-03",
+      "dataAgeDays": 41,
       "incomplete": true,
       "sourceStatus": "stale",
       "sourceCheckedAt": "2026-12-04T02:31:37.761742Z",
       "sourceDataStatus": "stale",
-      "cohortCutoffExclusive": "2026-12-03",
+      "cohortCutoffExclusive": "2026-12-04",
       "eligibleForEvaluation": {
         "season": 2026,
-        "completedMatches": 129,
+        "completedMatches": 130,
         "matchedXg": 80,
-        "missingXg": 49,
+        "missingXg": 50,
         "latestXgDate": "2026-10-25",
-        "latestResultDate": "2026-12-02",
-        "dataAgeDays": 40,
+        "latestResultDate": "2026-12-03",
+        "dataAgeDays": 41,
         "incomplete": true
       }
     },
@@ -189,10 +189,10 @@
         },
         {
           "season": 2026,
-          "rows": 129,
-          "sha256": "5e260242d3dc868bc7b9ef7772a1b3617543b971fe98456ab54b4fcc14a0da69",
-          "shotsRows": 129,
-          "xgRows": 129,
+          "rows": 130,
+          "sha256": "4ebfb0d47637d4c890b0cf4c7680054532120a09f6c15a6989bbd58ca5f387e4",
+          "shotsRows": 130,
+          "xgRows": 130,
           "invalidStatisticsRows": 0,
           "source": "https://www.football-data.co.uk/mmz4281/2627/E0.csv"
         }
@@ -201,7 +201,7 @@
       "join": {
         "source": "Validated Understat match observations",
         "providerMixing": false,
-        "referenceMatches": 4309,
+        "referenceMatches": 4310,
         "archiveMatches": 2740,
         "matched": 2740,
         "unmatchedArchiveMatches": 0,
@@ -274,9 +274,9 @@
             "scoreConflicts": 0
           },
           "2026": {
-            "referenceMatches": 129,
+            "referenceMatches": 130,
             "matched": 80,
-            "missing": 49,
+            "missing": 50,
             "scoreConflicts": 0
           }
         },
@@ -286,7 +286,7 @@
       "xgSource": {
         "schemaVersion": 1,
         "normalizedMatchesSha256": "4fc439e87c145c44bd0d970c8ccb2339be91b0a64d360285c3716097d0254153",
-        "preparedAt": "2026-12-04T02:32:34.462038+00:00",
+        "preparedAt": "2026-12-05T08:27:30.601679+00:00",
         "sourceUrl": "https://raw.githubusercontent.com/FoXsYsOfficial1909/Footpredict/xg-data-reports/datasets/4fc439e87c145c44bd0d970c8ccb2339be91b0a64d360285c3716097d0254153.json",
         "sourceReportSha256": "1c0a57195f30bc304b9ca1b6e6136931649845c4954d3c73f1f18ab11d11b0b0",
         "acceptedSource": {
@@ -382,11 +382,11 @@
           "sourceCheckedAt": "2026-12-04T02:31:37.761742Z",
           "lastAcceptedAt": "2026-11-06T04:05:14.787131Z",
           "dataLastMatchDate": "2026-10-25",
-          "dataAgeDays": 40,
+          "dataAgeDays": 41,
           "season": 2026,
-          "completedMatches": 129,
+          "completedMatches": 130,
           "matchedXg": 80,
-          "missingXg": 49,
+          "missingXg": 50,
           "status": "stale"
         },
         "referenceSources": [
@@ -615,10 +615,10 @@
             "division": "E0",
             "league": "PL",
             "url": "https://www.football-data.co.uk/mmz4281/2627/E0.csv",
-            "sha256": "5e260242d3dc868bc7b9ef7772a1b3617543b971fe98456ab54b4fcc14a0da69",
-            "rows": 129,
+            "sha256": "4ebfb0d47637d4c890b0cf4c7680054532120a09f6c15a6989bbd58ca5f387e4",
+            "rows": 130,
             "first_date": "2026-08-21",
-            "last_date": "2026-12-02",
+            "last_date": "2026-12-03",
             "used_columns": [
               "Div",
               "Date",
@@ -634,7 +634,7 @@
         "join": {
           "source": "Validated Understat match observations",
           "providerMixing": false,
-          "referenceMatches": 4309,
+          "referenceMatches": 4310,
           "archiveMatches": 2740,
           "matched": 2740,
           "unmatchedArchiveMatches": 0,
@@ -707,9 +707,9 @@
               "scoreConflicts": 0
             },
             "2026": {
-              "referenceMatches": 129,
+              "referenceMatches": 130,
               "matched": 80,
-              "missing": 49,
+              "missing": 50,
               "scoreConflicts": 0
             }
           },
@@ -717,9 +717,9 @@
           "excludedNearDateCandidates": []
         },
         "promotedToDefault": false,
-        "referenceSnapshotSha256": "256ef66db4ec16d4a0046266a67e13982c1b6684156ed9f882c2a857ad13da54",
-        "referenceSnapshotUncompressedSha256": "4b7977fcae479451b055932d3b500cd9175eadf561dfd89c538799f9c25d3ff9",
-        "referenceSnapshotRows": 4309
+        "referenceSnapshotSha256": "9e3e6aec749dff32d756f33de7257e82727aaca2df97f4164ddd69ebe1f99e17",
+        "referenceSnapshotUncompressedSha256": "8ccc6e2d6cb16f525b9eec9c967c1c6746da22520cdee072a8ef69e5034d9c78",
+        "referenceSnapshotRows": 4310
       }
     },
     "promotedToDefault": false,
@@ -832,19 +832,19 @@
       }
     },
     "recentMonitoring": {
-      "commonMatches": 118,
-      "targets": 129,
+      "commonMatches": 119,
+      "targets": 130,
       "metrics": {
         "baseline": {
-          "n": 118,
-          "brier": 0.6140706614101376,
-          "logloss": 1.022447473154268,
-          "accuracy": 0.4830508474576271
+          "n": 119,
+          "brier": 0.6153214458142185,
+          "logloss": 1.0241715729618892,
+          "accuracy": 0.4789915966386555
         }
       },
       "errorAnalysis": {
-        "commonMatches": 118,
-        "incorrectTopOutcomes": 61,
+        "commonMatches": 119,
+        "incorrectTopOutcomes": 62,
         "confusionMatrix": {
           "labels": [
             "home",
@@ -856,7 +856,7 @@
           "counts": [
             [
               44,
-              25,
+              26,
               20
             ],
             [
@@ -937,11 +937,11 @@
       }
     },
     "cacheStats": {
-      "hits": 2780,
-      "misses": 9,
+      "hits": 2789,
+      "misses": 1,
       "corrupt": 0,
-      "fits": 2
+      "fits": 1
     },
-    "durationSeconds": 10.634448273999993
+    "durationSeconds": 10.545736196000007
   }
 }
