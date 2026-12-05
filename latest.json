@@ -2,22 +2,22 @@
   "schemaVersion": 1,
   "latestAttempt": {
     "schemaVersion": 1,
-    "generatedAt": "2026-12-04T02:31:37.761742Z",
+    "generatedAt": "2026-12-05T09:45:12.748307Z",
     "status": "stale",
     "dataStatus": "stale",
     "normalizedMatchesSha256": "4fc439e87c145c44bd0d970c8ccb2339be91b0a64d360285c3716097d0254153",
     "lastSuccessfulAcceptedAt": "2026-11-06T04:05:14.787131Z",
     "lastSuccessfulAvailable": true,
     "dataLastMatchDate": "2026-10-25",
-    "dataAgeDays": 40,
+    "dataAgeDays": 41,
     "retainedPreviousSnapshot": true,
     "newMatchesAdded": 0,
     "coverage": {
       "season": 2026,
-      "completedMatches": 129,
+      "completedMatches": 130,
       "matchedXg": 80,
-      "missingXg": 49,
-      "latestResultDate": "2026-12-02",
+      "missingXg": 50,
+      "latestResultDate": "2026-12-03",
       "latestXgDate": "2026-10-25",
       "missingFixtures": [
         {
@@ -264,6 +264,11 @@
           "date": "2026-12-02",
           "home": "Newcastle",
           "away": "Man United"
+        },
+        {
+          "date": "2026-12-03",
+          "home": "Tottenham",
+          "away": "Fulham"
         }
       ]
     },
@@ -559,10 +564,10 @@
       },
       {
         "season": 2026,
-        "rows": 129,
-        "sha256": "5e260242d3dc868bc7b9ef7772a1b3617543b971fe98456ab54b4fcc14a0da69",
-        "shotsRows": 129,
-        "xgRows": 129,
+        "rows": 130,
+        "sha256": "4ebfb0d47637d4c890b0cf4c7680054532120a09f6c15a6989bbd58ca5f387e4",
+        "shotsRows": 130,
+        "xgRows": 130,
         "invalidStatisticsRows": 0,
         "source": "https://www.football-data.co.uk/mmz4281/2627/E0.csv"
       }
@@ -572,10 +577,10 @@
     "promotedToDefault": false,
     "repository": "FoXsYsOfficial1909/Footpredict",
     "sourceCommit": "e4469d0994817436814f68781d2d789b0b6326c1",
-    "runId": "47252202237",
+    "runId": "47505818581",
     "runAttempt": "1",
-    "runUrl": "https://github.com/FoXsYsOfficial1909/Footpredict/actions/runs/47252202237",
-    "reportUrl": "https://raw.githubusercontent.com/FoXsYsOfficial1909/Footpredict/xg-data-reports/runs/47252202237-1.json"
+    "runUrl": "https://github.com/FoXsYsOfficial1909/Footpredict/actions/runs/47505818581",
+    "reportUrl": "https://raw.githubusercontent.com/FoXsYsOfficial1909/Footpredict/xg-data-reports/runs/47505818581-1.json"
   },
   "lastAccepted": {
     "schemaVersion": 1,
