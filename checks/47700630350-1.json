@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "protocol": "continuous-training-1",
+  "checkedAt": "2026-12-06T20:56:10.656536+00:00",
+  "asOf": "2026-12-06",
+  "league": "PL",
+  "division": "E0",
+  "method": "goals",
+  "promotedToDefault": false,
+  "trainingFingerprint": "f8b18b325df5a1cd5a3275f2ea885bb35ba90b81170537620852d4580ef39a0d",
+  "inputMatches": 4310,
+  "trainingCutoffExclusive": "2026-12-05",
+  "latestInputMatch": "2026-12-03",
+  "status": "unchanged",
+  "modelSha256": "70806f90f32c9d14b8b600b89efc5e5a4503651b0d7451ef030526bbe3a8e63a",
+  "reason": "inputs_and_daily_cutoff_unchanged",
+  "repository": "FoXsYsOfficial1909/Footpredict",
+  "runId": "47700630350",
+  "runAttempt": "1",
+  "sourceCommit": "e4469d0994817436814f68781d2d789b0b6326c1",
+  "runUrl": "https://github.com/FoXsYsOfficial1909/Footpredict/actions/runs/47700630350"
+}
