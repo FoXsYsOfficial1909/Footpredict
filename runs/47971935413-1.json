@@ -1,0 +1,78 @@
+{
+  "schemaVersion": 1,
+  "protocol": "championship-shots-nightly-1",
+  "status": "success",
+  "league": "ELC",
+  "division": "E1",
+  "method": "shots_on_target",
+  "asOf": "2026-12-08",
+  "generatedAt": "2026-12-08T02:35:02.632976+00:00",
+  "trainingCutoffExclusive": "2026-12-07",
+  "latestTrainingMatch": "2026-12-06",
+  "trainingMatches": 6300,
+  "poissonTrainingMatches": 1656,
+  "modelVersion": "ELC-shots-candidate-2026-12-08-fb79086bfc3b",
+  "modelSha256": "8a468fe33893e74ecd2c76dcd65d9de73695d1a1394fd3bcd4639f08de032ce1",
+  "dataSha256": "b47318d2f5ddedb4b68cb73e69fc0585eda02e8c245cf7da01c9aa038e9907b9",
+  "goalDataSha256": "ae22f4e43a5949be1a88bba706c54dbf63a8acef86effeec8faa8b88ec168342",
+  "settingsSha256": "b5842ca79238db35fe98fdd36f7d02befdc0cadfb1590beddc2fdce3f1da202c",
+  "planSha256": "340c17901e701530cae346309aaa8ec06409fbc75103b3fcd4371a56f335df25",
+  "codeSha256": "013606ab1de7d4cb6164906258d738eff455593fa2e99dfd1f28cabf206fbc7c",
+  "evaluation": {
+    "kind": "rolling_historical_procedure",
+    "commonMatches": 121,
+    "from": "2026-10-13",
+    "to": "2026-12-06",
+    "metrics": {
+      "shots": {
+        "n": 121,
+        "brier": 0.6388386639023417,
+        "logloss": 1.0553341429557703,
+        "accuracy": 0.48760330578512395
+      },
+      "goals": {
+        "n": 121,
+        "brier": 0.6455855784225601,
+        "logloss": 1.065119729630231,
+        "accuracy": 0.4793388429752066
+      },
+      "v1": {
+        "n": 121,
+        "brier": 0.6171465812422484,
+        "logloss": 1.02726611093809,
+        "accuracy": 0.5289256198347108
+      },
+      "base": {
+        "n": 121,
+        "brier": 0.6453319467460024,
+        "logloss": 1.0678977521362016,
+        "accuracy": 0.4628099173553719
+      }
+    }
+  },
+  "coverage": {
+    "matches": 6300,
+    "completeShotMatches": 6298,
+    "goalFallbackMatches": 2,
+    "invalidStatisticsMatches": 1
+  },
+  "predictionSha256": "46197d47dfcc9cc738417ae57767004a546cb94f51db3e6e47a69faa530c546e",
+  "historicalGatePassed": false,
+  "durationSeconds": 1.3338992109999879,
+  "timings": {
+    "dataLoadSeconds": 0.35351608299998816,
+    "historicalValidationSeconds": 0.8793383940000012,
+    "finalFitSeconds": 0.014251428999997984
+  },
+  "additionalProviderRequests": 0,
+  "prospectiveValidationRequired": true,
+  "promotedToDefault": false,
+  "trainingFingerprint": "03ebedc371ea937469cd3a01a4dde975c986f0e3e13248efe67aab0e3405c27a",
+  "repository": "FoXsYsOfficial1909/Footpredict",
+  "runId": "47971935413",
+  "runAttempt": "1",
+  "sourceCommit": "e4469d0994817436814f68781d2d789b0b6326c1",
+  "runUrl": "https://github.com/FoXsYsOfficial1909/Footpredict/actions/runs/47971935413",
+  "artifactsUrl": "https://github.com/FoXsYsOfficial1909/Footpredict/actions/runs/47971935413#artifacts",
+  "modelUrl": "https://raw.githubusercontent.com/FoXsYsOfficial1909/Footpredict/championship-shots-training-reports/models/8a468fe33893e74ecd2c76dcd65d9de73695d1a1394fd3bcd4639f08de032ce1.json"
+}
