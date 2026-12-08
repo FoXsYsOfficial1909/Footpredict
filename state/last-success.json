@@ -1,18 +1,18 @@
 {
   "schemaVersion": 1,
-  "inputFingerprint": "61c7800b0c32826611f2b270b91a0db69b88fe9eeb1c5f7a07ac904950bb8d1a",
-  "reportSha256": "e7a53d02c5de7c71abeb73b43cfdbc1f91bf2dc3507133b1082e2dc92f3fbb19",
+  "inputFingerprint": "46e28649cf8b3cbebd4377cb46d9a1b57b715bd1ec5e79f8c26d4dfea688c277",
+  "reportSha256": "1a4e024071bc3621335135434e7be6750479c5d825b9521fdf6eb700989258a3",
   "report": {
     "schemaVersion": 1,
     "protocol": "automatic-experiments-1",
     "status": "success",
-    "generatedAt": "2026-12-05T08:27:31.088232+00:00",
-    "evaluatedAt": "2026-12-05T08:27:31.088232+00:00",
-    "inputFingerprint": "61c7800b0c32826611f2b270b91a0db69b88fe9eeb1c5f7a07ac904950bb8d1a",
-    "dataSha256": "afaead16aa127a9bd6ad01bc9dda8560039d1e9828b59b9ec690a4dde2dd95dd",
+    "generatedAt": "2026-12-08T02:35:41.102005+00:00",
+    "evaluatedAt": "2026-12-08T02:35:41.102005+00:00",
+    "inputFingerprint": "46e28649cf8b3cbebd4377cb46d9a1b57b715bd1ec5e79f8c26d4dfea688c277",
+    "dataSha256": "66c38de94cfcad00aa2beafd6f841ab24f2fa82bebc742bcf80674b98b452ae3",
     "planSha256": "3f419f00e4084dda224fad419f4add21afe151dee14cdcbeff0c50fc3a42fd78",
     "codeSha256": "a7afbee42a7e473e079d7f7e17b6a151d9b158e004c7b622a49c4be049e32914",
-    "evaluationCutoffExclusive": "2026-12-04",
+    "evaluationCutoffExclusive": "2026-12-07",
     "selection": {
       "baseline": {
         "n": 736,
@@ -57,32 +57,32 @@
         }
       ],
       "chosen": null,
-      "inputFingerprint": "61c7800b0c32826611f2b270b91a0db69b88fe9eeb1c5f7a07ac904950bb8d1a",
+      "inputFingerprint": "46e28649cf8b3cbebd4377cb46d9a1b57b715bd1ec5e79f8c26d4dfea688c277",
       "planSha256": "3f419f00e4084dda224fad419f4add21afe151dee14cdcbeff0c50fc3a42fd78",
       "codeSha256": "a7afbee42a7e473e079d7f7e17b6a151d9b158e004c7b622a49c4be049e32914",
       "auditComputedAfterSelection": true
     },
     "sourceFreshness": {
       "season": 2026,
-      "completedMatches": 130,
+      "completedMatches": 140,
       "matchedXg": 80,
-      "missingXg": 50,
+      "missingXg": 60,
       "latestXgDate": "2026-10-25",
-      "latestResultDate": "2026-12-03",
-      "dataAgeDays": 41,
+      "latestResultDate": "2026-12-06",
+      "dataAgeDays": 44,
       "incomplete": true,
       "sourceStatus": "stale",
-      "sourceCheckedAt": "2026-12-04T02:31:37.761742Z",
+      "sourceCheckedAt": "2026-12-07T10:30:08.308335Z",
       "sourceDataStatus": "stale",
-      "cohortCutoffExclusive": "2026-12-04",
+      "cohortCutoffExclusive": "2026-12-07",
       "eligibleForEvaluation": {
         "season": 2026,
-        "completedMatches": 130,
+        "completedMatches": 140,
         "matchedXg": 80,
-        "missingXg": 50,
+        "missingXg": 60,
         "latestXgDate": "2026-10-25",
-        "latestResultDate": "2026-12-03",
-        "dataAgeDays": 41,
+        "latestResultDate": "2026-12-06",
+        "dataAgeDays": 44,
         "incomplete": true
       }
     },
@@ -189,10 +189,10 @@
         },
         {
           "season": 2026,
-          "rows": 130,
-          "sha256": "4ebfb0d47637d4c890b0cf4c7680054532120a09f6c15a6989bbd58ca5f387e4",
-          "shotsRows": 130,
-          "xgRows": 130,
+          "rows": 140,
+          "sha256": "2e2fc17ac4a0772c7b62f97cf5713cb636c442b70a7bf6de029c9d9fb7ad2aab",
+          "shotsRows": 140,
+          "xgRows": 140,
           "invalidStatisticsRows": 0,
           "source": "https://www.football-data.co.uk/mmz4281/2627/E0.csv"
         }
@@ -201,7 +201,7 @@
       "join": {
         "source": "Validated Understat match observations",
         "providerMixing": false,
-        "referenceMatches": 4310,
+        "referenceMatches": 4320,
         "archiveMatches": 2740,
         "matched": 2740,
         "unmatchedArchiveMatches": 0,
@@ -274,9 +274,9 @@
             "scoreConflicts": 0
           },
           "2026": {
-            "referenceMatches": 130,
+            "referenceMatches": 140,
             "matched": 80,
-            "missing": 50,
+            "missing": 60,
             "scoreConflicts": 0
           }
         },
@@ -286,9 +286,9 @@
       "xgSource": {
         "schemaVersion": 1,
         "normalizedMatchesSha256": "4fc439e87c145c44bd0d970c8ccb2339be91b0a64d360285c3716097d0254153",
-        "preparedAt": "2026-12-05T08:27:30.601679+00:00",
+        "preparedAt": "2026-12-08T02:35:40.632243+00:00",
         "sourceUrl": "https://raw.githubusercontent.com/FoXsYsOfficial1909/Footpredict/xg-data-reports/datasets/4fc439e87c145c44bd0d970c8ccb2339be91b0a64d360285c3716097d0254153.json",
-        "sourceReportSha256": "1c0a57195f30bc304b9ca1b6e6136931649845c4954d3c73f1f18ab11d11b0b0",
+        "sourceReportSha256": "acf24287b08c73a6e1300fc81a8154d69943d71ed834486e87f18ac80f56dc6d",
         "acceptedSource": {
           "schemaVersion": 1,
           "status": "success",
@@ -379,14 +379,14 @@
         },
         "sourceFreshness": {
           "sourceStatus": "stale",
-          "sourceCheckedAt": "2026-12-04T02:31:37.761742Z",
+          "sourceCheckedAt": "2026-12-07T10:30:08.308335Z",
           "lastAcceptedAt": "2026-11-06T04:05:14.787131Z",
           "dataLastMatchDate": "2026-10-25",
-          "dataAgeDays": 41,
+          "dataAgeDays": 44,
           "season": 2026,
-          "completedMatches": 130,
+          "completedMatches": 140,
           "matchedXg": 80,
-          "missingXg": 50,
+          "missingXg": 60,
           "status": "stale"
         },
         "referenceSources": [
@@ -615,10 +615,10 @@
             "division": "E0",
             "league": "PL",
             "url": "https://www.football-data.co.uk/mmz4281/2627/E0.csv",
-            "sha256": "4ebfb0d47637d4c890b0cf4c7680054532120a09f6c15a6989bbd58ca5f387e4",
-            "rows": 130,
+            "sha256": "2e2fc17ac4a0772c7b62f97cf5713cb636c442b70a7bf6de029c9d9fb7ad2aab",
+            "rows": 140,
             "first_date": "2026-08-21",
-            "last_date": "2026-12-03",
+            "last_date": "2026-12-06",
             "used_columns": [
               "Div",
               "Date",
@@ -634,7 +634,7 @@
         "join": {
           "source": "Validated Understat match observations",
           "providerMixing": false,
-          "referenceMatches": 4310,
+          "referenceMatches": 4320,
           "archiveMatches": 2740,
           "matched": 2740,
           "unmatchedArchiveMatches": 0,
@@ -707,9 +707,9 @@
               "scoreConflicts": 0
             },
             "2026": {
-              "referenceMatches": 130,
+              "referenceMatches": 140,
               "matched": 80,
-              "missing": 50,
+              "missing": 60,
               "scoreConflicts": 0
             }
           },
@@ -717,9 +717,9 @@
           "excludedNearDateCandidates": []
         },
         "promotedToDefault": false,
-        "referenceSnapshotSha256": "9e3e6aec749dff32d756f33de7257e82727aaca2df97f4164ddd69ebe1f99e17",
-        "referenceSnapshotUncompressedSha256": "8ccc6e2d6cb16f525b9eec9c967c1c6746da22520cdee072a8ef69e5034d9c78",
-        "referenceSnapshotRows": 4310
+        "referenceSnapshotSha256": "b49da99c7c117690077e6dd7d656b4719dc3454f76805f75a02259b6517682af",
+        "referenceSnapshotUncompressedSha256": "3893a7cade9cd17258583dc708a057109e9218d71b23a5b0e3d903d0093c1c6c",
+        "referenceSnapshotRows": 4320
       }
     },
     "promotedToDefault": false,
@@ -832,19 +832,19 @@
       }
     },
     "recentMonitoring": {
-      "commonMatches": 119,
-      "targets": 130,
+      "commonMatches": 129,
+      "targets": 140,
       "metrics": {
         "baseline": {
-          "n": 119,
-          "brier": 0.6153214458142185,
-          "logloss": 1.0241715729618892,
-          "accuracy": 0.4789915966386555
+          "n": 129,
+          "brier": 0.6246511048713663,
+          "logloss": 1.0381750610489888,
+          "accuracy": 0.4573643410852713
         }
       },
       "errorAnalysis": {
-        "commonMatches": 119,
-        "incorrectTopOutcomes": 62,
+        "commonMatches": 129,
+        "incorrectTopOutcomes": 70,
         "confusionMatrix": {
           "labels": [
             "home",
@@ -855,9 +855,9 @@
           "columns": "actual",
           "counts": [
             [
-              44,
-              26,
-              20
+              46,
+              29,
+              22
             ],
             [
               0,
@@ -865,14 +865,26 @@
               0
             ],
             [
-              7,
-              9,
+              8,
+              11,
               13
             ]
           ]
         },
         "incorrectWithConfidenceAtLeast60Percent": 0,
         "largestProbabilityErrors": [
+          {
+            "date": "2026-12-05",
+            "home": "Bournemouth",
+            "away": "Hull",
+            "actual": 2,
+            "probabilities": [
+              0.5861688789548637,
+              0.23816825146165466,
+              0.1756628695834816
+            ],
+            "logloss": 1.7391886346167962
+          },
           {
             "date": "2026-11-29",
             "home": "Brighton",
@@ -898,6 +910,18 @@
             "logloss": 1.5050787832094616
           },
           {
+            "date": "2026-12-06",
+            "home": "Newcastle",
+            "away": "Sunderland",
+            "actual": 2,
+            "probabilities": [
+              0.5172942586057179,
+              0.2597067447585049,
+              0.22299899663577732
+            ],
+            "logloss": 1.5005880069232738
+          },
+          {
             "date": "2026-10-31",
             "home": "Man City",
             "away": "Brighton",
@@ -908,40 +932,16 @@
               0.22416981161185276
             ],
             "logloss": 1.495351426777411
-          },
-          {
-            "date": "2026-11-21",
-            "home": "Man City",
-            "away": "Fulham",
-            "actual": 1,
-            "probabilities": [
-              0.597453402210446,
-              0.23050076213516027,
-              0.1720458356543938
-            ],
-            "logloss": 1.4675011101076885
-          },
-          {
-            "date": "2026-08-29",
-            "home": "Liverpool",
-            "away": "Nott'm Forest",
-            "actual": 1,
-            "probabilities": [
-              0.587604053385177,
-              0.2306181820381623,
-              0.18177776457666078
-            ],
-            "logloss": 1.466991827602497
           }
         ]
       }
     },
     "cacheStats": {
-      "hits": 2789,
-      "misses": 1,
+      "hits": 2790,
+      "misses": 10,
       "corrupt": 0,
-      "fits": 1
+      "fits": 2
     },
-    "durationSeconds": 10.545736196000007
+    "durationSeconds": 10.680127765000002
   }
 }
