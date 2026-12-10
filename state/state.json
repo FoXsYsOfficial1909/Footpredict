@@ -5362,11 +5362,11 @@
     }
   },
   "training": {
-    "inputFingerprint": "cbfe4fbf88ff403c78fce950f7aa306338ed25916acd43236d58562e040589e4",
-    "modelSha256": "4f522c5278f3e5d255489fa4b1517e97c4bd1554e9a23bc1778d49d3ff8e551a",
-    "modelVersion": "neural-agent-2026-12-08-0bd74f06f9e5",
-    "trainedAt": "2026-12-08T02:39:29.644471+00:00",
-    "monitoringEvaluatedAt": "2026-12-08T02:39:29.644471+00:00",
-    "trainingMatches": 13204
+    "inputFingerprint": "151a148dc5c16270b7536178a6f62e90cb1b8c2e5f0b0c1a417abf38a418e36b",
+    "modelSha256": "a335ac5ab210d911e251ce70ca7091d95204abed120d4a1020a898b8aa0016d3",
+    "modelVersion": "neural-agent-2026-12-10-6bf0af52d7c5",
+    "trainedAt": "2026-12-10T03:46:27.688585+00:00",
+    "monitoringEvaluatedAt": "2026-12-10T03:46:27.688585+00:00",
+    "trainingMatches": 13212
   }
 }
