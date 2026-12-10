@@ -7,76 +7,76 @@
     "league": "ELC",
     "division": "E1",
     "method": "shots_on_target",
-    "asOf": "2026-12-09",
-    "generatedAt": "2026-12-09T11:59:26.010421+00:00",
-    "trainingCutoffExclusive": "2026-12-08",
-    "latestTrainingMatch": "2026-12-06",
-    "trainingMatches": 6300,
-    "poissonTrainingMatches": 1655,
-    "modelVersion": "ELC-shots-candidate-2026-12-09-30ae357465c7",
-    "modelSha256": "77e08e97f7159771f6bf96093dbfcb88b9b45407a1d3234bedb21ef49062d059",
-    "dataSha256": "b47318d2f5ddedb4b68cb73e69fc0585eda02e8c245cf7da01c9aa038e9907b9",
-    "goalDataSha256": "ae22f4e43a5949be1a88bba706c54dbf63a8acef86effeec8faa8b88ec168342",
+    "asOf": "2026-12-10",
+    "generatedAt": "2026-12-10T03:39:55.585652+00:00",
+    "trainingCutoffExclusive": "2026-12-09",
+    "latestTrainingMatch": "2026-12-08",
+    "trainingMatches": 6308,
+    "poissonTrainingMatches": 1652,
+    "modelVersion": "ELC-shots-candidate-2026-12-10-4887cec0bfbd",
+    "modelSha256": "a32140d3a91424b705c3b1b3bdcd113034a6741a3fb99db81165da6c554942bf",
+    "dataSha256": "d1aeb8b02d23a23c6cd4f85c1f1c8727ab310181dbacd883b33368d0b933dfff",
+    "goalDataSha256": "a6daad2564e46e8b60df830c0f9f6b7faa48d41300c27f203607a8cd540c19b8",
     "settingsSha256": "b5842ca79238db35fe98fdd36f7d02befdc0cadfb1590beddc2fdce3f1da202c",
     "planSha256": "340c17901e701530cae346309aaa8ec06409fbc75103b3fcd4371a56f335df25",
     "codeSha256": "013606ab1de7d4cb6164906258d738eff455593fa2e99dfd1f28cabf206fbc7c",
     "evaluation": {
       "kind": "rolling_historical_procedure",
       "commonMatches": 121,
-      "from": "2026-10-13",
-      "to": "2026-12-06",
+      "from": "2026-10-14",
+      "to": "2026-12-08",
       "metrics": {
         "shots": {
           "n": 121,
-          "brier": 0.6388402982531975,
-          "logloss": 1.0553364058781165,
-          "accuracy": 0.48760330578512395
+          "brier": 0.6398305899187712,
+          "logloss": 1.056389403656558,
+          "accuracy": 0.4793388429752066
         },
         "goals": {
           "n": 121,
-          "brier": 0.645585616380083,
-          "logloss": 1.0651196479033211,
-          "accuracy": 0.4793388429752066
+          "brier": 0.6440326421025163,
+          "logloss": 1.062019764806391,
+          "accuracy": 0.47107438016528924
         },
         "v1": {
           "n": 121,
-          "brier": 0.6171465812422484,
-          "logloss": 1.02726611093809,
-          "accuracy": 0.5289256198347108
+          "brier": 0.6264876983386283,
+          "logloss": 1.0395012780198842,
+          "accuracy": 0.5206611570247934
         },
         "base": {
           "n": 121,
-          "brier": 0.6453319467460024,
-          "logloss": 1.0678977521362016,
-          "accuracy": 0.4628099173553719
+          "brier": 0.6495589730275971,
+          "logloss": 1.0740592628172405,
+          "accuracy": 0.45454545454545453
         }
       }
     },
     "coverage": {
-      "matches": 6300,
-      "completeShotMatches": 6298,
+      "matches": 6308,
+      "completeShotMatches": 6306,
       "goalFallbackMatches": 2,
       "invalidStatisticsMatches": 1
     },
-    "predictionSha256": "c5d31c6bc3d34ab3dc238b3e399512496ee63453145fb6dc47cc3dbe278d123c",
+    "predictionSha256": "6c930a68b174e6c86ac2a39edb53de9fe49212923338540ec0c63e0949a2206d",
     "historicalGatePassed": false,
-    "durationSeconds": 2.403807426,
+    "durationSeconds": 2.1752881489999965,
     "timings": {
-      "dataLoadSeconds": 0.6070668899999987,
-      "historicalValidationSeconds": 1.6254732780000012,
-      "finalFitSeconds": 0.027818383999999696
+      "dataLoadSeconds": 0.5450140549999958,
+      "historicalValidationSeconds": 1.4926751250000052,
+      "finalFitSeconds": 0.024193904000000543
     },
     "additionalProviderRequests": 0,
     "prospectiveValidationRequired": true,
     "promotedToDefault": false,
-    "trainingFingerprint": "85761c0d202c65023306b7dc5923c992c5ef4d1e7ea270b5df37d1d2f74b338b",
+    "trainingFingerprint": "ed6391367eb21a578f0d9b1d1d7b7d096c661b0af084abe1cc738a769d2a56aa",
     "repository": "FoXsYsOfficial1909/Footpredict",
-    "runId": "48296862039",
+    "runId": "48466016370",
     "runAttempt": "1",
     "sourceCommit": "e4469d0994817436814f68781d2d789b0b6326c1",
-    "runUrl": "https://github.com/FoXsYsOfficial1909/Footpredict/actions/runs/48296862039",
-    "artifactsUrl": "https://github.com/FoXsYsOfficial1909/Footpredict/actions/runs/48296862039#artifacts",
-    "modelUrl": "https://raw.githubusercontent.com/FoXsYsOfficial1909/Footpredict/championship-shots-training-reports/models/77e08e97f7159771f6bf96093dbfcb88b9b45407a1d3234bedb21ef49062d059.json"
+    "runUrl": "https://github.com/FoXsYsOfficial1909/Footpredict/actions/runs/48466016370",
+    "artifactsUrl": "https://github.com/FoXsYsOfficial1909/Footpredict/actions/runs/48466016370#artifacts",
+    "modelUrl": "https://raw.githubusercontent.com/FoXsYsOfficial1909/Footpredict/championship-shots-training-reports/models/a32140d3a91424b705c3b1b3bdcd113034a6741a3fb99db81165da6c554942bf.json"
   },
   "latestSuccessful": {
     "schemaVersion": 1,
@@ -85,97 +85,97 @@
     "league": "ELC",
     "division": "E1",
     "method": "shots_on_target",
-    "asOf": "2026-12-09",
-    "generatedAt": "2026-12-09T11:59:26.010421+00:00",
-    "trainingCutoffExclusive": "2026-12-08",
-    "latestTrainingMatch": "2026-12-06",
-    "trainingMatches": 6300,
-    "poissonTrainingMatches": 1655,
-    "modelVersion": "ELC-shots-candidate-2026-12-09-30ae357465c7",
-    "modelSha256": "77e08e97f7159771f6bf96093dbfcb88b9b45407a1d3234bedb21ef49062d059",
-    "dataSha256": "b47318d2f5ddedb4b68cb73e69fc0585eda02e8c245cf7da01c9aa038e9907b9",
-    "goalDataSha256": "ae22f4e43a5949be1a88bba706c54dbf63a8acef86effeec8faa8b88ec168342",
+    "asOf": "2026-12-10",
+    "generatedAt": "2026-12-10T03:39:55.585652+00:00",
+    "trainingCutoffExclusive": "2026-12-09",
+    "latestTrainingMatch": "2026-12-08",
+    "trainingMatches": 6308,
+    "poissonTrainingMatches": 1652,
+    "modelVersion": "ELC-shots-candidate-2026-12-10-4887cec0bfbd",
+    "modelSha256": "a32140d3a91424b705c3b1b3bdcd113034a6741a3fb99db81165da6c554942bf",
+    "dataSha256": "d1aeb8b02d23a23c6cd4f85c1f1c8727ab310181dbacd883b33368d0b933dfff",
+    "goalDataSha256": "a6daad2564e46e8b60df830c0f9f6b7faa48d41300c27f203607a8cd540c19b8",
     "settingsSha256": "b5842ca79238db35fe98fdd36f7d02befdc0cadfb1590beddc2fdce3f1da202c",
     "planSha256": "340c17901e701530cae346309aaa8ec06409fbc75103b3fcd4371a56f335df25",
     "codeSha256": "013606ab1de7d4cb6164906258d738eff455593fa2e99dfd1f28cabf206fbc7c",
     "evaluation": {
       "kind": "rolling_historical_procedure",
       "commonMatches": 121,
-      "from": "2026-10-13",
-      "to": "2026-12-06",
+      "from": "2026-10-14",
+      "to": "2026-12-08",
       "metrics": {
         "shots": {
           "n": 121,
-          "brier": 0.6388402982531975,
-          "logloss": 1.0553364058781165,
-          "accuracy": 0.48760330578512395
+          "brier": 0.6398305899187712,
+          "logloss": 1.056389403656558,
+          "accuracy": 0.4793388429752066
         },
         "goals": {
           "n": 121,
-          "brier": 0.645585616380083,
-          "logloss": 1.0651196479033211,
-          "accuracy": 0.4793388429752066
+          "brier": 0.6440326421025163,
+          "logloss": 1.062019764806391,
+          "accuracy": 0.47107438016528924
         },
         "v1": {
           "n": 121,
-          "brier": 0.6171465812422484,
-          "logloss": 1.02726611093809,
-          "accuracy": 0.5289256198347108
+          "brier": 0.6264876983386283,
+          "logloss": 1.0395012780198842,
+          "accuracy": 0.5206611570247934
         },
         "base": {
           "n": 121,
-          "brier": 0.6453319467460024,
-          "logloss": 1.0678977521362016,
-          "accuracy": 0.4628099173553719
+          "brier": 0.6495589730275971,
+          "logloss": 1.0740592628172405,
+          "accuracy": 0.45454545454545453
         }
       }
     },
     "coverage": {
-      "matches": 6300,
-      "completeShotMatches": 6298,
+      "matches": 6308,
+      "completeShotMatches": 6306,
       "goalFallbackMatches": 2,
       "invalidStatisticsMatches": 1
     },
-    "predictionSha256": "c5d31c6bc3d34ab3dc238b3e399512496ee63453145fb6dc47cc3dbe278d123c",
+    "predictionSha256": "6c930a68b174e6c86ac2a39edb53de9fe49212923338540ec0c63e0949a2206d",
     "historicalGatePassed": false,
-    "durationSeconds": 2.403807426,
+    "durationSeconds": 2.1752881489999965,
     "timings": {
-      "dataLoadSeconds": 0.6070668899999987,
-      "historicalValidationSeconds": 1.6254732780000012,
-      "finalFitSeconds": 0.027818383999999696
+      "dataLoadSeconds": 0.5450140549999958,
+      "historicalValidationSeconds": 1.4926751250000052,
+      "finalFitSeconds": 0.024193904000000543
     },
     "additionalProviderRequests": 0,
     "prospectiveValidationRequired": true,
     "promotedToDefault": false,
-    "trainingFingerprint": "85761c0d202c65023306b7dc5923c992c5ef4d1e7ea270b5df37d1d2f74b338b",
+    "trainingFingerprint": "ed6391367eb21a578f0d9b1d1d7b7d096c661b0af084abe1cc738a769d2a56aa",
     "repository": "FoXsYsOfficial1909/Footpredict",
-    "runId": "48296862039",
+    "runId": "48466016370",
     "runAttempt": "1",
     "sourceCommit": "e4469d0994817436814f68781d2d789b0b6326c1",
-    "runUrl": "https://github.com/FoXsYsOfficial1909/Footpredict/actions/runs/48296862039",
-    "artifactsUrl": "https://github.com/FoXsYsOfficial1909/Footpredict/actions/runs/48296862039#artifacts",
-    "modelUrl": "https://raw.githubusercontent.com/FoXsYsOfficial1909/Footpredict/championship-shots-training-reports/models/77e08e97f7159771f6bf96093dbfcb88b9b45407a1d3234bedb21ef49062d059.json"
+    "runUrl": "https://github.com/FoXsYsOfficial1909/Footpredict/actions/runs/48466016370",
+    "artifactsUrl": "https://github.com/FoXsYsOfficial1909/Footpredict/actions/runs/48466016370#artifacts",
+    "modelUrl": "https://raw.githubusercontent.com/FoXsYsOfficial1909/Footpredict/championship-shots-training-reports/models/a32140d3a91424b705c3b1b3bdcd113034a6741a3fb99db81165da6c554942bf.json"
   },
   "latestCheck": {
     "schemaVersion": 1,
     "protocol": "continuous-training-1",
-    "checkedAt": "2026-12-09T11:59:22.209686+00:00",
-    "asOf": "2026-12-09",
+    "checkedAt": "2026-12-10T03:39:51.384042+00:00",
+    "asOf": "2026-12-10",
     "league": "ELC",
     "division": "E1",
     "method": "shots_on_target",
     "promotedToDefault": false,
-    "trainingFingerprint": "85761c0d202c65023306b7dc5923c992c5ef4d1e7ea270b5df37d1d2f74b338b",
-    "inputMatches": 6300,
-    "trainingCutoffExclusive": "2026-12-08",
-    "latestInputMatch": "2026-12-06",
+    "trainingFingerprint": "ed6391367eb21a578f0d9b1d1d7b7d096c661b0af084abe1cc738a769d2a56aa",
+    "inputMatches": 6308,
+    "trainingCutoffExclusive": "2026-12-09",
+    "latestInputMatch": "2026-12-08",
     "status": "trained",
-    "modelSha256": "77e08e97f7159771f6bf96093dbfcb88b9b45407a1d3234bedb21ef49062d059",
+    "modelSha256": "a32140d3a91424b705c3b1b3bdcd113034a6741a3fb99db81165da6c554942bf",
     "reason": "inputs_settings_code_or_daily_cutoff_changed",
     "repository": "FoXsYsOfficial1909/Footpredict",
-    "runId": "48296862039",
+    "runId": "48466016370",
     "runAttempt": "1",
     "sourceCommit": "e4469d0994817436814f68781d2d789b0b6326c1",
-    "runUrl": "https://github.com/FoXsYsOfficial1909/Footpredict/actions/runs/48296862039"
+    "runUrl": "https://github.com/FoXsYsOfficial1909/Footpredict/actions/runs/48466016370"
   }
 }
