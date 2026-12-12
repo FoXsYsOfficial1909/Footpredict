@@ -4,14 +4,14 @@
     "schemaVersion": 1,
     "protocol": "nightly-fixed-settings-1",
     "status": "success",
-    "asOf": "2026-12-11",
-    "generatedAt": "2026-12-11T15:47:48.336881+00:00",
-    "trainingCutoffExclusive": "2026-12-10",
+    "asOf": "2026-12-12",
+    "generatedAt": "2026-12-12T09:56:01.458724+00:00",
+    "trainingCutoffExclusive": "2026-12-11",
     "latestTrainingMatch": "2026-12-06",
     "trainingMatches": 4320,
     "poissonTrainingMatches": 1120,
-    "modelVersion": "ensemble-candidate-2026-12-11-46794af1dcc7",
-    "modelSha256": "ebc76080ba927f688156014b68d5d28c6d50d09fc95dd04ee588d08f7126bff1",
+    "modelVersion": "ensemble-candidate-2026-12-12-4d84e4191a89",
+    "modelSha256": "46980ce8c2c633a165a04b026c09da666c66383c94a01c47fdaaa8d7ac271cfa",
     "dataSha256": "aa85f6092cb236c230765e09fe003ecce76c921bfd1d40bb8c6def834ccb80d9",
     "settingsSha256": "bdc6f29f3ab8db55cbdcd861fee4cd280103b18c5dcf231a96575decff8b96cd",
     "codeSha256": "934eeebbabd2b60effb47d65859b1b2adbb16fcfa2c036730ec51cc21390ed37",
@@ -26,8 +26,8 @@
       "metrics": {
         "candidate": {
           "n": 114,
-          "brier": 0.6375734210084028,
-          "logloss": 1.0583772594647034,
+          "brier": 0.6375723348782396,
+          "logloss": 1.0583757741773183,
           "accuracy": 0.43859649122807015
         },
         "v1": {
@@ -43,39 +43,39 @@
           "accuracy": 0.42105263157894735
         }
       },
-      "poissonFitSeconds": 0.18728617300001815
+      "poissonFitSeconds": 0.10232070400000737
     },
-    "durationSeconds": 0.7519513609999535,
+    "durationSeconds": 0.4361819330000003,
     "promotedToDefault": false,
     "prospectiveValidationRequired": true,
-    "computeSeconds": 0.6383568930000365,
+    "computeSeconds": 0.36338333800000555,
     "timings": {
-      "referencePreparationSeconds": 0.41492856200000006,
-      "historicalValidationSeconds": 0.20331957299998749,
-      "finalFitSeconds": 0.007640829000024496,
-      "dataLoadSeconds": 0.11357748699998638
+      "referencePreparationSeconds": 0.239240745999993,
+      "historicalValidationSeconds": 0.1116748010000066,
+      "finalFitSeconds": 0.004143231000000469,
+      "dataLoadSeconds": 0.07278013900000246
     },
-    "trainingFingerprint": "18d81472f3196b23a94f2ef91ebb558e0abe593b27db32ae15df0b744cf5c33b",
+    "trainingFingerprint": "5bedce06ac7e975fe6cf7cb7be3f6341d0c1c94cffe74e39e6fc83260327196c",
     "repository": "FoXsYsOfficial1909/Footpredict",
-    "runId": "48817452310",
+    "runId": "48960298127",
     "runAttempt": "1",
     "sourceCommit": "e4469d0994817436814f68781d2d789b0b6326c1",
-    "runUrl": "https://github.com/FoXsYsOfficial1909/Footpredict/actions/runs/48817452310",
-    "artifactsUrl": "https://github.com/FoXsYsOfficial1909/Footpredict/actions/runs/48817452310#artifacts",
-    "modelUrl": "https://raw.githubusercontent.com/FoXsYsOfficial1909/Footpredict/training-reports/models/ebc76080ba927f688156014b68d5d28c6d50d09fc95dd04ee588d08f7126bff1.json"
+    "runUrl": "https://github.com/FoXsYsOfficial1909/Footpredict/actions/runs/48960298127",
+    "artifactsUrl": "https://github.com/FoXsYsOfficial1909/Footpredict/actions/runs/48960298127#artifacts",
+    "modelUrl": "https://raw.githubusercontent.com/FoXsYsOfficial1909/Footpredict/training-reports/models/46980ce8c2c633a165a04b026c09da666c66383c94a01c47fdaaa8d7ac271cfa.json"
   },
   "latestSuccessful": {
     "schemaVersion": 1,
     "protocol": "nightly-fixed-settings-1",
     "status": "success",
-    "asOf": "2026-12-11",
-    "generatedAt": "2026-12-11T15:47:48.336881+00:00",
-    "trainingCutoffExclusive": "2026-12-10",
+    "asOf": "2026-12-12",
+    "generatedAt": "2026-12-12T09:56:01.458724+00:00",
+    "trainingCutoffExclusive": "2026-12-11",
     "latestTrainingMatch": "2026-12-06",
     "trainingMatches": 4320,
     "poissonTrainingMatches": 1120,
-    "modelVersion": "ensemble-candidate-2026-12-11-46794af1dcc7",
-    "modelSha256": "ebc76080ba927f688156014b68d5d28c6d50d09fc95dd04ee588d08f7126bff1",
+    "modelVersion": "ensemble-candidate-2026-12-12-4d84e4191a89",
+    "modelSha256": "46980ce8c2c633a165a04b026c09da666c66383c94a01c47fdaaa8d7ac271cfa",
     "dataSha256": "aa85f6092cb236c230765e09fe003ecce76c921bfd1d40bb8c6def834ccb80d9",
     "settingsSha256": "bdc6f29f3ab8db55cbdcd861fee4cd280103b18c5dcf231a96575decff8b96cd",
     "codeSha256": "934eeebbabd2b60effb47d65859b1b2adbb16fcfa2c036730ec51cc21390ed37",
@@ -90,8 +90,8 @@
       "metrics": {
         "candidate": {
           "n": 114,
-          "brier": 0.6375734210084028,
-          "logloss": 1.0583772594647034,
+          "brier": 0.6375723348782396,
+          "logloss": 1.0583757741773183,
           "accuracy": 0.43859649122807015
         },
         "v1": {
@@ -107,47 +107,47 @@
           "accuracy": 0.42105263157894735
         }
       },
-      "poissonFitSeconds": 0.18728617300001815
+      "poissonFitSeconds": 0.10232070400000737
     },
-    "durationSeconds": 0.7519513609999535,
+    "durationSeconds": 0.4361819330000003,
     "promotedToDefault": false,
     "prospectiveValidationRequired": true,
-    "computeSeconds": 0.6383568930000365,
+    "computeSeconds": 0.36338333800000555,
     "timings": {
-      "referencePreparationSeconds": 0.41492856200000006,
-      "historicalValidationSeconds": 0.20331957299998749,
-      "finalFitSeconds": 0.007640829000024496,
-      "dataLoadSeconds": 0.11357748699998638
+      "referencePreparationSeconds": 0.239240745999993,
+      "historicalValidationSeconds": 0.1116748010000066,
+      "finalFitSeconds": 0.004143231000000469,
+      "dataLoadSeconds": 0.07278013900000246
     },
-    "trainingFingerprint": "18d81472f3196b23a94f2ef91ebb558e0abe593b27db32ae15df0b744cf5c33b",
+    "trainingFingerprint": "5bedce06ac7e975fe6cf7cb7be3f6341d0c1c94cffe74e39e6fc83260327196c",
     "repository": "FoXsYsOfficial1909/Footpredict",
-    "runId": "48817452310",
+    "runId": "48960298127",
     "runAttempt": "1",
     "sourceCommit": "e4469d0994817436814f68781d2d789b0b6326c1",
-    "runUrl": "https://github.com/FoXsYsOfficial1909/Footpredict/actions/runs/48817452310",
-    "artifactsUrl": "https://github.com/FoXsYsOfficial1909/Footpredict/actions/runs/48817452310#artifacts",
-    "modelUrl": "https://raw.githubusercontent.com/FoXsYsOfficial1909/Footpredict/training-reports/models/ebc76080ba927f688156014b68d5d28c6d50d09fc95dd04ee588d08f7126bff1.json"
+    "runUrl": "https://github.com/FoXsYsOfficial1909/Footpredict/actions/runs/48960298127",
+    "artifactsUrl": "https://github.com/FoXsYsOfficial1909/Footpredict/actions/runs/48960298127#artifacts",
+    "modelUrl": "https://raw.githubusercontent.com/FoXsYsOfficial1909/Footpredict/training-reports/models/46980ce8c2c633a165a04b026c09da666c66383c94a01c47fdaaa8d7ac271cfa.json"
   },
   "latestCheck": {
     "schemaVersion": 1,
     "protocol": "continuous-training-1",
-    "checkedAt": "2026-12-11T15:47:46.778081+00:00",
-    "asOf": "2026-12-11",
+    "checkedAt": "2026-12-12T09:56:00.164866+00:00",
+    "asOf": "2026-12-12",
     "league": "PL",
     "division": "E0",
     "method": "goals",
     "promotedToDefault": false,
-    "trainingFingerprint": "18d81472f3196b23a94f2ef91ebb558e0abe593b27db32ae15df0b744cf5c33b",
+    "trainingFingerprint": "5bedce06ac7e975fe6cf7cb7be3f6341d0c1c94cffe74e39e6fc83260327196c",
     "inputMatches": 4320,
-    "trainingCutoffExclusive": "2026-12-10",
+    "trainingCutoffExclusive": "2026-12-11",
     "latestInputMatch": "2026-12-06",
     "status": "trained",
-    "modelSha256": "ebc76080ba927f688156014b68d5d28c6d50d09fc95dd04ee588d08f7126bff1",
+    "modelSha256": "46980ce8c2c633a165a04b026c09da666c66383c94a01c47fdaaa8d7ac271cfa",
     "reason": "inputs_settings_code_or_daily_cutoff_changed",
     "repository": "FoXsYsOfficial1909/Footpredict",
-    "runId": "48817452310",
+    "runId": "48960298127",
     "runAttempt": "1",
     "sourceCommit": "e4469d0994817436814f68781d2d789b0b6326c1",
-    "runUrl": "https://github.com/FoXsYsOfficial1909/Footpredict/actions/runs/48817452310"
+    "runUrl": "https://github.com/FoXsYsOfficial1909/Footpredict/actions/runs/48960298127"
   }
 }
