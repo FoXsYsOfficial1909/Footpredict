@@ -5,7 +5,7 @@
     "schemaVersion": 1,
     "protocol": "automatic-experiments-1",
     "status": "unchanged",
-    "generatedAt": "2026-12-14T14:55:53.840716+00:00",
+    "generatedAt": "2026-12-14T16:21:28.863892+00:00",
     "evaluatedAt": "2026-12-08T02:35:41.102005+00:00",
     "inputFingerprint": "46e28649cf8b3cbebd4377cb46d9a1b57b715bd1ec5e79f8c26d4dfea688c277",
     "dataSha256": "66c38de94cfcad00aa2beafd6f841ab24f2fa82bebc742bcf80674b98b452ae3",
@@ -71,7 +71,7 @@
       "dataAgeDays": 50,
       "incomplete": true,
       "sourceStatus": "stale",
-      "sourceCheckedAt": "2026-12-13T14:59:50.470983Z",
+      "sourceCheckedAt": "2026-12-14T16:20:38.595027Z",
       "sourceDataStatus": "stale",
       "cohortCutoffExclusive": "2026-12-13",
       "eligibleForEvaluation": {
@@ -285,9 +285,9 @@
       "xgSource": {
         "schemaVersion": 1,
         "normalizedMatchesSha256": "4fc439e87c145c44bd0d970c8ccb2339be91b0a64d360285c3716097d0254153",
-        "preparedAt": "2026-12-14T14:55:53.352628+00:00",
+        "preparedAt": "2026-12-14T16:21:28.542542+00:00",
         "sourceUrl": "https://raw.githubusercontent.com/FoXsYsOfficial1909/Footpredict/xg-data-reports/datasets/4fc439e87c145c44bd0d970c8ccb2339be91b0a64d360285c3716097d0254153.json",
-        "sourceReportSha256": "55a7def2b92c351825032b1a8e9fc8e84458e642f3d73fa7e9d5347bbefe6288",
+        "sourceReportSha256": "e1be8f402b51fa9e434279c7aab7565ee1c1dc83284b2094cd6dc6edecb17079",
         "acceptedSource": {
           "schemaVersion": 1,
           "status": "success",
@@ -378,7 +378,7 @@
         },
         "sourceFreshness": {
           "sourceStatus": "stale",
-          "sourceCheckedAt": "2026-12-13T14:59:50.470983Z",
+          "sourceCheckedAt": "2026-12-14T16:20:38.595027Z",
           "lastAcceptedAt": "2026-11-06T04:05:14.787131Z",
           "dataLastMatchDate": "2026-10-25",
           "dataAgeDays": 50,
@@ -941,15 +941,15 @@
       "corrupt": 0,
       "fits": 0
     },
-    "durationSeconds": 0.3161184349999928,
+    "durationSeconds": 0.19198210900000134,
     "repository": "FoXsYsOfficial1909/Footpredict",
-    "runId": "49314942547",
+    "runId": "49333593502",
     "runAttempt": "1",
     "sourceCommit": "e4469d0994817436814f68781d2d789b0b6326c1",
-    "runUrl": "https://github.com/FoXsYsOfficial1909/Footpredict/actions/runs/49314942547",
-    "artifactsUrl": "https://github.com/FoXsYsOfficial1909/Footpredict/actions/runs/49314942547#artifacts",
-    "reportSha256": "4a52aac0ffd4d67d244d171dee07e480dbd16a2ee9f89157f69d806b091deb9c",
-    "reportUrl": "https://raw.githubusercontent.com/FoXsYsOfficial1909/Footpredict/experiment-reports/reports/4a52aac0ffd4d67d244d171dee07e480dbd16a2ee9f89157f69d806b091deb9c.json"
+    "runUrl": "https://github.com/FoXsYsOfficial1909/Footpredict/actions/runs/49333593502",
+    "artifactsUrl": "https://github.com/FoXsYsOfficial1909/Footpredict/actions/runs/49333593502#artifacts",
+    "reportSha256": "70d6d0effb513233b8a83c828794a26c296f7dabc76414e0a77bcbf25e5ccc7d",
+    "reportUrl": "https://raw.githubusercontent.com/FoXsYsOfficial1909/Footpredict/experiment-reports/reports/70d6d0effb513233b8a83c828794a26c296f7dabc76414e0a77bcbf25e5ccc7d.json"
   },
   "latestSuccessful": {
     "schemaVersion": 1,
