@@ -6331,6 +6331,15 @@
         "away": 6
       },
       "actual": 2
+    },
+    "560683": {
+      "status": "settled",
+      "checkedAt": "2026-12-14T00:17:28.766Z",
+      "score": {
+        "home": 2,
+        "away": 1
+      },
+      "actual": 0
     }
   },
   "training": {
