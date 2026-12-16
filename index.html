@@ -672,7 +672,7 @@ body:not(.owner-mode) .record-meta { white-space:normal; }
 <p class="credit"><a href="#data" id="ownerToolsLink">Инструменты владельца</a> · FootPredict 2.0 · Данные: <a href="https://www.football-data.org/">football-data.org</a>, <a href="https://fantasy.premierleague.com/">Fantasy Premier League</a>, ESPN и BBC Sport</p>
 </main>
 <script type="module">
-import {renderExplorer,clearExplorer} from './product-v2.js?v=2.1';
+import {renderExplorer,clearExplorer} from './product-v2.js?v=2.2';
 import {predictScore as predict} from './forecast-markets.js';
 import {rounded,topOutcome,validProbabilities} from './forecast-display.js';
 (() => {
@@ -1187,6 +1187,13 @@ $('loadMatches').addEventListener('click',event=>guarded(async()=>{
       preview:g=>{
         const stats=estimateStats(history,g,s.season),calculation=predict(stats);
         return {p:calculation.prob,stats,calculation};
+      },
+      refreshLive:async g=>{
+        const matches=await loadSeason(s.league,s.season);
+        const row=matches.find(x=>x.id===g.id && x.utcDate===g.utcDate &&
+          x.homeTeam?.id===g.homeTeam?.id && x.awayTeam?.id===g.awayTeam?.id);
+        const fetchedAt=loadedSeasons.get(s.league+'/'+s.season)?.fetchedAt;
+        return row ? {match:row,fetchedAt} : null;
       },
       openOwner:g=>chooseMatch(g,history,s.season,previousAvailable),
       loadContext:g=>announceMatch(g,s.league),
