@@ -10,7 +10,7 @@ import re
 from urllib.request import urlopen
 from datetime import date, timedelta
 import json
-from urllib.error import URLError
+from urllib.error import HTTPError, URLError
 
 from research import data
 from research.models import LearnedPoisson, loss, v1_statistics
@@ -105,16 +105,57 @@ def collect_world(code, start, cache):
                    'seasons': sorted({g.season for g in rows}), 'cachedFallback': bool(skipped), 'excludedRows': excluded}], skipped
 
 
-def live_catalog():
+def live_catalog(check_fixtures=False, *, as_of=None):
+    as_of = as_of or date.today()
     try:
         body = json.loads(bounded_read(CATALOG, 500_000))
         rows = body.get('competitions')
         if not isinstance(rows, list) or not rows:
             raise ValueError('No verified competitions in response')
-        return {'source': CATALOG, 'status': 'catalogue_observed', 'fixtureFeedsVerified': False,
-                'competitions': [{'code': row['code'], 'type': row.get('type'),
-                                  'historyDivision': LIVE.get(row['code'])}
-                                 for row in rows if isinstance(row, dict) and row.get('code')]}
+        result = []
+        quota_exhausted = False
+        for row in rows:
+            if not isinstance(row, dict) or not re.fullmatch(r'[A-Z0-9]{2,5}', str(row.get('code', ''))):
+                continue
+            code = row['code']
+            entry = {'code': code, 'type': row.get('type'), 'historyDivision': LIVE.get(code),
+                     'fixtureStatus': 'not_checked'}
+            result.append(entry)
+            if not check_fixtures:
+                continue
+            if quota_exhausted:
+                entry['fixtureStatus'] = 'skipped_quota'
+                continue
+            try:
+                start = date.fromisoformat((row.get('currentSeason') or {}).get('startDate', ''))
+                if abs(as_of.year - start.year) > 2:
+                    raise ValueError('Missing current season')
+                base = CATALOG.rsplit('/', 1)[0]
+                url = f'{base}/competitions/{code}/matches?season={start.year}'
+                fixtures = json.loads(bounded_read(url, 2_500_000)).get('matches')
+                if not isinstance(fixtures, list):
+                    raise ValueError('No verified matches array')
+                finished, scheduled = set(), set()
+                for fixture in fixtures:
+                    match_id = fixture['id']
+                    if not isinstance(match_id, int) or (fixture.get('competition') or {}).get('code') != code:
+                        raise ValueError('Unexpected fixture scope')
+                    score = (fixture.get('score') or {}).get('fullTime') or {}
+                    if fixture.get('status') == 'FINISHED' and all(isinstance(score.get(k), int) for k in ('home', 'away')):
+                        finished.add(match_id)
+                    if fixture.get('status') in ('SCHEDULED', 'TIMED') and date.fromisoformat(fixture['utcDate'][:10]) >= as_of:
+                        scheduled.add(match_id)
+                entry.update(fixtureStatus='accessible', season=start.year,
+                             completedMatches=len(finished), scheduledMatches=len(scheduled))
+            except HTTPError as error:
+                quota_exhausted = error.code == 429
+                entry.update(fixtureStatus='rate_limited' if quota_exhausted else 'blocked' if error.code in (401,403) else 'unknown',
+                             httpStatus=error.code)
+            except (OSError, ValueError, TypeError, KeyError, AttributeError) as error:
+                entry.update(fixtureStatus='unknown', reason=str(error))
+        return {'source': CATALOG, 'status': 'catalogue_observed',
+                'fixtureFeedsVerified': bool(result) and all(e['fixtureStatus'] == 'accessible' for e in result),
+                'competitions': result}
     except (OSError, AttributeError, ValueError) as error:
         return {'source': CATALOG, 'status': 'unverified', 'error': str(error),
                 'fixtureFeedsVerified': False}
@@ -192,9 +233,12 @@ def main():
     parser.add_argument('--from-season', type=int, default=2015)
     parser.add_argument('--division', choices=DIVISIONS + WORLD, action='append')
     parser.add_argument('--catalogue-only', action='store_true')
+    parser.add_argument('--check-fixtures', action='store_true', help='Opt in to one request per listed competition, no retries')
     args = parser.parse_args()
+    if args.check_fixtures and not args.catalogue_only:
+        parser.error('--check-fixtures requires --catalogue-only')
     if args.catalogue_only:
-        print(json.dumps(live_catalog(), indent=2))
+        print(json.dumps(live_catalog(args.check_fixtures, as_of=args.as_of), indent=2))
         return 0
     end = args.as_of.year - int(args.as_of.month < 7)
     if not 1993 <= args.from_season <= end:
