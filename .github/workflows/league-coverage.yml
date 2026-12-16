@@ -1,4 +1,4 @@
-name: European historical coverage audit
+name: Multi-league historical coverage audit
 on:
   workflow_dispatch:
   schedule:
@@ -15,7 +15,7 @@ jobs:
       fail-fast: false
       max-parallel: 4
       matrix:
-        division: [E0, E1, E2, E3, EC, SC0, SC1, SC2, SC3, D1, D2, I1, I2, SP1, SP2, F1, F2, N1, B1, P1, T1, G1]
+        division: [E0, E1, E2, E3, EC, SC0, SC1, SC2, SC3, D1, D2, I1, I2, SP1, SP2, F1, F2, N1, B1, P1, T1, G1, ARG, AUT, BRA, CHN, DNK, FIN, IRL, JPN, MEX, NOR, POL, ROU, RUS, SWE, SWZ, USA]
     runs-on: ubuntu-latest
     timeout-minutes: 18
     env:
@@ -45,4 +45,20 @@ jobs:
           name: historical-coverage-${{ matrix.division }}
           path: artifacts/archive-coverage
           if-no-files-found: warn
+          retention-days: 14
+
+  live-catalogue:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install -r requirements-research.txt
+      - run: python -m research.league_coverage --catalogue-only > live-catalogue.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: live-catalogue-coverage
+          path: live-catalogue.json
           retention-days: 14
