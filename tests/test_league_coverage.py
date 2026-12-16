@@ -50,3 +50,19 @@ class LeagueCoverageTests(TestCase):
         self.assertEqual(report['status'], 'catalogue_observed')
         self.assertFalse(report['fixtureFeedsVerified'])
         self.assertEqual([x['historyDivision'] for x in report['competitions']], ['BRA', None])
+
+    def test_fixture_probe_stops_on_quota(self):
+        import json
+        from urllib.error import HTTPError
+        body = json.dumps({'competitions':[{'code': c, 'currentSeason': {'startDate': '2025-08-01'}} for c in ('PL','BL1','FL1')]}).encode()
+        matches = json.dumps({'matches': [
+            {'id': 42, 'competition': {'code':'PL'}, 'status':'FINISHED', 'score':{'fullTime':{'home':2,'away':1}}},
+            {'id': 43, 'competition': {'code':'PL'}, 'status':'TIMED', 'utcDate':'2025-12-27T13:00:00Z'}]}).encode()
+        quota = HTTPError('https://example.test',429,'quota',{},None)
+        with patch('research.league_coverage.bounded_read', side_effect=[body, matches, quota]) as source:
+            report = live_catalog(True, as_of=self.as_of)
+        self.assertEqual(source.call_count, 3)
+        self.assertTrue(source.call_args_list[1].args[0].endswith('/fd/competitions/PL/matches?season=2025'))
+        self.assertEqual([x['fixtureStatus'] for x in report['competitions']], ['accessible','rate_limited','skipped_quota'])
+        first = report['competitions'][0]
+        self.assertEqual((first['completedMatches'], first['scheduledMatches']), (1,1))
