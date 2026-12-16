@@ -1,71 +1,71 @@
 {
   "matches": 360,
-  "from": "2026-09-06",
-  "to": "2026-12-13",
+  "from": "2026-09-12",
+  "to": "2026-12-14",
   "v1Available": 357,
   "frequencyFallback": 3,
   "pooled": {
     "selected": {
       "n": 360,
-      "brier": 0.6249895962222464,
-      "logLoss": 1.0378588848435228,
-      "accuracy": 0.46944444444444444,
-      "correct": 169,
+      "brier": 0.6239593492553851,
+      "logLoss": 1.0363328993031,
+      "accuracy": 0.4722222222222222,
+      "correct": 170,
       "topEligible": 360,
       "topTies": 0,
-      "uniqueTopAccuracy": 0.46944444444444444
+      "uniqueTopAccuracy": 0.4722222222222222
     },
     "neural": {
       "n": 360,
-      "brier": 0.6249895962222464,
-      "logLoss": 1.0378588848435228,
-      "accuracy": 0.46944444444444444,
-      "correct": 169,
+      "brier": 0.6239593492553851,
+      "logLoss": 1.0363328993031,
+      "accuracy": 0.4722222222222222,
+      "correct": 170,
       "topEligible": 360,
       "topTies": 0,
-      "uniqueTopAccuracy": 0.46944444444444444
+      "uniqueTopAccuracy": 0.4722222222222222
     },
     "base": {
       "n": 360,
-      "brier": 0.6430453624936315,
-      "logLoss": 1.0646341733144997,
-      "accuracy": 0.4583333333333333,
-      "correct": 165,
+      "brier": 0.6421667849688006,
+      "logLoss": 1.0633648394900894,
+      "accuracy": 0.46111111111111114,
+      "correct": 166,
       "topEligible": 360,
       "topTies": 0,
-      "uniqueTopAccuracy": 0.4583333333333333
+      "uniqueTopAccuracy": 0.46111111111111114
     },
     "frequency": {
       "n": 360,
-      "brier": 0.6555660323112373,
-      "logLoss": 1.0828113744846584,
-      "accuracy": 0.4444444444444444,
-      "correct": 160,
+      "brier": 0.6546974322322454,
+      "logLoss": 1.08151307481878,
+      "accuracy": 0.44722222222222224,
+      "correct": 161,
       "topEligible": 360,
       "topTies": 0,
-      "uniqueTopAccuracy": 0.4444444444444444
+      "uniqueTopAccuracy": 0.44722222222222224
     }
   },
   "macro": {
     "selected": {
-      "logLoss": 1.0378588848435228,
-      "brier": 0.6249895962222464,
-      "uniqueTopAccuracy": 0.4694444444444444
+      "logLoss": 1.0363328993031,
+      "brier": 0.6239593492553851,
+      "uniqueTopAccuracy": 0.47222222222222215
     },
     "neural": {
-      "logLoss": 1.0378588848435228,
-      "brier": 0.6249895962222464,
-      "uniqueTopAccuracy": 0.4694444444444444
+      "logLoss": 1.0363328993031,
+      "brier": 0.6239593492553851,
+      "uniqueTopAccuracy": 0.47222222222222215
     },
     "base": {
-      "logLoss": 1.0646341733144995,
-      "brier": 0.6430453624936315,
-      "uniqueTopAccuracy": 0.4583333333333333
+      "logLoss": 1.0633648394900892,
+      "brier": 0.6421667849688006,
+      "uniqueTopAccuracy": 0.4611111111111111
     },
     "frequency": {
-      "logLoss": 1.0828113744846584,
-      "brier": 0.6555660323112372,
-      "uniqueTopAccuracy": 0.4444444444444444
+      "logLoss": 1.0815130748187798,
+      "brier": 0.6546974322322453,
+      "uniqueTopAccuracy": 0.4472222222222222
     }
   },
   "byDivision": {
@@ -75,8 +75,8 @@
       "metrics": {
         "selected": {
           "n": 120,
-          "brier": 0.6368644013539687,
-          "logLoss": 1.0553725839329335,
+          "brier": 0.6353942416377334,
+          "logLoss": 1.05353996635009,
           "accuracy": 0.4166666666666667,
           "correct": 50,
           "topEligible": 120,
@@ -85,8 +85,8 @@
         },
         "neural": {
           "n": 120,
-          "brier": 0.6368644013539687,
-          "logLoss": 1.0553725839329335,
+          "brier": 0.6353942416377334,
+          "logLoss": 1.05353996635009,
           "accuracy": 0.4166666666666667,
           "correct": 50,
           "topEligible": 120,
@@ -95,34 +95,34 @@
         },
         "base": {
           "n": 120,
-          "brier": 0.6483820049553443,
-          "logLoss": 1.0724548361237105,
-          "accuracy": 0.4166666666666667,
-          "correct": 50,
+          "brier": 0.6457462723808515,
+          "logLoss": 1.0686468346504798,
+          "accuracy": 0.425,
+          "correct": 51,
           "topEligible": 120,
           "topTies": 0,
-          "uniqueTopAccuracy": 0.4166666666666667
+          "uniqueTopAccuracy": 0.425
         },
         "frequency": {
           "n": 120,
-          "brier": 0.6638586859953778,
-          "logLoss": 1.094730552941974,
-          "accuracy": 0.4166666666666667,
-          "correct": 50,
+          "brier": 0.661252885758402,
+          "logLoss": 1.0908356539443385,
+          "accuracy": 0.425,
+          "correct": 51,
           "topEligible": 120,
           "topTies": 0,
-          "uniqueTopAccuracy": 0.4166666666666667
+          "uniqueTopAccuracy": 0.425
         }
       },
       "calibration": {
         "selected": {
           "P1": {
             "n": 120,
-            "meanProbability": 0.42894637932956664,
-            "observedFrequency": 0.4166666666666667,
-            "meanProbabilityMinusFrequency": 0.012279712662899955,
-            "binaryBrier": 0.23054641212370117,
-            "ece": 0.057135504405749896,
+            "meanProbability": 0.42504864229769057,
+            "observedFrequency": 0.425,
+            "meanProbabilityMinusFrequency": 4.864229769058204e-05,
+            "binaryBrier": 0.2336769119184573,
+            "ece": 0.053387947214731155,
             "bins": [
               {
                 "lowerInclusive": 0.0,
@@ -138,7 +138,7 @@
                 "upper": 0.2,
                 "upperInclusive": false,
                 "n": 3,
-                "meanProbability": 0.18078389511010018,
+                "meanProbability": 0.17742064160141743,
                 "observedFrequency": 0.3333333333333333,
                 "observedFrequencyWilson95": [
                   0.06149194472039621,
@@ -149,48 +149,48 @@
                 "lowerInclusive": 0.2,
                 "upper": 0.3,
                 "upperInclusive": false,
-                "n": 17,
-                "meanProbability": 0.2601588055838987,
-                "observedFrequency": 0.35294117647058826,
+                "n": 19,
+                "meanProbability": 0.2609186687985892,
+                "observedFrequency": 0.3684210526315789,
                 "observedFrequencyWilson95": [
-                  0.17309720397243744,
-                  0.5869963651478132
+                  0.19149512745135072,
+                  0.5896046683519693
                 ]
               },
               {
                 "lowerInclusive": 0.3,
                 "upper": 0.4,
                 "upperInclusive": false,
-                "n": 39,
-                "meanProbability": 0.3522030926173906,
-                "observedFrequency": 0.3076923076923077,
+                "n": 37,
+                "meanProbability": 0.35028069885545055,
+                "observedFrequency": 0.32432432432432434,
                 "observedFrequencyWilson95": [
-                  0.18565932306911137,
-                  0.4642125437414931
+                  0.19633266528144183,
+                  0.48536332758027806
                 ]
               },
               {
                 "lowerInclusive": 0.4,
                 "upper": 0.5,
                 "upperInclusive": false,
-                "n": 23,
-                "meanProbability": 0.4557896694036651,
-                "observedFrequency": 0.43478260869565216,
+                "n": 24,
+                "meanProbability": 0.4536343129640284,
+                "observedFrequency": 0.4166666666666667,
                 "observedFrequencyWilson95": [
-                  0.25634635325674215,
-                  0.6318862491498354
+                  0.24467602609811764,
+                  0.6116533413477124
                 ]
               },
               {
                 "lowerInclusive": 0.5,
                 "upper": 0.6,
                 "upperInclusive": false,
-                "n": 22,
-                "meanProbability": 0.5429922734434754,
-                "observedFrequency": 0.45454545454545453,
+                "n": 21,
+                "meanProbability": 0.5408850477122359,
+                "observedFrequency": 0.47619047619047616,
                 "observedFrequencyWilson95": [
-                  0.2692029418081331,
-                  0.6534020467926505
+                  0.2834400610153417,
+                  0.6763046541715557
                 ]
               },
               {
@@ -198,7 +198,7 @@
                 "upper": 0.7,
                 "upperInclusive": false,
                 "n": 15,
-                "meanProbability": 0.6380245567228546,
+                "meanProbability": 0.6356297427098045,
                 "observedFrequency": 0.6666666666666666,
                 "observedFrequencyWilson95": [
                   0.41713547738519774,
@@ -210,7 +210,7 @@
                 "upper": 0.8,
                 "upperInclusive": false,
                 "n": 1,
-                "meanProbability": 0.7732327643296042,
+                "meanProbability": 0.77547893235305,
                 "observedFrequency": 1.0,
                 "observedFrequencyWilson95": [
                   0.20654931437723745,
@@ -239,11 +239,11 @@
           },
           "X": {
             "n": 120,
-            "meanProbability": 0.2583563737786118,
-            "observedFrequency": 0.3,
-            "meanProbabilityMinusFrequency": -0.041643626221388175,
-            "binaryBrier": 0.20740851625123072,
-            "ece": 0.041643626221388196,
+            "meanProbability": 0.2638072334505726,
+            "observedFrequency": 0.2916666666666667,
+            "meanProbabilityMinusFrequency": -0.027859433216094076,
+            "binaryBrier": 0.20319028459633703,
+            "ece": 0.05226687003818363,
             "bins": [
               {
                 "lowerInclusive": 0.0,
@@ -259,7 +259,7 @@
                 "upper": 0.2,
                 "upperInclusive": false,
                 "n": 3,
-                "meanProbability": 0.18004700126681147,
+                "meanProbability": 0.18180057588371726,
                 "observedFrequency": 0.3333333333333333,
                 "observedFrequencyWilson95": [
                   0.06149194472039621,
@@ -270,24 +270,24 @@
                 "lowerInclusive": 0.2,
                 "upper": 0.3,
                 "upperInclusive": false,
-                "n": 105,
-                "meanProbability": 0.25457886717872036,
-                "observedFrequency": 0.2761904761904762,
+                "n": 99,
+                "meanProbability": 0.25721662837702397,
+                "observedFrequency": 0.24242424242424243,
                 "observedFrequencyWilson95": [
-                  0.19972132292742031,
-                  0.36845793055513376
+                  0.1686628935812074,
+                  0.3354281550597947
                 ]
               },
               {
                 "lowerInclusive": 0.3,
                 "upper": 0.4,
                 "upperInclusive": false,
-                "n": 12,
-                "meanProbability": 0.31098689965561216,
-                "observedFrequency": 0.5,
+                "n": 18,
+                "meanProbability": 0.3137233376162325,
+                "observedFrequency": 0.5555555555555556,
                 "observedFrequencyWilson95": [
-                  0.2537815976337061,
-                  0.7462184023662939
+                  0.33716415642042774,
+                  0.7544048187299437
                 ]
               },
               {
@@ -348,18 +348,18 @@
           },
           "P2": {
             "n": 120,
-            "meanProbability": 0.31269724689182155,
+            "meanProbability": 0.3111441242517369,
             "observedFrequency": 0.2833333333333333,
-            "meanProbabilityMinusFrequency": 0.02936391355848822,
-            "binaryBrier": 0.1989094729790369,
-            "ece": 0.04206880977510194,
+            "meanProbabilityMinusFrequency": 0.02781079091840355,
+            "binaryBrier": 0.19852704512293903,
+            "ece": 0.03331482977555208,
             "bins": [
               {
                 "lowerInclusive": 0.0,
                 "upper": 0.1,
                 "upperInclusive": false,
                 "n": 1,
-                "meanProbability": 0.061501551872050184,
+                "meanProbability": 0.059704901898032535,
                 "observedFrequency": 0.0,
                 "observedFrequencyWilson95": [
                   0,
@@ -371,7 +371,7 @@
                 "upper": 0.2,
                 "upperInclusive": false,
                 "n": 23,
-                "meanProbability": 0.16110104397881858,
+                "meanProbability": 0.1596739145879258,
                 "observedFrequency": 0.13043478260869565,
                 "observedFrequencyWilson95": [
                   0.04537659093631238,
@@ -383,35 +383,35 @@
                 "upper": 0.3,
                 "upperInclusive": false,
                 "n": 35,
-                "meanProbability": 0.2540514118583795,
-                "observedFrequency": 0.22857142857142856,
+                "meanProbability": 0.2535426900889026,
+                "observedFrequency": 0.2571428571428571,
                 "observedFrequencyWilson95": [
-                  0.12065879834191687,
-                  0.3901731689199025
+                  0.14163027069060447,
+                  0.42069306843839166
                 ]
               },
               {
                 "lowerInclusive": 0.3,
                 "upper": 0.4,
                 "upperInclusive": false,
-                "n": 29,
-                "meanProbability": 0.3530243526552819,
-                "observedFrequency": 0.3793103448275862,
+                "n": 33,
+                "meanProbability": 0.3574473792563484,
+                "observedFrequency": 0.36363636363636365,
                 "observedFrequencyWilson95": [
-                  0.2268802210080984,
-                  0.5599745579401147
+                  0.2218717823524236,
+                  0.5338382169773361
                 ]
               },
               {
                 "lowerInclusive": 0.4,
                 "upper": 0.5,
                 "upperInclusive": false,
-                "n": 25,
-                "meanProbability": 0.4329585028989158,
-                "observedFrequency": 0.4,
+                "n": 21,
+                "meanProbability": 0.43558794034775705,
+                "observedFrequency": 0.38095238095238093,
                 "observedFrequencyWilson95": [
-                  0.23403302377747973,
-                  0.5926054264103301
+                  0.20751011368564493,
+                  0.5912134622488425
                 ]
               },
               {
@@ -419,7 +419,7 @@
                 "upper": 0.6,
                 "upperInclusive": false,
                 "n": 7,
-                "meanProbability": 0.5433394070163364,
+                "meanProbability": 0.5411407938448735,
                 "observedFrequency": 0.2857142857142857,
                 "observedFrequencyWilson95": [
                   0.08221892400405678,
@@ -468,11 +468,11 @@
         "neural": {
           "P1": {
             "n": 120,
-            "meanProbability": 0.42894637932956664,
-            "observedFrequency": 0.4166666666666667,
-            "meanProbabilityMinusFrequency": 0.012279712662899955,
-            "binaryBrier": 0.23054641212370117,
-            "ece": 0.057135504405749896,
+            "meanProbability": 0.42504864229769057,
+            "observedFrequency": 0.425,
+            "meanProbabilityMinusFrequency": 4.864229769058204e-05,
+            "binaryBrier": 0.2336769119184573,
+            "ece": 0.053387947214731155,
             "bins": [
               {
                 "lowerInclusive": 0.0,
@@ -488,7 +488,7 @@
                 "upper": 0.2,
                 "upperInclusive": false,
                 "n": 3,
-                "meanProbability": 0.18078389511010018,
+                "meanProbability": 0.17742064160141743,
                 "observedFrequency": 0.3333333333333333,
                 "observedFrequencyWilson95": [
                   0.06149194472039621,
@@ -499,48 +499,48 @@
                 "lowerInclusive": 0.2,
                 "upper": 0.3,
                 "upperInclusive": false,
-                "n": 17,
-                "meanProbability": 0.2601588055838987,
-                "observedFrequency": 0.35294117647058826,
+                "n": 19,
+                "meanProbability": 0.2609186687985892,
+                "observedFrequency": 0.3684210526315789,
                 "observedFrequencyWilson95": [
-                  0.17309720397243744,
-                  0.5869963651478132
+                  0.19149512745135072,
+                  0.5896046683519693
                 ]
               },
               {
                 "lowerInclusive": 0.3,
                 "upper": 0.4,
                 "upperInclusive": false,
-                "n": 39,
-                "meanProbability": 0.3522030926173906,
-                "observedFrequency": 0.3076923076923077,
+                "n": 37,
+                "meanProbability": 0.35028069885545055,
+                "observedFrequency": 0.32432432432432434,
                 "observedFrequencyWilson95": [
-                  0.18565932306911137,
-                  0.4642125437414931
+                  0.19633266528144183,
+                  0.48536332758027806
                 ]
               },
               {
                 "lowerInclusive": 0.4,
                 "upper": 0.5,
                 "upperInclusive": false,
-                "n": 23,
-                "meanProbability": 0.4557896694036651,
-                "observedFrequency": 0.43478260869565216,
+                "n": 24,
+                "meanProbability": 0.4536343129640284,
+                "observedFrequency": 0.4166666666666667,
                 "observedFrequencyWilson95": [
-                  0.25634635325674215,
-                  0.6318862491498354
+                  0.24467602609811764,
+                  0.6116533413477124
                 ]
               },
               {
                 "lowerInclusive": 0.5,
                 "upper": 0.6,
                 "upperInclusive": false,
-                "n": 22,
-                "meanProbability": 0.5429922734434754,
-                "observedFrequency": 0.45454545454545453,
+                "n": 21,
+                "meanProbability": 0.5408850477122359,
+                "observedFrequency": 0.47619047619047616,
                 "observedFrequencyWilson95": [
-                  0.2692029418081331,
-                  0.6534020467926505
+                  0.2834400610153417,
+                  0.6763046541715557
                 ]
               },
               {
@@ -548,7 +548,7 @@
                 "upper": 0.7,
                 "upperInclusive": false,
                 "n": 15,
-                "meanProbability": 0.6380245567228546,
+                "meanProbability": 0.6356297427098045,
                 "observedFrequency": 0.6666666666666666,
                 "observedFrequencyWilson95": [
                   0.41713547738519774,
@@ -560,7 +560,7 @@
                 "upper": 0.8,
                 "upperInclusive": false,
                 "n": 1,
-                "meanProbability": 0.7732327643296042,
+                "meanProbability": 0.77547893235305,
                 "observedFrequency": 1.0,
                 "observedFrequencyWilson95": [
                   0.20654931437723745,
@@ -589,11 +589,11 @@
           },
           "X": {
             "n": 120,
-            "meanProbability": 0.2583563737786118,
-            "observedFrequency": 0.3,
-            "meanProbabilityMinusFrequency": -0.041643626221388175,
-            "binaryBrier": 0.20740851625123072,
-            "ece": 0.041643626221388196,
+            "meanProbability": 0.2638072334505726,
+            "observedFrequency": 0.2916666666666667,
+            "meanProbabilityMinusFrequency": -0.027859433216094076,
+            "binaryBrier": 0.20319028459633703,
+            "ece": 0.05226687003818363,
             "bins": [
               {
                 "lowerInclusive": 0.0,
@@ -609,7 +609,7 @@
                 "upper": 0.2,
                 "upperInclusive": false,
                 "n": 3,
-                "meanProbability": 0.18004700126681147,
+                "meanProbability": 0.18180057588371726,
                 "observedFrequency": 0.3333333333333333,
                 "observedFrequencyWilson95": [
                   0.06149194472039621,
@@ -620,24 +620,24 @@
                 "lowerInclusive": 0.2,
                 "upper": 0.3,
                 "upperInclusive": false,
-                "n": 105,
-                "meanProbability": 0.25457886717872036,
-                "observedFrequency": 0.2761904761904762,
+                "n": 99,
+                "meanProbability": 0.25721662837702397,
+                "observedFrequency": 0.24242424242424243,
                 "observedFrequencyWilson95": [
-                  0.19972132292742031,
-                  0.36845793055513376
+                  0.1686628935812074,
+                  0.3354281550597947
                 ]
               },
               {
                 "lowerInclusive": 0.3,
                 "upper": 0.4,
                 "upperInclusive": false,
-                "n": 12,
-                "meanProbability": 0.31098689965561216,
-                "observedFrequency": 0.5,
+                "n": 18,
+                "meanProbability": 0.3137233376162325,
+                "observedFrequency": 0.5555555555555556,
                 "observedFrequencyWilson95": [
-                  0.2537815976337061,
-                  0.7462184023662939
+                  0.33716415642042774,
+                  0.7544048187299437
                 ]
               },
               {
@@ -698,18 +698,18 @@
           },
           "P2": {
             "n": 120,
-            "meanProbability": 0.31269724689182155,
+            "meanProbability": 0.3111441242517369,
             "observedFrequency": 0.2833333333333333,
-            "meanProbabilityMinusFrequency": 0.02936391355848822,
-            "binaryBrier": 0.1989094729790369,
-            "ece": 0.04206880977510194,
+            "meanProbabilityMinusFrequency": 0.02781079091840355,
+            "binaryBrier": 0.19852704512293903,
+            "ece": 0.03331482977555208,
             "bins": [
               {
                 "lowerInclusive": 0.0,
                 "upper": 0.1,
                 "upperInclusive": false,
                 "n": 1,
-                "meanProbability": 0.061501551872050184,
+                "meanProbability": 0.059704901898032535,
                 "observedFrequency": 0.0,
                 "observedFrequencyWilson95": [
                   0,
@@ -721,7 +721,7 @@
                 "upper": 0.2,
                 "upperInclusive": false,
                 "n": 23,
-                "meanProbability": 0.16110104397881858,
+                "meanProbability": 0.1596739145879258,
                 "observedFrequency": 0.13043478260869565,
                 "observedFrequencyWilson95": [
                   0.04537659093631238,
@@ -733,35 +733,35 @@
                 "upper": 0.3,
                 "upperInclusive": false,
                 "n": 35,
-                "meanProbability": 0.2540514118583795,
-                "observedFrequency": 0.22857142857142856,
+                "meanProbability": 0.2535426900889026,
+                "observedFrequency": 0.2571428571428571,
                 "observedFrequencyWilson95": [
-                  0.12065879834191687,
-                  0.3901731689199025
+                  0.14163027069060447,
+                  0.42069306843839166
                 ]
               },
               {
                 "lowerInclusive": 0.3,
                 "upper": 0.4,
                 "upperInclusive": false,
-                "n": 29,
-                "meanProbability": 0.3530243526552819,
-                "observedFrequency": 0.3793103448275862,
+                "n": 33,
+                "meanProbability": 0.3574473792563484,
+                "observedFrequency": 0.36363636363636365,
                 "observedFrequencyWilson95": [
-                  0.2268802210080984,
-                  0.5599745579401147
+                  0.2218717823524236,
+                  0.5338382169773361
                 ]
               },
               {
                 "lowerInclusive": 0.4,
                 "upper": 0.5,
                 "upperInclusive": false,
-                "n": 25,
-                "meanProbability": 0.4329585028989158,
-                "observedFrequency": 0.4,
+                "n": 21,
+                "meanProbability": 0.43558794034775705,
+                "observedFrequency": 0.38095238095238093,
                 "observedFrequencyWilson95": [
-                  0.23403302377747973,
-                  0.5926054264103301
+                  0.20751011368564493,
+                  0.5912134622488425
                 ]
               },
               {
@@ -769,7 +769,7 @@
                 "upper": 0.6,
                 "upperInclusive": false,
                 "n": 7,
-                "meanProbability": 0.5433394070163364,
+                "meanProbability": 0.5411407938448735,
                 "observedFrequency": 0.2857142857142857,
                 "observedFrequencyWilson95": [
                   0.08221892400405678,
@@ -818,11 +818,11 @@
         "base": {
           "P1": {
             "n": 120,
-            "meanProbability": 0.441447111003814,
-            "observedFrequency": 0.4166666666666667,
-            "meanProbabilityMinusFrequency": 0.024780444337147323,
-            "binaryBrier": 0.24013588027946708,
-            "ece": 0.08656932548275711,
+            "meanProbability": 0.44083371709125424,
+            "observedFrequency": 0.425,
+            "meanProbabilityMinusFrequency": 0.01583371709125425,
+            "binaryBrier": 0.2412701544784422,
+            "ece": 0.07762259823686403,
             "bins": [
               {
                 "lowerInclusive": 0.0,
@@ -858,24 +858,24 @@
                 "lowerInclusive": 0.3,
                 "upper": 0.4,
                 "upperInclusive": false,
-                "n": 31,
-                "meanProbability": 0.3543195579918607,
-                "observedFrequency": 0.2903225806451613,
+                "n": 32,
+                "meanProbability": 0.35574100653960133,
+                "observedFrequency": 0.3125,
                 "observedFrequencyWilson95": [
-                  0.1609580015630062,
-                  0.46592329330749926
+                  0.17952541633609734,
+                  0.4856667830095541
                 ]
               },
               {
                 "lowerInclusive": 0.4,
                 "upper": 0.5,
                 "upperInclusive": false,
-                "n": 46,
-                "meanProbability": 0.44900535943181735,
-                "observedFrequency": 0.3695652173913043,
+                "n": 45,
+                "meanProbability": 0.4484629633963748,
+                "observedFrequency": 0.37777777777777777,
                 "observedFrequencyWilson95": [
-                  0.24523754590839622,
-                  0.513999035766103
+                  0.25108084672137915,
+                  0.5237006551911048
                 ]
               },
               {
@@ -933,11 +933,11 @@
           },
           "X": {
             "n": 120,
-            "meanProbability": 0.24980453306741596,
-            "observedFrequency": 0.3,
-            "meanProbabilityMinusFrequency": -0.05019546693258403,
-            "binaryBrier": 0.2080591814493206,
-            "ece": 0.0630974469743228,
+            "meanProbability": 0.25017188712143823,
+            "observedFrequency": 0.2916666666666667,
+            "meanProbabilityMinusFrequency": -0.041494779545228455,
+            "binaryBrier": 0.20414736227825953,
+            "ece": 0.054396759586967124,
             "bins": [
               {
                 "lowerInclusive": 0.0,
@@ -965,11 +965,11 @@
                 "upper": 0.3,
                 "upperInclusive": false,
                 "n": 108,
-                "meanProbability": 0.2473801772919474,
-                "observedFrequency": 0.3055555555555556,
+                "meanProbability": 0.24778834846308329,
+                "observedFrequency": 0.2962962962962963,
                 "observedFrequencyWilson95": [
-                  0.22660233791018655,
-                  0.39786607976903
+                  0.2183780644218922,
+                  0.3882078969563346
                 ]
               },
               {
@@ -1042,11 +1042,11 @@
           },
           "P2": {
             "n": 120,
-            "meanProbability": 0.30874835592877015,
+            "meanProbability": 0.30899439578730753,
             "observedFrequency": 0.2833333333333333,
-            "meanProbabilityMinusFrequency": 0.02541502259543682,
-            "binaryBrier": 0.20018694322655664,
-            "ece": 0.0757126667348179,
+            "meanProbabilityMinusFrequency": 0.025661062453974204,
+            "binaryBrier": 0.20032875562414976,
+            "ece": 0.07090950196725691,
             "bins": [
               {
                 "lowerInclusive": 0.0,
@@ -1073,24 +1073,24 @@
                 "lowerInclusive": 0.2,
                 "upper": 0.3,
                 "upperInclusive": false,
-                "n": 54,
-                "meanProbability": 0.25437139950146953,
-                "observedFrequency": 0.2037037037037037,
+                "n": 53,
+                "meanProbability": 0.2540118505384517,
+                "observedFrequency": 0.20754716981132076,
                 "observedFrequencyWilson95": [
-                  0.11774054087421391,
-                  0.3290230668833543
+                  0.12004598026413958,
+                  0.3345774470164792
                 ]
               },
               {
                 "lowerInclusive": 0.3,
                 "upper": 0.4,
                 "upperInclusive": false,
-                "n": 43,
-                "meanProbability": 0.348421891898538,
-                "observedFrequency": 0.4186046511627907,
+                "n": 44,
+                "meanProbability": 0.34738849157279633,
+                "observedFrequency": 0.4090909090909091,
                 "observedFrequencyWilson95": [
-                  0.28384550927849195,
-                  0.5667142261303578
+                  0.2768785562754973,
+                  0.555902462589681
                 ]
               },
               {
@@ -1159,11 +1159,11 @@
         "frequency": {
           "P1": {
             "n": 120,
-            "meanProbability": 0.40730628619562853,
-            "observedFrequency": 0.4166666666666667,
-            "meanProbabilityMinusFrequency": -0.009360380471038154,
-            "binaryBrier": 0.24665991037610516,
-            "ece": 0.08503867452942009,
+            "meanProbability": 0.40712089003247287,
+            "observedFrequency": 0.425,
+            "meanProbabilityMinusFrequency": -0.017879109967527118,
+            "binaryBrier": 0.248014936444465,
+            "ece": 0.07651994503293118,
             "bins": [
               {
                 "lowerInclusive": 0.0,
@@ -1209,11 +1209,11 @@
                 "upper": 0.5,
                 "upperInclusive": false,
                 "n": 80,
-                "meanProbability": 0.41925872054378643,
-                "observedFrequency": 0.3625,
+                "meanProbability": 0.4189806262990531,
+                "observedFrequency": 0.375,
                 "observedFrequencyWilson95": [
-                  0.2657079306444915,
-                  0.4718920549777783
+                  0.27694178701531175,
+                  0.48451274536857
                 ]
               },
               {
@@ -1265,11 +1265,11 @@
           },
           "X": {
             "n": 120,
-            "meanProbability": 0.29157609855012834,
-            "observedFrequency": 0.3,
-            "meanProbabilityMinusFrequency": -0.008423901449871651,
-            "binaryBrier": 0.21164966159671347,
-            "ece": 0.040146390389170006,
+            "meanProbability": 0.2920052113257826,
+            "observedFrequency": 0.2916666666666667,
+            "meanProbabilityMinusFrequency": 0.0003385446591159247,
+            "binaryBrier": 0.2078337371372716,
+            "ece": 0.03651733862670238,
             "bins": [
               {
                 "lowerInclusive": 0.0,
@@ -1293,24 +1293,24 @@
                 "lowerInclusive": 0.2,
                 "upper": 0.3,
                 "upperInclusive": false,
-                "n": 72,
-                "meanProbability": 0.27896920124524305,
-                "observedFrequency": 0.3194444444444444,
+                "n": 71,
+                "meanProbability": 0.2792855262245748,
+                "observedFrequency": 0.30985915492957744,
                 "observedFrequencyWilson95": [
-                  0.22325610278261976,
-                  0.43392348732165664
+                  0.21439726456263924,
+                  0.4248401257094176
                 ]
               },
               {
                 "lowerInclusive": 0.3,
                 "upper": 0.4,
                 "upperInclusive": false,
-                "n": 48,
-                "meanProbability": 0.31048644450745627,
-                "observedFrequency": 0.2708333333333333,
+                "n": 49,
+                "meanProbability": 0.31043577545202244,
+                "observedFrequency": 0.2653061224489796,
                 "observedFrequencyWilson95": [
-                  0.1656595762745644,
-                  0.40996964982240613
+                  0.16211282134957408,
+                  0.4026228897131079
                 ]
               },
               {
@@ -1371,11 +1371,11 @@
           },
           "P2": {
             "n": 120,
-            "meanProbability": 0.3011176152542431,
+            "meanProbability": 0.30087389864174446,
             "observedFrequency": 0.2833333333333333,
-            "meanProbabilityMinusFrequency": 0.01778428192090975,
-            "binaryBrier": 0.2055491140225592,
-            "ece": 0.10073658565122508,
+            "meanProbabilityMinusFrequency": 0.017540565308411138,
+            "binaryBrier": 0.20540421217666535,
+            "ece": 0.09578199773836645,
             "bins": [
               {
                 "lowerInclusive": 0.0,
@@ -1399,24 +1399,24 @@
                 "lowerInclusive": 0.2,
                 "upper": 0.3,
                 "upperInclusive": false,
-                "n": 49,
-                "meanProbability": 0.2861808525751241,
-                "observedFrequency": 0.3877551020408163,
+                "n": 50,
+                "meanProbability": 0.2861102810840537,
+                "observedFrequency": 0.38,
                 "observedFrequencyWilson95": [
-                  0.2642901171173567,
-                  0.5275400055647954
+                  0.25862789310193596,
+                  0.5184955306900703
                 ]
               },
               {
                 "lowerInclusive": 0.3,
                 "upper": 0.4,
                 "upperInclusive": false,
-                "n": 71,
-                "meanProbability": 0.31142608527222665,
-                "observedFrequency": 0.2112676056338028,
+                "n": 70,
+                "meanProbability": 0.3114193397543808,
+                "observedFrequency": 0.21428571428571427,
                 "observedFrequencyWilson95": [
-                  0.132425514176991,
-                  0.31974978216205835
+                  0.1343870301710779,
+                  0.3239118626347889
                 ]
               },
               {
@@ -1484,8 +1484,8 @@
       "metrics": {
         "selected": {
           "n": 120,
-          "brier": 0.6264322771056683,
-          "logLoss": 1.0366606853429463,
+          "brier": 0.6252937905374769,
+          "logLoss": 1.0348597322639819,
           "accuracy": 0.5083333333333333,
           "correct": 61,
           "topEligible": 120,
@@ -1494,8 +1494,8 @@
         },
         "neural": {
           "n": 120,
-          "brier": 0.6264322771056683,
-          "logLoss": 1.0366606853429463,
+          "brier": 0.6252937905374769,
+          "logLoss": 1.0348597322639819,
           "accuracy": 0.5083333333333333,
           "correct": 61,
           "topEligible": 120,
@@ -1527,11 +1527,11 @@
         "selected": {
           "P1": {
             "n": 120,
-            "meanProbability": 0.4252124707088434,
+            "meanProbability": 0.42400934762649417,
             "observedFrequency": 0.475,
-            "meanProbabilityMinusFrequency": -0.049787529291156596,
-            "binaryBrier": 0.24202151845941783,
-            "ece": 0.07484720455775266,
+            "meanProbabilityMinusFrequency": -0.05099065237350581,
+            "binaryBrier": 0.2417905407016254,
+            "ece": 0.07623769428480222,
             "bins": [
               {
                 "lowerInclusive": 0.0,
@@ -1547,7 +1547,7 @@
                 "upper": 0.2,
                 "upperInclusive": false,
                 "n": 7,
-                "meanProbability": 0.16623868055450325,
+                "meanProbability": 0.1645199454475843,
                 "observedFrequency": 0.2857142857142857,
                 "observedFrequencyWilson95": [
                   0.08221892400405678,
@@ -1558,12 +1558,12 @@
                 "lowerInclusive": 0.2,
                 "upper": 0.3,
                 "upperInclusive": false,
-                "n": 17,
-                "meanProbability": 0.2628112446395077,
-                "observedFrequency": 0.47058823529411764,
+                "n": 18,
+                "meanProbability": 0.26238959376694515,
+                "observedFrequency": 0.4444444444444444,
                 "observedFrequencyWilson95": [
-                  0.26165106442409436,
-                  0.6903676493999558
+                  0.24559518127005633,
+                  0.6628358435795723
                 ]
               },
               {
@@ -1571,7 +1571,7 @@
                 "upper": 0.4,
                 "upperInclusive": false,
                 "n": 39,
-                "meanProbability": 0.3531821352208985,
+                "meanProbability": 0.3531388305651359,
                 "observedFrequency": 0.358974358974359,
                 "observedFrequencyWilson95": [
                   0.22742085458992867,
@@ -1582,36 +1582,36 @@
                 "lowerInclusive": 0.4,
                 "upper": 0.5,
                 "upperInclusive": false,
-                "n": 20,
-                "meanProbability": 0.44748765987748823,
-                "observedFrequency": 0.5,
+                "n": 19,
+                "meanProbability": 0.44923443704739274,
+                "observedFrequency": 0.5263157894736842,
                 "observedFrequencyWilson95": [
-                  0.2992980081982123,
-                  0.7007019918017877
+                  0.3170780924511316,
+                  0.7267019483882042
                 ]
               },
               {
                 "lowerInclusive": 0.5,
                 "upper": 0.6,
                 "upperInclusive": false,
-                "n": 18,
-                "meanProbability": 0.5518575526601803,
-                "observedFrequency": 0.6111111111111112,
+                "n": 19,
+                "meanProbability": 0.5549134345571967,
+                "observedFrequency": 0.5789473684210527,
                 "observedFrequencyWilson95": [
-                  0.3861904160223791,
-                  0.7969475342783638
+                  0.3627590353425504,
+                  0.7685810871754576
                 ]
               },
               {
                 "lowerInclusive": 0.6,
                 "upper": 0.7,
                 "upperInclusive": false,
-                "n": 13,
-                "meanProbability": 0.633320125174172,
-                "observedFrequency": 0.6923076923076923,
+                "n": 12,
+                "meanProbability": 0.6367019118363262,
+                "observedFrequency": 0.75,
                 "observedFrequencyWilson95": [
-                  0.42369343180549035,
-                  0.8731929634428948
+                  0.46769466506643426,
+                  0.9110583316059453
                 ]
               },
               {
@@ -1619,7 +1619,7 @@
                 "upper": 0.8,
                 "upperInclusive": false,
                 "n": 6,
-                "meanProbability": 0.75059675266596,
+                "meanProbability": 0.7524704191129636,
                 "observedFrequency": 0.5,
                 "observedFrequencyWilson95": [
                   0.1876163064826506,
@@ -1648,11 +1648,11 @@
           },
           "X": {
             "n": 120,
-            "meanProbability": 0.26298264105105146,
+            "meanProbability": 0.2652976211348844,
             "observedFrequency": 0.26666666666666666,
-            "meanProbabilityMinusFrequency": -0.003684025615615205,
-            "binaryBrier": 0.19726795343876916,
-            "ece": 0.017200407738189358,
+            "meanProbabilityMinusFrequency": -0.0013690455317822425,
+            "binaryBrier": 0.196789690574012,
+            "ece": 0.03460209803974359,
             "bins": [
               {
                 "lowerInclusive": 0.0,
@@ -1667,36 +1667,36 @@
                 "lowerInclusive": 0.1,
                 "upper": 0.2,
                 "upperInclusive": false,
-                "n": 10,
-                "meanProbability": 0.17469339987717272,
-                "observedFrequency": 0.3,
+                "n": 11,
+                "meanProbability": 0.17651791131629566,
+                "observedFrequency": 0.2727272727272727,
                 "observedFrequencyWilson95": [
-                  0.10779126740630099,
-                  0.6032218525388546
+                  0.09746059290024889,
+                  0.5656453011761291
                 ]
               },
               {
                 "lowerInclusive": 0.2,
                 "upper": 0.3,
                 "upperInclusive": false,
-                "n": 95,
-                "meanProbability": 0.2641184861327407,
-                "observedFrequency": 0.2631578947368421,
+                "n": 87,
+                "meanProbability": 0.2642986569020423,
+                "observedFrequency": 0.2413793103448276,
                 "observedFrequencyWilson95": [
-                  0.1850652476987089,
-                  0.35966020924104136
+                  0.16364163157594577,
+                  0.340989837533082
                 ]
               },
               {
                 "lowerInclusive": 0.3,
                 "upper": 0.4,
                 "upperInclusive": false,
-                "n": 15,
-                "meanProbability": 0.31464844964960553,
-                "observedFrequency": 0.26666666666666666,
+                "n": 22,
+                "meanProbability": 0.31363792551041797,
+                "observedFrequency": 0.36363636363636365,
                 "observedFrequencyWilson95": [
-                  0.10897453325692374,
-                  0.5195043405598057
+                  0.19733204670366125,
+                  0.5704829190986899
                 ]
               },
               {
@@ -1757,70 +1757,70 @@
           },
           "P2": {
             "n": 120,
-            "meanProbability": 0.31180488824010516,
+            "meanProbability": 0.31069303123862146,
             "observedFrequency": 0.25833333333333336,
-            "meanProbabilityMinusFrequency": 0.0534715549067718,
-            "binaryBrier": 0.18714280520748133,
-            "ece": 0.05895453819488218,
+            "meanProbabilityMinusFrequency": 0.052359697905288105,
+            "binaryBrier": 0.18671355926183952,
+            "ece": 0.06724746638403069,
             "bins": [
               {
                 "lowerInclusive": 0.0,
                 "upper": 0.1,
                 "upperInclusive": false,
-                "n": 5,
-                "meanProbability": 0.08324722559081289,
+                "n": 6,
+                "meanProbability": 0.08501133385701155,
                 "observedFrequency": 0.0,
                 "observedFrequencyWilson95": [
-                  0,
-                  0.43448246478317476
+                  2.7755575615628914e-17,
+                  0.3903342879021653
                 ]
               },
               {
                 "lowerInclusive": 0.1,
                 "upper": 0.2,
                 "upperInclusive": false,
-                "n": 22,
-                "meanProbability": 0.16073037592588052,
-                "observedFrequency": 0.09090909090909091,
+                "n": 24,
+                "meanProbability": 0.16688165845517247,
+                "observedFrequency": 0.08333333333333333,
                 "observedFrequencyWilson95": [
-                  0.025295428990995267,
-                  0.27814946841605814
+                  0.023158815297043306,
+                  0.25848802193210685
                 ]
               },
               {
                 "lowerInclusive": 0.2,
                 "upper": 0.3,
                 "upperInclusive": false,
-                "n": 24,
-                "meanProbability": 0.24365081465721752,
-                "observedFrequency": 0.20833333333333334,
+                "n": 21,
+                "meanProbability": 0.24672969071001133,
+                "observedFrequency": 0.23809523809523808,
                 "observedFrequencyWilson95": [
-                  0.09244825352851857,
-                  0.40470453253188665
+                  0.10628013022636468,
+                  0.4509117368295075
                 ]
               },
               {
                 "lowerInclusive": 0.3,
                 "upper": 0.4,
                 "upperInclusive": false,
-                "n": 42,
-                "meanProbability": 0.35119289344580534,
-                "observedFrequency": 0.35714285714285715,
+                "n": 43,
+                "meanProbability": 0.3513193928203593,
+                "observedFrequency": 0.37209302325581395,
                 "observedFrequencyWilson95": [
-                  0.22989188315618772,
-                  0.5083363428054419
+                  0.24376339009650572,
+                  0.5214019084031153
                 ]
               },
               {
                 "lowerInclusive": 0.4,
                 "upper": 0.5,
                 "upperInclusive": false,
-                "n": 18,
-                "meanProbability": 0.44005108211053084,
-                "observedFrequency": 0.4444444444444444,
+                "n": 17,
+                "meanProbability": 0.44349406183173357,
+                "observedFrequency": 0.4117647058823529,
                 "observedFrequencyWilson95": [
-                  0.24559518127005633,
-                  0.6628358435795723
+                  0.2161105679021481,
+                  0.6399455735700021
                 ]
               },
               {
@@ -1828,7 +1828,7 @@
                 "upper": 0.6,
                 "upperInclusive": false,
                 "n": 7,
-                "meanProbability": 0.5308342631409703,
+                "meanProbability": 0.5298161373785126,
                 "observedFrequency": 0.0,
                 "observedFrequencyWilson95": [
                   5.551115123125783e-17,
@@ -1840,7 +1840,7 @@
                 "upper": 0.7,
                 "upperInclusive": false,
                 "n": 2,
-                "meanProbability": 0.6149008970078967,
+                "meanProbability": 0.6158832667968124,
                 "observedFrequency": 0.5,
                 "observedFrequencyWilson95": [
                   0.09453120573423074,
@@ -1880,11 +1880,11 @@
         "neural": {
           "P1": {
             "n": 120,
-            "meanProbability": 0.4252124707088434,
+            "meanProbability": 0.42400934762649417,
             "observedFrequency": 0.475,
-            "meanProbabilityMinusFrequency": -0.049787529291156596,
-            "binaryBrier": 0.24202151845941783,
-            "ece": 0.07484720455775266,
+            "meanProbabilityMinusFrequency": -0.05099065237350581,
+            "binaryBrier": 0.2417905407016254,
+            "ece": 0.07623769428480222,
             "bins": [
               {
                 "lowerInclusive": 0.0,
@@ -1900,7 +1900,7 @@
                 "upper": 0.2,
                 "upperInclusive": false,
                 "n": 7,
-                "meanProbability": 0.16623868055450325,
+                "meanProbability": 0.1645199454475843,
                 "observedFrequency": 0.2857142857142857,
                 "observedFrequencyWilson95": [
                   0.08221892400405678,
@@ -1911,12 +1911,12 @@
                 "lowerInclusive": 0.2,
                 "upper": 0.3,
                 "upperInclusive": false,
-                "n": 17,
-                "meanProbability": 0.2628112446395077,
-                "observedFrequency": 0.47058823529411764,
+                "n": 18,
+                "meanProbability": 0.26238959376694515,
+                "observedFrequency": 0.4444444444444444,
                 "observedFrequencyWilson95": [
-                  0.26165106442409436,
-                  0.6903676493999558
+                  0.24559518127005633,
+                  0.6628358435795723
                 ]
               },
               {
@@ -1924,7 +1924,7 @@
                 "upper": 0.4,
                 "upperInclusive": false,
                 "n": 39,
-                "meanProbability": 0.3531821352208985,
+                "meanProbability": 0.3531388305651359,
                 "observedFrequency": 0.358974358974359,
                 "observedFrequencyWilson95": [
                   0.22742085458992867,
@@ -1935,36 +1935,36 @@
                 "lowerInclusive": 0.4,
                 "upper": 0.5,
                 "upperInclusive": false,
-                "n": 20,
-                "meanProbability": 0.44748765987748823,
-                "observedFrequency": 0.5,
+                "n": 19,
+                "meanProbability": 0.44923443704739274,
+                "observedFrequency": 0.5263157894736842,
                 "observedFrequencyWilson95": [
-                  0.2992980081982123,
-                  0.7007019918017877
+                  0.3170780924511316,
+                  0.7267019483882042
                 ]
               },
               {
                 "lowerInclusive": 0.5,
                 "upper": 0.6,
                 "upperInclusive": false,
-                "n": 18,
-                "meanProbability": 0.5518575526601803,
-                "observedFrequency": 0.6111111111111112,
+                "n": 19,
+                "meanProbability": 0.5549134345571967,
+                "observedFrequency": 0.5789473684210527,
                 "observedFrequencyWilson95": [
-                  0.3861904160223791,
-                  0.7969475342783638
+                  0.3627590353425504,
+                  0.7685810871754576
                 ]
               },
               {
                 "lowerInclusive": 0.6,
                 "upper": 0.7,
                 "upperInclusive": false,
-                "n": 13,
-                "meanProbability": 0.633320125174172,
-                "observedFrequency": 0.6923076923076923,
+                "n": 12,
+                "meanProbability": 0.6367019118363262,
+                "observedFrequency": 0.75,
                 "observedFrequencyWilson95": [
-                  0.42369343180549035,
-                  0.8731929634428948
+                  0.46769466506643426,
+                  0.9110583316059453
                 ]
               },
               {
@@ -1972,7 +1972,7 @@
                 "upper": 0.8,
                 "upperInclusive": false,
                 "n": 6,
-                "meanProbability": 0.75059675266596,
+                "meanProbability": 0.7524704191129636,
                 "observedFrequency": 0.5,
                 "observedFrequencyWilson95": [
                   0.1876163064826506,
@@ -2001,11 +2001,11 @@
           },
           "X": {
             "n": 120,
-            "meanProbability": 0.26298264105105146,
+            "meanProbability": 0.2652976211348844,
             "observedFrequency": 0.26666666666666666,
-            "meanProbabilityMinusFrequency": -0.003684025615615205,
-            "binaryBrier": 0.19726795343876916,
-            "ece": 0.017200407738189358,
+            "meanProbabilityMinusFrequency": -0.0013690455317822425,
+            "binaryBrier": 0.196789690574012,
+            "ece": 0.03460209803974359,
             "bins": [
               {
                 "lowerInclusive": 0.0,
@@ -2020,36 +2020,36 @@
                 "lowerInclusive": 0.1,
                 "upper": 0.2,
                 "upperInclusive": false,
-                "n": 10,
-                "meanProbability": 0.17469339987717272,
-                "observedFrequency": 0.3,
+                "n": 11,
+                "meanProbability": 0.17651791131629566,
+                "observedFrequency": 0.2727272727272727,
                 "observedFrequencyWilson95": [
-                  0.10779126740630099,
-                  0.6032218525388546
+                  0.09746059290024889,
+                  0.5656453011761291
                 ]
               },
               {
                 "lowerInclusive": 0.2,
                 "upper": 0.3,
                 "upperInclusive": false,
-                "n": 95,
-                "meanProbability": 0.2641184861327407,
-                "observedFrequency": 0.2631578947368421,
+                "n": 87,
+                "meanProbability": 0.2642986569020423,
+                "observedFrequency": 0.2413793103448276,
                 "observedFrequencyWilson95": [
-                  0.1850652476987089,
-                  0.35966020924104136
+                  0.16364163157594577,
+                  0.340989837533082
                 ]
               },
               {
                 "lowerInclusive": 0.3,
                 "upper": 0.4,
                 "upperInclusive": false,
-                "n": 15,
-                "meanProbability": 0.31464844964960553,
-                "observedFrequency": 0.26666666666666666,
+                "n": 22,
+                "meanProbability": 0.31363792551041797,
+                "observedFrequency": 0.36363636363636365,
                 "observedFrequencyWilson95": [
-                  0.10897453325692374,
-                  0.5195043405598057
+                  0.19733204670366125,
+                  0.5704829190986899
                 ]
               },
               {
@@ -2110,70 +2110,70 @@
           },
           "P2": {
             "n": 120,
-            "meanProbability": 0.31180488824010516,
+            "meanProbability": 0.31069303123862146,
             "observedFrequency": 0.25833333333333336,
-            "meanProbabilityMinusFrequency": 0.0534715549067718,
-            "binaryBrier": 0.18714280520748133,
-            "ece": 0.05895453819488218,
+            "meanProbabilityMinusFrequency": 0.052359697905288105,
+            "binaryBrier": 0.18671355926183952,
+            "ece": 0.06724746638403069,
             "bins": [
               {
                 "lowerInclusive": 0.0,
                 "upper": 0.1,
                 "upperInclusive": false,
-                "n": 5,
-                "meanProbability": 0.08324722559081289,
+                "n": 6,
+                "meanProbability": 0.08501133385701155,
                 "observedFrequency": 0.0,
                 "observedFrequencyWilson95": [
-                  0,
-                  0.43448246478317476
+                  2.7755575615628914e-17,
+                  0.3903342879021653
                 ]
               },
               {
                 "lowerInclusive": 0.1,
                 "upper": 0.2,
                 "upperInclusive": false,
-                "n": 22,
-                "meanProbability": 0.16073037592588052,
-                "observedFrequency": 0.09090909090909091,
+                "n": 24,
+                "meanProbability": 0.16688165845517247,
+                "observedFrequency": 0.08333333333333333,
                 "observedFrequencyWilson95": [
-                  0.025295428990995267,
-                  0.27814946841605814
+                  0.023158815297043306,
+                  0.25848802193210685
                 ]
               },
               {
                 "lowerInclusive": 0.2,
                 "upper": 0.3,
                 "upperInclusive": false,
-                "n": 24,
-                "meanProbability": 0.24365081465721752,
-                "observedFrequency": 0.20833333333333334,
+                "n": 21,
+                "meanProbability": 0.24672969071001133,
+                "observedFrequency": 0.23809523809523808,
                 "observedFrequencyWilson95": [
-                  0.09244825352851857,
-                  0.40470453253188665
+                  0.10628013022636468,
+                  0.4509117368295075
                 ]
               },
               {
                 "lowerInclusive": 0.3,
                 "upper": 0.4,
                 "upperInclusive": false,
-                "n": 42,
-                "meanProbability": 0.35119289344580534,
-                "observedFrequency": 0.35714285714285715,
+                "n": 43,
+                "meanProbability": 0.3513193928203593,
+                "observedFrequency": 0.37209302325581395,
                 "observedFrequencyWilson95": [
-                  0.22989188315618772,
-                  0.5083363428054419
+                  0.24376339009650572,
+                  0.5214019084031153
                 ]
               },
               {
                 "lowerInclusive": 0.4,
                 "upper": 0.5,
                 "upperInclusive": false,
-                "n": 18,
-                "meanProbability": 0.44005108211053084,
-                "observedFrequency": 0.4444444444444444,
+                "n": 17,
+                "meanProbability": 0.44349406183173357,
+                "observedFrequency": 0.4117647058823529,
                 "observedFrequencyWilson95": [
-                  0.24559518127005633,
-                  0.6628358435795723
+                  0.2161105679021481,
+                  0.6399455735700021
                 ]
               },
               {
@@ -2181,7 +2181,7 @@
                 "upper": 0.6,
                 "upperInclusive": false,
                 "n": 7,
-                "meanProbability": 0.5308342631409703,
+                "meanProbability": 0.5298161373785126,
                 "observedFrequency": 0.0,
                 "observedFrequencyWilson95": [
                   5.551115123125783e-17,
@@ -2193,7 +2193,7 @@
                 "upper": 0.7,
                 "upperInclusive": false,
                 "n": 2,
-                "meanProbability": 0.6149008970078967,
+                "meanProbability": 0.6158832667968124,
                 "observedFrequency": 0.5,
                 "observedFrequencyWilson95": [
                   0.09453120573423074,
@@ -2905,23 +2905,23 @@
       "metrics": {
         "selected": {
           "n": 120,
-          "brier": 0.611672110207102,
-          "logLoss": 1.0215433852546887,
-          "accuracy": 0.48333333333333334,
-          "correct": 58,
+          "brier": 0.611190015590945,
+          "logLoss": 1.020598999295228,
+          "accuracy": 0.49166666666666664,
+          "correct": 59,
           "topEligible": 120,
           "topTies": 0,
-          "uniqueTopAccuracy": 0.48333333333333334
+          "uniqueTopAccuracy": 0.49166666666666664
         },
         "neural": {
           "n": 120,
-          "brier": 0.611672110207102,
-          "logLoss": 1.0215433852546887,
-          "accuracy": 0.48333333333333334,
-          "correct": 58,
+          "brier": 0.611190015590945,
+          "logLoss": 1.020598999295228,
+          "accuracy": 0.49166666666666664,
+          "correct": 59,
           "topEligible": 120,
           "topTies": 0,
-          "uniqueTopAccuracy": 0.48333333333333334
+          "uniqueTopAccuracy": 0.49166666666666664
         },
         "base": {
           "n": 120,
@@ -2948,11 +2948,11 @@
         "selected": {
           "P1": {
             "n": 120,
-            "meanProbability": 0.447257132211611,
+            "meanProbability": 0.4437372894455838,
             "observedFrequency": 0.44166666666666665,
-            "meanProbabilityMinusFrequency": 0.005590465544944356,
-            "binaryBrier": 0.22199575262303944,
-            "ece": 0.05282106086032721,
+            "meanProbabilityMinusFrequency": 0.002070622778917175,
+            "binaryBrier": 0.22181447395428247,
+            "ece": 0.05251197707622125,
             "bins": [
               {
                 "lowerInclusive": 0.0,
@@ -2968,7 +2968,7 @@
                 "upper": 0.2,
                 "upperInclusive": false,
                 "n": 2,
-                "meanProbability": 0.18695946411508174,
+                "meanProbability": 0.18162185228035432,
                 "observedFrequency": 0.0,
                 "observedFrequencyWilson95": [
                   0,
@@ -2979,48 +2979,48 @@
                 "lowerInclusive": 0.2,
                 "upper": 0.3,
                 "upperInclusive": false,
-                "n": 16,
-                "meanProbability": 0.26641255941846764,
-                "observedFrequency": 0.125,
+                "n": 19,
+                "meanProbability": 0.2662460944058475,
+                "observedFrequency": 0.15789473684210525,
                 "observedFrequencyWilson95": [
-                  0.03497748774324047,
-                  0.36022827265758695
+                  0.05520471638534141,
+                  0.37565475270329074
                 ]
               },
               {
                 "lowerInclusive": 0.3,
                 "upper": 0.4,
                 "upperInclusive": false,
-                "n": 30,
-                "meanProbability": 0.3441466997942016,
-                "observedFrequency": 0.36666666666666664,
+                "n": 27,
+                "meanProbability": 0.34529084813203287,
+                "observedFrequency": 0.37037037037037035,
                 "observedFrequencyWilson95": [
-                  0.21873920806100708,
-                  0.5448643634520511
+                  0.21532512960965597,
+                  0.5577076558789761
                 ]
               },
               {
                 "lowerInclusive": 0.4,
                 "upper": 0.5,
                 "upperInclusive": false,
-                "n": 24,
-                "meanProbability": 0.44398120159854565,
-                "observedFrequency": 0.4583333333333333,
+                "n": 26,
+                "meanProbability": 0.44386331870066703,
+                "observedFrequency": 0.46153846153846156,
                 "observedFrequencyWilson95": [
-                  0.2789133373121099,
-                  0.6492513464108051
+                  0.2875585353039122,
+                  0.6454206125314121
                 ]
               },
               {
                 "lowerInclusive": 0.5,
                 "upper": 0.6,
                 "upperInclusive": false,
-                "n": 32,
-                "meanProbability": 0.5446960180395484,
-                "observedFrequency": 0.59375,
+                "n": 30,
+                "meanProbability": 0.5451100530389498,
+                "observedFrequency": 0.6,
                 "observedFrequencyWilson95": [
-                  0.42260024875382873,
-                  0.7448036515733456
+                  0.42320360253322475,
+                  0.7540937188319815
                 ]
               },
               {
@@ -3028,7 +3028,7 @@
                 "upper": 0.7,
                 "upperInclusive": false,
                 "n": 15,
-                "meanProbability": 0.6578781136927099,
+                "meanProbability": 0.6568690995357663,
                 "observedFrequency": 0.6,
                 "observedFrequencyWilson95": [
                   0.357468301206246,
@@ -3040,7 +3040,7 @@
                 "upper": 0.8,
                 "upperInclusive": false,
                 "n": 1,
-                "meanProbability": 0.7559418716203368,
+                "meanProbability": 0.7569179652110326,
                 "observedFrequency": 1.0,
                 "observedFrequencyWilson95": [
                   0.20654931437723745,
@@ -3069,11 +3069,11 @@
           },
           "X": {
             "n": 120,
-            "meanProbability": 0.24885606210981912,
+            "meanProbability": 0.2507895383965522,
             "observedFrequency": 0.2833333333333333,
-            "meanProbabilityMinusFrequency": -0.03447727122351421,
-            "binaryBrier": 0.19947603856884788,
-            "ece": 0.06605639812848586,
+            "meanProbabilityMinusFrequency": -0.03254379493678111,
+            "binaryBrier": 0.19913285813848605,
+            "ece": 0.06094413553683102,
             "bins": [
               {
                 "lowerInclusive": 0.0,
@@ -3088,12 +3088,12 @@
                 "lowerInclusive": 0.1,
                 "upper": 0.2,
                 "upperInclusive": false,
-                "n": 10,
-                "meanProbability": 0.18947476142983008,
+                "n": 9,
+                "meanProbability": 0.18933560400033297,
                 "observedFrequency": 0.0,
                 "observedFrequencyWilson95": [
                   0,
-                  0.2775327998628892
+                  0.2991450484195441
                 ]
               },
               {
@@ -3101,7 +3101,7 @@
                 "upper": 0.3,
                 "upperInclusive": false,
                 "n": 107,
-                "meanProbability": 0.2526758346988141,
+                "meanProbability": 0.25361182878693755,
                 "observedFrequency": 0.29906542056074764,
                 "observedFrequencyWilson95": [
                   0.22051008616542964,
@@ -3112,12 +3112,12 @@
                 "lowerInclusive": 0.3,
                 "upper": 0.4,
                 "upperInclusive": false,
-                "n": 3,
-                "meanProbability": 0.31055517536896204,
-                "observedFrequency": 0.6666666666666666,
+                "n": 4,
+                "meanProbability": 0.31356462284523834,
+                "observedFrequency": 0.5,
                 "observedFrequencyWilson95": [
-                  0.2076596008020477,
-                  0.9385080552796037
+                  0.15003898915214947,
+                  0.8499610108478506
                 ]
               },
               {
@@ -3178,18 +3178,18 @@
           },
           "P2": {
             "n": 120,
-            "meanProbability": 0.30388680567856985,
+            "meanProbability": 0.30547317215786396,
             "observedFrequency": 0.275,
-            "meanProbabilityMinusFrequency": 0.028886805678569827,
-            "binaryBrier": 0.1902003190152146,
-            "ece": 0.06259597469251535,
+            "meanProbabilityMinusFrequency": 0.030473172157863937,
+            "binaryBrier": 0.1902426834981765,
+            "ece": 0.070888067002985,
             "bins": [
               {
                 "lowerInclusive": 0.0,
                 "upper": 0.1,
                 "upperInclusive": false,
                 "n": 1,
-                "meanProbability": 0.08684086722522383,
+                "meanProbability": 0.08543842929036807,
                 "observedFrequency": 0.0,
                 "observedFrequencyWilson95": [
                   0,
@@ -3200,24 +3200,24 @@
                 "lowerInclusive": 0.1,
                 "upper": 0.2,
                 "upperInclusive": false,
-                "n": 25,
-                "meanProbability": 0.15953855136458814,
-                "observedFrequency": 0.24,
+                "n": 23,
+                "meanProbability": 0.1554394047518582,
+                "observedFrequency": 0.2608695652173913,
                 "observedFrequencyWilson95": [
-                  0.11496313693401444,
-                  0.4342968335542908
+                  0.12548616044986347,
+                  0.4647000483742537
                 ]
               },
               {
                 "lowerInclusive": 0.2,
                 "upper": 0.3,
                 "upperInclusive": false,
-                "n": 37,
-                "meanProbability": 0.24505069287191567,
-                "observedFrequency": 0.13513513513513514,
+                "n": 39,
+                "meanProbability": 0.24337542016628738,
+                "observedFrequency": 0.1282051282051282,
                 "observedFrequencyWilson95": [
-                  0.059132944257320186,
-                  0.2797741178400979
+                  0.056028175369713926,
+                  0.26705743379745456
                 ]
               },
               {
@@ -3225,7 +3225,7 @@
                 "upper": 0.4,
                 "upperInclusive": false,
                 "n": 26,
-                "meanProbability": 0.35039270822252006,
+                "meanProbability": 0.35254788442443696,
                 "observedFrequency": 0.3076923076923077,
                 "observedFrequencyWilson95": [
                   0.16501315595463767,
@@ -3237,7 +3237,7 @@
                 "upper": 0.5,
                 "upperInclusive": false,
                 "n": 25,
-                "meanProbability": 0.4395594430019428,
+                "meanProbability": 0.4430650389631849,
                 "observedFrequency": 0.44,
                 "observedFrequencyWilson95": [
                   0.26665638881067344,
@@ -3249,7 +3249,7 @@
                 "upper": 0.6,
                 "upperInclusive": false,
                 "n": 6,
-                "meanProbability": 0.5375066508322485,
+                "meanProbability": 0.5436205941267297,
                 "observedFrequency": 0.5,
                 "observedFrequencyWilson95": [
                   0.1876163064826506,
@@ -3298,11 +3298,11 @@
         "neural": {
           "P1": {
             "n": 120,
-            "meanProbability": 0.447257132211611,
+            "meanProbability": 0.4437372894455838,
             "observedFrequency": 0.44166666666666665,
-            "meanProbabilityMinusFrequency": 0.005590465544944356,
-            "binaryBrier": 0.22199575262303944,
-            "ece": 0.05282106086032721,
+            "meanProbabilityMinusFrequency": 0.002070622778917175,
+            "binaryBrier": 0.22181447395428247,
+            "ece": 0.05251197707622125,
             "bins": [
               {
                 "lowerInclusive": 0.0,
@@ -3318,7 +3318,7 @@
                 "upper": 0.2,
                 "upperInclusive": false,
                 "n": 2,
-                "meanProbability": 0.18695946411508174,
+                "meanProbability": 0.18162185228035432,
                 "observedFrequency": 0.0,
                 "observedFrequencyWilson95": [
                   0,
@@ -3329,48 +3329,48 @@
                 "lowerInclusive": 0.2,
                 "upper": 0.3,
                 "upperInclusive": false,
-                "n": 16,
-                "meanProbability": 0.26641255941846764,
-                "observedFrequency": 0.125,
+                "n": 19,
+                "meanProbability": 0.2662460944058475,
+                "observedFrequency": 0.15789473684210525,
                 "observedFrequencyWilson95": [
-                  0.03497748774324047,
-                  0.36022827265758695
+                  0.05520471638534141,
+                  0.37565475270329074
                 ]
               },
               {
                 "lowerInclusive": 0.3,
                 "upper": 0.4,
                 "upperInclusive": false,
-                "n": 30,
-                "meanProbability": 0.3441466997942016,
-                "observedFrequency": 0.36666666666666664,
+                "n": 27,
+                "meanProbability": 0.34529084813203287,
+                "observedFrequency": 0.37037037037037035,
                 "observedFrequencyWilson95": [
-                  0.21873920806100708,
-                  0.5448643634520511
+                  0.21532512960965597,
+                  0.5577076558789761
                 ]
               },
               {
                 "lowerInclusive": 0.4,
                 "upper": 0.5,
                 "upperInclusive": false,
-                "n": 24,
-                "meanProbability": 0.44398120159854565,
-                "observedFrequency": 0.4583333333333333,
+                "n": 26,
+                "meanProbability": 0.44386331870066703,
+                "observedFrequency": 0.46153846153846156,
                 "observedFrequencyWilson95": [
-                  0.2789133373121099,
-                  0.6492513464108051
+                  0.2875585353039122,
+                  0.6454206125314121
                 ]
               },
               {
                 "lowerInclusive": 0.5,
                 "upper": 0.6,
                 "upperInclusive": false,
-                "n": 32,
-                "meanProbability": 0.5446960180395484,
-                "observedFrequency": 0.59375,
+                "n": 30,
+                "meanProbability": 0.5451100530389498,
+                "observedFrequency": 0.6,
                 "observedFrequencyWilson95": [
-                  0.42260024875382873,
-                  0.7448036515733456
+                  0.42320360253322475,
+                  0.7540937188319815
                 ]
               },
               {
@@ -3378,7 +3378,7 @@
                 "upper": 0.7,
                 "upperInclusive": false,
                 "n": 15,
-                "meanProbability": 0.6578781136927099,
+                "meanProbability": 0.6568690995357663,
                 "observedFrequency": 0.6,
                 "observedFrequencyWilson95": [
                   0.357468301206246,
@@ -3390,7 +3390,7 @@
                 "upper": 0.8,
                 "upperInclusive": false,
                 "n": 1,
-                "meanProbability": 0.7559418716203368,
+                "meanProbability": 0.7569179652110326,
                 "observedFrequency": 1.0,
                 "observedFrequencyWilson95": [
                   0.20654931437723745,
@@ -3419,11 +3419,11 @@
           },
           "X": {
             "n": 120,
-            "meanProbability": 0.24885606210981912,
+            "meanProbability": 0.2507895383965522,
             "observedFrequency": 0.2833333333333333,
-            "meanProbabilityMinusFrequency": -0.03447727122351421,
-            "binaryBrier": 0.19947603856884788,
-            "ece": 0.06605639812848586,
+            "meanProbabilityMinusFrequency": -0.03254379493678111,
+            "binaryBrier": 0.19913285813848605,
+            "ece": 0.06094413553683102,
             "bins": [
               {
                 "lowerInclusive": 0.0,
@@ -3438,12 +3438,12 @@
                 "lowerInclusive": 0.1,
                 "upper": 0.2,
                 "upperInclusive": false,
-                "n": 10,
-                "meanProbability": 0.18947476142983008,
+                "n": 9,
+                "meanProbability": 0.18933560400033297,
                 "observedFrequency": 0.0,
                 "observedFrequencyWilson95": [
                   0,
-                  0.2775327998628892
+                  0.2991450484195441
                 ]
               },
               {
@@ -3451,7 +3451,7 @@
                 "upper": 0.3,
                 "upperInclusive": false,
                 "n": 107,
-                "meanProbability": 0.2526758346988141,
+                "meanProbability": 0.25361182878693755,
                 "observedFrequency": 0.29906542056074764,
                 "observedFrequencyWilson95": [
                   0.22051008616542964,
@@ -3462,12 +3462,12 @@
                 "lowerInclusive": 0.3,
                 "upper": 0.4,
                 "upperInclusive": false,
-                "n": 3,
-                "meanProbability": 0.31055517536896204,
-                "observedFrequency": 0.6666666666666666,
+                "n": 4,
+                "meanProbability": 0.31356462284523834,
+                "observedFrequency": 0.5,
                 "observedFrequencyWilson95": [
-                  0.2076596008020477,
-                  0.9385080552796037
+                  0.15003898915214947,
+                  0.8499610108478506
                 ]
               },
               {
@@ -3528,18 +3528,18 @@
           },
           "P2": {
             "n": 120,
-            "meanProbability": 0.30388680567856985,
+            "meanProbability": 0.30547317215786396,
             "observedFrequency": 0.275,
-            "meanProbabilityMinusFrequency": 0.028886805678569827,
-            "binaryBrier": 0.1902003190152146,
-            "ece": 0.06259597469251535,
+            "meanProbabilityMinusFrequency": 0.030473172157863937,
+            "binaryBrier": 0.1902426834981765,
+            "ece": 0.070888067002985,
             "bins": [
               {
                 "lowerInclusive": 0.0,
                 "upper": 0.1,
                 "upperInclusive": false,
                 "n": 1,
-                "meanProbability": 0.08684086722522383,
+                "meanProbability": 0.08543842929036807,
                 "observedFrequency": 0.0,
                 "observedFrequencyWilson95": [
                   0,
@@ -3550,24 +3550,24 @@
                 "lowerInclusive": 0.1,
                 "upper": 0.2,
                 "upperInclusive": false,
-                "n": 25,
-                "meanProbability": 0.15953855136458814,
-                "observedFrequency": 0.24,
+                "n": 23,
+                "meanProbability": 0.1554394047518582,
+                "observedFrequency": 0.2608695652173913,
                 "observedFrequencyWilson95": [
-                  0.11496313693401444,
-                  0.4342968335542908
+                  0.12548616044986347,
+                  0.4647000483742537
                 ]
               },
               {
                 "lowerInclusive": 0.2,
                 "upper": 0.3,
                 "upperInclusive": false,
-                "n": 37,
-                "meanProbability": 0.24505069287191567,
-                "observedFrequency": 0.13513513513513514,
+                "n": 39,
+                "meanProbability": 0.24337542016628738,
+                "observedFrequency": 0.1282051282051282,
                 "observedFrequencyWilson95": [
-                  0.059132944257320186,
-                  0.2797741178400979
+                  0.056028175369713926,
+                  0.26705743379745456
                 ]
               },
               {
@@ -3575,7 +3575,7 @@
                 "upper": 0.4,
                 "upperInclusive": false,
                 "n": 26,
-                "meanProbability": 0.35039270822252006,
+                "meanProbability": 0.35254788442443696,
                 "observedFrequency": 0.3076923076923077,
                 "observedFrequencyWilson95": [
                   0.16501315595463767,
@@ -3587,7 +3587,7 @@
                 "upper": 0.5,
                 "upperInclusive": false,
                 "n": 25,
-                "meanProbability": 0.4395594430019428,
+                "meanProbability": 0.4430650389631849,
                 "observedFrequency": 0.44,
                 "observedFrequencyWilson95": [
                   0.26665638881067344,
@@ -3599,7 +3599,7 @@
                 "upper": 0.6,
                 "upperInclusive": false,
                 "n": 6,
-                "meanProbability": 0.5375066508322485,
+                "meanProbability": 0.5436205941267297,
                 "observedFrequency": 0.5,
                 "observedFrequencyWilson95": [
                   0.1876163064826506,
@@ -4314,53 +4314,53 @@
     "metrics": {
       "selected": {
         "n": 357,
-        "brier": 0.6240558030225323,
-        "logLoss": 1.0365089964745275,
-        "accuracy": 0.47058823529411764,
-        "correct": 168,
+        "brier": 0.6230066738673329,
+        "logLoss": 1.0349406911359633,
+        "accuracy": 0.4733893557422969,
+        "correct": 169,
         "topEligible": 357,
         "topTies": 0,
-        "uniqueTopAccuracy": 0.47058823529411764
+        "uniqueTopAccuracy": 0.4733893557422969
       },
       "neural": {
         "n": 357,
-        "brier": 0.6240558030225323,
-        "logLoss": 1.0365089964745275,
-        "accuracy": 0.47058823529411764,
-        "correct": 168,
+        "brier": 0.6230066738673329,
+        "logLoss": 1.0349406911359633,
+        "accuracy": 0.4733893557422969,
+        "correct": 169,
         "topEligible": 357,
         "topTies": 0,
-        "uniqueTopAccuracy": 0.47058823529411764
+        "uniqueTopAccuracy": 0.4733893557422969
       },
       "base": {
         "n": 357,
-        "brier": 0.6421181012263777,
-        "logLoss": 1.063282544530151,
-        "accuracy": 0.46218487394957986,
-        "correct": 165,
+        "brier": 0.6412321406971363,
+        "logLoss": 1.0620025440349474,
+        "accuracy": 0.4649859943977591,
+        "correct": 166,
         "topEligible": 357,
         "topTies": 0,
-        "uniqueTopAccuracy": 0.46218487394957986
+        "uniqueTopAccuracy": 0.4649859943977591
       },
       "frequency": {
         "n": 357,
-        "brier": 0.6547439867567363,
-        "logLoss": 1.0816124952899748,
-        "accuracy": 0.4481792717086835,
-        "correct": 160,
+        "brier": 0.6538680875174168,
+        "logLoss": 1.0803032855428707,
+        "accuracy": 0.45098039215686275,
+        "correct": 161,
         "topEligible": 357,
         "topTies": 0,
-        "uniqueTopAccuracy": 0.4481792717086835
+        "uniqueTopAccuracy": 0.45098039215686275
       },
       "v1": {
         "n": 357,
-        "brier": 0.6421181012263777,
-        "logLoss": 1.063282544530151,
-        "accuracy": 0.46218487394957986,
-        "correct": 165,
+        "brier": 0.6412321406971363,
+        "logLoss": 1.0620025440349474,
+        "accuracy": 0.4649859943977591,
+        "correct": 166,
         "topEligible": 357,
         "topTies": 0,
-        "uniqueTopAccuracy": 0.46218487394957986
+        "uniqueTopAccuracy": 0.4649859943977591
       }
     }
   },
@@ -4368,11 +4368,11 @@
     "selected": {
       "P1": {
         "n": 360,
-        "meanProbability": 0.43380532741667366,
-        "observedFrequency": 0.4444444444444444,
-        "meanProbabilityMinusFrequency": -0.010639117027770761,
-        "binaryBrier": 0.23152122773538614,
-        "ece": 0.021012339424798666,
+        "meanProbability": 0.4309317597899228,
+        "observedFrequency": 0.44722222222222224,
+        "meanProbabilityMinusFrequency": -0.016290462432299424,
+        "binaryBrier": 0.23242730885812174,
+        "ece": 0.022417532218403355,
         "bins": [
           {
             "lowerInclusive": 0.0,
@@ -4388,7 +4388,7 @@
             "upper": 0.2,
             "upperInclusive": false,
             "n": 12,
-            "meanProbability": 0.17332844812016557,
+            "meanProbability": 0.17059543729150425,
             "observedFrequency": 0.25,
             "observedFrequencyWilson95": [
               0.08894166839405471,
@@ -4399,60 +4399,60 @@
             "lowerInclusive": 0.2,
             "upper": 0.3,
             "upperInclusive": false,
-            "n": 50,
-            "meanProbability": 0.26306183608986783,
-            "observedFrequency": 0.32,
+            "n": 56,
+            "meanProbability": 0.26319898551230914,
+            "observedFrequency": 0.32142857142857145,
             "observedFrequencyWilson95": [
-              0.20758216260656845,
-              0.45810297308144077
+              0.21400994792551523,
+              0.45177360090261476
             ]
           },
           {
             "lowerInclusive": 0.3,
             "upper": 0.4,
             "upperInclusive": false,
-            "n": 108,
-            "meanProbability": 0.35031874888443815,
-            "observedFrequency": 0.3425925925925926,
+            "n": 103,
+            "meanProbability": 0.3500548849442413,
+            "observedFrequency": 0.34951456310679613,
             "observedFrequencyWilson95": [
-              0.25987964117961265,
-              0.4361186017035627
+              0.26435074072582004,
+              0.44549972048862757
             ]
           },
           {
             "lowerInclusive": 0.4,
             "upper": 0.5,
             "upperInclusive": false,
-            "n": 67,
-            "meanProbability": 0.4490815586895397,
-            "observedFrequency": 0.4626865671641791,
+            "n": 69,
+            "meanProbability": 0.4487409290036882,
+            "observedFrequency": 0.463768115942029,
             "observedFrequencyWilson95": [
-              0.3485844371949035,
-              0.580835423953701
+              0.3511418406967511,
+              0.580215931635789
             ]
           },
           {
             "lowerInclusive": 0.5,
             "upper": 0.6,
             "upperInclusive": false,
-            "n": 72,
-            "meanProbability": 0.5459658130681286,
-            "observedFrequency": 0.5555555555555556,
+            "n": 70,
+            "meanProbability": 0.5465034692816026,
+            "observedFrequency": 0.5571428571428572,
             "observedFrequencyWilson95": [
-              0.440873908658052,
-              0.6646092943867861
+              0.44083551053188,
+              0.6675047109069467
             ]
           },
           {
             "lowerInclusive": 0.6,
             "upper": 0.7,
             "upperInclusive": false,
-            "n": 43,
-            "meanProbability": 0.6435279461278536,
-            "observedFrequency": 0.6511627906976745,
+            "n": 42,
+            "meanProbability": 0.6435215613266542,
+            "observedFrequency": 0.6666666666666666,
             "observedFrequencyWilson95": [
-              0.5017178199285205,
-              0.775814100026473
+              0.5155250737683379,
+              0.7898753292764273
             ]
           },
           {
@@ -4460,7 +4460,7 @@
             "upper": 0.8,
             "upperInclusive": false,
             "n": 8,
-            "meanProbability": 0.7540943939932127,
+            "meanProbability": 0.755902426530233,
             "observedFrequency": 0.625,
             "observedFrequencyWilson95": [
               0.30574239460262737,
@@ -4489,11 +4489,11 @@
       },
       "X": {
         "n": 360,
-        "meanProbability": 0.25673169231316084,
-        "observedFrequency": 0.2833333333333333,
-        "meanProbabilityMinusFrequency": -0.026601641020172484,
-        "binaryBrier": 0.2013841694196159,
-        "ece": 0.027611766669452854,
+        "meanProbability": 0.2599647976606697,
+        "observedFrequency": 0.28055555555555556,
+        "meanProbabilityMinusFrequency": -0.020590757894885847,
+        "binaryBrier": 0.19970427776961167,
+        "ece": 0.021652531162293636,
         "bins": [
           {
             "lowerInclusive": 0.0,
@@ -4509,7 +4509,7 @@
             "upper": 0.2,
             "upperInclusive": false,
             "n": 23,
-            "meanProbability": 0.18181837464654185,
+            "meanProbability": 0.18222257339710438,
             "observedFrequency": 0.17391304347826086,
             "observedFrequencyWilson95": [
               0.06978653563062565,
@@ -4520,24 +4520,24 @@
             "lowerInclusive": 0.2,
             "upper": 0.3,
             "upperInclusive": false,
-            "n": 307,
-            "meanProbability": 0.2568675946226356,
-            "observedFrequency": 0.28013029315960913,
+            "n": 293,
+            "meanProbability": 0.2580030547440456,
+            "observedFrequency": 0.2627986348122867,
             "observedFrequencyWilson95": [
-              0.23285233767201996,
-              0.3328426615980953
+              0.21570279950663018,
+              0.3160337693937323
             ]
           },
           {
             "lowerInclusive": 0.3,
             "upper": 0.4,
             "upperInclusive": false,
-            "n": 30,
-            "meanProbability": 0.3127745022239438,
-            "observedFrequency": 0.4,
+            "n": 44,
+            "meanProbability": 0.3136662029477803,
+            "observedFrequency": 0.45454545454545453,
             "observedFrequencyWilson95": [
-              0.24590628116801852,
-              0.5767963974667752
+              0.31705234142220895,
+              0.5993381680103802
             ]
           },
           {
@@ -4598,22 +4598,22 @@
       },
       "P2": {
         "n": 360,
-        "meanProbability": 0.30946298027016556,
+        "meanProbability": 0.30910344254940747,
         "observedFrequency": 0.2722222222222222,
-        "meanProbabilityMinusFrequency": 0.037240758047943356,
-        "binaryBrier": 0.1920841990672443,
-        "ece": 0.03724075804794334,
+        "meanProbabilityMinusFrequency": 0.03688122032718527,
+        "binaryBrier": 0.19182776262765167,
+        "ece": 0.03688122032718522,
         "bins": [
           {
             "lowerInclusive": 0.0,
             "upper": 0.1,
             "upperInclusive": false,
-            "n": 7,
-            "meanProbability": 0.08065407815019121,
+            "n": 8,
+            "meanProbability": 0.08190141679130875,
             "observedFrequency": 0.0,
             "observedFrequencyWilson95": [
-              5.551115123125783e-17,
-              0.35433043506668743
+              0,
+              0.32440756488388023
             ]
           },
           {
@@ -4621,7 +4621,7 @@
             "upper": 0.2,
             "upperInclusive": false,
             "n": 70,
-            "meanProbability": 0.16042651522852716,
+            "meanProbability": 0.1607538021105596,
             "observedFrequency": 0.15714285714285714,
             "observedFrequencyWilson95": [
               0.09007620559861788,
@@ -4632,36 +4632,36 @@
             "lowerInclusive": 0.2,
             "upper": 0.3,
             "upperInclusive": false,
-            "n": 96,
-            "meanProbability": 0.24798223544872275,
-            "observedFrequency": 0.1875,
+            "n": 95,
+            "meanProbability": 0.24786272678428461,
+            "observedFrequency": 0.2,
             "observedFrequencyWilson95": [
-              0.12202469989311636,
-              0.27702254251793096
+              0.13194547057639713,
+              0.2913734415472866
             ]
           },
           {
             "lowerInclusive": 0.3,
             "upper": 0.4,
             "upperInclusive": false,
-            "n": 97,
-            "meanProbability": 0.35152596046920126,
-            "observedFrequency": 0.35051546391752575,
+            "n": 102,
+            "meanProbability": 0.3536151215859834,
+            "observedFrequency": 0.35294117647058826,
             "observedFrequencyWilson95": [
-              0.26291093968524726,
-              0.4495089286987989
+              0.26707997479873313,
+              0.4494772199502266
             ]
           },
           {
             "lowerInclusive": 0.4,
             "upper": 0.5,
             "upperInclusive": false,
-            "n": 68,
-            "meanProbability": 0.43726276655163265,
-            "observedFrequency": 0.4264705882352941,
+            "n": 63,
+            "meanProbability": 0.44068844083368236,
+            "observedFrequency": 0.4126984126984127,
             "observedFrequencyWilson95": [
-              0.3159724314773308,
-              0.5448321768344444
+              0.29958465626751724,
+              0.5358468230257742
             ]
           },
           {
@@ -4669,7 +4669,7 @@
             "upper": 0.6,
             "upperInclusive": false,
             "n": 20,
-            "meanProbability": 0.5372127798047319,
+            "meanProbability": 0.5379211041662041,
             "observedFrequency": 0.25,
             "observedFrequencyWilson95": [
               0.11186170140766569,
@@ -4681,7 +4681,7 @@
             "upper": 0.7,
             "upperInclusive": false,
             "n": 2,
-            "meanProbability": 0.6149008970078967,
+            "meanProbability": 0.6158832667968124,
             "observedFrequency": 0.5,
             "observedFrequencyWilson95": [
               0.09453120573423074,
@@ -4721,11 +4721,11 @@
     "neural": {
       "P1": {
         "n": 360,
-        "meanProbability": 0.43380532741667366,
-        "observedFrequency": 0.4444444444444444,
-        "meanProbabilityMinusFrequency": -0.010639117027770761,
-        "binaryBrier": 0.23152122773538614,
-        "ece": 0.021012339424798666,
+        "meanProbability": 0.4309317597899228,
+        "observedFrequency": 0.44722222222222224,
+        "meanProbabilityMinusFrequency": -0.016290462432299424,
+        "binaryBrier": 0.23242730885812174,
+        "ece": 0.022417532218403355,
         "bins": [
           {
             "lowerInclusive": 0.0,
@@ -4741,7 +4741,7 @@
             "upper": 0.2,
             "upperInclusive": false,
             "n": 12,
-            "meanProbability": 0.17332844812016557,
+            "meanProbability": 0.17059543729150425,
             "observedFrequency": 0.25,
             "observedFrequencyWilson95": [
               0.08894166839405471,
@@ -4752,60 +4752,60 @@
             "lowerInclusive": 0.2,
             "upper": 0.3,
             "upperInclusive": false,
-            "n": 50,
-            "meanProbability": 0.26306183608986783,
-            "observedFrequency": 0.32,
+            "n": 56,
+            "meanProbability": 0.26319898551230914,
+            "observedFrequency": 0.32142857142857145,
             "observedFrequencyWilson95": [
-              0.20758216260656845,
-              0.45810297308144077
+              0.21400994792551523,
+              0.45177360090261476
             ]
           },
           {
             "lowerInclusive": 0.3,
             "upper": 0.4,
             "upperInclusive": false,
-            "n": 108,
-            "meanProbability": 0.35031874888443815,
-            "observedFrequency": 0.3425925925925926,
+            "n": 103,
+            "meanProbability": 0.3500548849442413,
+            "observedFrequency": 0.34951456310679613,
             "observedFrequencyWilson95": [
-              0.25987964117961265,
-              0.4361186017035627
+              0.26435074072582004,
+              0.44549972048862757
             ]
           },
           {
             "lowerInclusive": 0.4,
             "upper": 0.5,
             "upperInclusive": false,
-            "n": 67,
-            "meanProbability": 0.4490815586895397,
-            "observedFrequency": 0.4626865671641791,
+            "n": 69,
+            "meanProbability": 0.4487409290036882,
+            "observedFrequency": 0.463768115942029,
             "observedFrequencyWilson95": [
-              0.3485844371949035,
-              0.580835423953701
+              0.3511418406967511,
+              0.580215931635789
             ]
           },
           {
             "lowerInclusive": 0.5,
             "upper": 0.6,
             "upperInclusive": false,
-            "n": 72,
-            "meanProbability": 0.5459658130681286,
-            "observedFrequency": 0.5555555555555556,
+            "n": 70,
+            "meanProbability": 0.5465034692816026,
+            "observedFrequency": 0.5571428571428572,
             "observedFrequencyWilson95": [
-              0.440873908658052,
-              0.6646092943867861
+              0.44083551053188,
+              0.6675047109069467
             ]
           },
           {
             "lowerInclusive": 0.6,
             "upper": 0.7,
             "upperInclusive": false,
-            "n": 43,
-            "meanProbability": 0.6435279461278536,
-            "observedFrequency": 0.6511627906976745,
+            "n": 42,
+            "meanProbability": 0.6435215613266542,
+            "observedFrequency": 0.6666666666666666,
             "observedFrequencyWilson95": [
-              0.5017178199285205,
-              0.775814100026473
+              0.5155250737683379,
+              0.7898753292764273
             ]
           },
           {
@@ -4813,7 +4813,7 @@
             "upper": 0.8,
             "upperInclusive": false,
             "n": 8,
-            "meanProbability": 0.7540943939932127,
+            "meanProbability": 0.755902426530233,
             "observedFrequency": 0.625,
             "observedFrequencyWilson95": [
               0.30574239460262737,
@@ -4842,11 +4842,11 @@
       },
       "X": {
         "n": 360,
-        "meanProbability": 0.25673169231316084,
-        "observedFrequency": 0.2833333333333333,
-        "meanProbabilityMinusFrequency": -0.026601641020172484,
-        "binaryBrier": 0.2013841694196159,
-        "ece": 0.027611766669452854,
+        "meanProbability": 0.2599647976606697,
+        "observedFrequency": 0.28055555555555556,
+        "meanProbabilityMinusFrequency": -0.020590757894885847,
+        "binaryBrier": 0.19970427776961167,
+        "ece": 0.021652531162293636,
         "bins": [
           {
             "lowerInclusive": 0.0,
@@ -4862,7 +4862,7 @@
             "upper": 0.2,
             "upperInclusive": false,
             "n": 23,
-            "meanProbability": 0.18181837464654185,
+            "meanProbability": 0.18222257339710438,
             "observedFrequency": 0.17391304347826086,
             "observedFrequencyWilson95": [
               0.06978653563062565,
@@ -4873,24 +4873,24 @@
             "lowerInclusive": 0.2,
             "upper": 0.3,
             "upperInclusive": false,
-            "n": 307,
-            "meanProbability": 0.2568675946226356,
-            "observedFrequency": 0.28013029315960913,
+            "n": 293,
+            "meanProbability": 0.2580030547440456,
+            "observedFrequency": 0.2627986348122867,
             "observedFrequencyWilson95": [
-              0.23285233767201996,
-              0.3328426615980953
+              0.21570279950663018,
+              0.3160337693937323
             ]
           },
           {
             "lowerInclusive": 0.3,
             "upper": 0.4,
             "upperInclusive": false,
-            "n": 30,
-            "meanProbability": 0.3127745022239438,
-            "observedFrequency": 0.4,
+            "n": 44,
+            "meanProbability": 0.3136662029477803,
+            "observedFrequency": 0.45454545454545453,
             "observedFrequencyWilson95": [
-              0.24590628116801852,
-              0.5767963974667752
+              0.31705234142220895,
+              0.5993381680103802
             ]
           },
           {
@@ -4951,22 +4951,22 @@
       },
       "P2": {
         "n": 360,
-        "meanProbability": 0.30946298027016556,
+        "meanProbability": 0.30910344254940747,
         "observedFrequency": 0.2722222222222222,
-        "meanProbabilityMinusFrequency": 0.037240758047943356,
-        "binaryBrier": 0.1920841990672443,
-        "ece": 0.03724075804794334,
+        "meanProbabilityMinusFrequency": 0.03688122032718527,
+        "binaryBrier": 0.19182776262765167,
+        "ece": 0.03688122032718522,
         "bins": [
           {
             "lowerInclusive": 0.0,
             "upper": 0.1,
             "upperInclusive": false,
-            "n": 7,
-            "meanProbability": 0.08065407815019121,
+            "n": 8,
+            "meanProbability": 0.08190141679130875,
             "observedFrequency": 0.0,
             "observedFrequencyWilson95": [
-              5.551115123125783e-17,
-              0.35433043506668743
+              0,
+              0.32440756488388023
             ]
           },
           {
@@ -4974,7 +4974,7 @@
             "upper": 0.2,
             "upperInclusive": false,
             "n": 70,
-            "meanProbability": 0.16042651522852716,
+            "meanProbability": 0.1607538021105596,
             "observedFrequency": 0.15714285714285714,
             "observedFrequencyWilson95": [
               0.09007620559861788,
@@ -4985,36 +4985,36 @@
             "lowerInclusive": 0.2,
             "upper": 0.3,
             "upperInclusive": false,
-            "n": 96,
-            "meanProbability": 0.24798223544872275,
-            "observedFrequency": 0.1875,
+            "n": 95,
+            "meanProbability": 0.24786272678428461,
+            "observedFrequency": 0.2,
             "observedFrequencyWilson95": [
-              0.12202469989311636,
-              0.27702254251793096
+              0.13194547057639713,
+              0.2913734415472866
             ]
           },
           {
             "lowerInclusive": 0.3,
             "upper": 0.4,
             "upperInclusive": false,
-            "n": 97,
-            "meanProbability": 0.35152596046920126,
-            "observedFrequency": 0.35051546391752575,
+            "n": 102,
+            "meanProbability": 0.3536151215859834,
+            "observedFrequency": 0.35294117647058826,
             "observedFrequencyWilson95": [
-              0.26291093968524726,
-              0.4495089286987989
+              0.26707997479873313,
+              0.4494772199502266
             ]
           },
           {
             "lowerInclusive": 0.4,
             "upper": 0.5,
             "upperInclusive": false,
-            "n": 68,
-            "meanProbability": 0.43726276655163265,
-            "observedFrequency": 0.4264705882352941,
+            "n": 63,
+            "meanProbability": 0.44068844083368236,
+            "observedFrequency": 0.4126984126984127,
             "observedFrequencyWilson95": [
-              0.3159724314773308,
-              0.5448321768344444
+              0.29958465626751724,
+              0.5358468230257742
             ]
           },
           {
@@ -5022,7 +5022,7 @@
             "upper": 0.6,
             "upperInclusive": false,
             "n": 20,
-            "meanProbability": 0.5372127798047319,
+            "meanProbability": 0.5379211041662041,
             "observedFrequency": 0.25,
             "observedFrequencyWilson95": [
               0.11186170140766569,
@@ -5034,7 +5034,7 @@
             "upper": 0.7,
             "upperInclusive": false,
             "n": 2,
-            "meanProbability": 0.6149008970078967,
+            "meanProbability": 0.6158832667968124,
             "observedFrequency": 0.5,
             "observedFrequencyWilson95": [
               0.09453120573423074,
@@ -5074,11 +5074,11 @@
     "base": {
       "P1": {
         "n": 360,
-        "meanProbability": 0.43986072524762587,
-        "observedFrequency": 0.4444444444444444,
-        "meanProbabilityMinusFrequency": -0.0045837191968185476,
-        "binaryBrier": 0.2412928937377532,
-        "ece": 0.045855657122289055,
+        "meanProbability": 0.439656260610106,
+        "observedFrequency": 0.44722222222222224,
+        "meanProbabilityMinusFrequency": -0.0075659616121162565,
+        "binaryBrier": 0.2416709851374116,
+        "ece": 0.042873414706991374,
         "bins": [
           {
             "lowerInclusive": 0.0,
@@ -5117,24 +5117,24 @@
             "lowerInclusive": 0.3,
             "upper": 0.4,
             "upperInclusive": false,
-            "n": 88,
-            "meanProbability": 0.3516985060833823,
-            "observedFrequency": 0.3409090909090909,
+            "n": 89,
+            "meanProbability": 0.35223903872873263,
+            "observedFrequency": 0.34831460674157305,
             "observedFrequencyWilson95": [
-              0.2503913492660681,
-              0.44473544467276116
+              0.25747482821846146,
+              0.4517068203363568
             ]
           },
           {
             "lowerInclusive": 0.4,
             "upper": 0.5,
             "upperInclusive": false,
-            "n": 116,
-            "meanProbability": 0.45036163000033336,
-            "observedFrequency": 0.41379310344827586,
+            "n": 115,
+            "meanProbability": 0.45016118173053865,
+            "observedFrequency": 0.41739130434782606,
             "observedFrequencyWilson95": [
-              0.32833485328047207,
-              0.5047779926677415
+              0.3313620672042584,
+              0.5087610666873672
             ]
           },
           {
@@ -5195,11 +5195,11 @@
       },
       "X": {
         "n": 360,
-        "meanProbability": 0.2446530977802891,
-        "observedFrequency": 0.2833333333333333,
-        "meanProbabilityMinusFrequency": -0.03868023555304423,
-        "binaryBrier": 0.20373077508390688,
-        "ece": 0.04231465732298337,
+        "meanProbability": 0.24477554913162988,
+        "observedFrequency": 0.28055555555555556,
+        "meanProbabilityMinusFrequency": -0.035780006423925675,
+        "binaryBrier": 0.20242683536021985,
+        "ece": 0.03941442819386483,
         "bins": [
           {
             "lowerInclusive": 0.0,
@@ -5227,11 +5227,11 @@
             "upper": 0.3,
             "upperInclusive": false,
             "n": 325,
-            "meanProbability": 0.24546921757822618,
-            "observedFrequency": 0.28,
+            "meanProbability": 0.24560485599817286,
+            "observedFrequency": 0.27692307692307694,
             "observedFrequencyWilson95": [
-              0.23397313371089803,
-              0.3311668565055639
+              0.2310943690190982,
+              0.32796366301857294
             ]
           },
           {
@@ -5304,11 +5304,11 @@
       },
       "P2": {
         "n": 360,
-        "meanProbability": 0.31548617697208503,
+        "meanProbability": 0.31556819025826416,
         "observedFrequency": 0.2722222222222222,
-        "meanProbabilityMinusFrequency": 0.04326395474986283,
-        "binaryBrier": 0.1980216936719715,
-        "ece": 0.046620292499335345,
+        "meanProbabilityMinusFrequency": 0.04334596803604196,
+        "binaryBrier": 0.1980689644711692,
+        "ece": 0.046702305785514486,
         "bins": [
           {
             "lowerInclusive": 0.0,
@@ -5335,24 +5335,24 @@
             "lowerInclusive": 0.2,
             "upper": 0.3,
             "upperInclusive": false,
-            "n": 135,
-            "meanProbability": 0.25440726331712454,
-            "observedFrequency": 0.2,
+            "n": 134,
+            "meanProbability": 0.2542653212930627,
+            "observedFrequency": 0.20149253731343283,
             "observedFrequencyWilson95": [
-              0.1412498917666589,
-              0.27535087944385617
+              0.14233496492497244,
+              0.27728812464153463
             ]
           },
           {
             "lowerInclusive": 0.3,
             "upper": 0.4,
             "upperInclusive": false,
-            "n": 104,
-            "meanProbability": 0.34794897303105315,
-            "observedFrequency": 0.34615384615384615,
+            "n": 105,
+            "meanProbability": 0.34752043307424224,
+            "observedFrequency": 0.34285714285714286,
             "observedFrequencyWilson95": [
-              0.2616770520253859,
-              0.44159105701229157
+              0.2590572185614432,
+              0.4377494913305628
             ]
           },
           {
@@ -5424,11 +5424,11 @@
     "frequency": {
       "P1": {
         "n": 360,
-        "meanProbability": 0.4156718561308416,
-        "observedFrequency": 0.4444444444444444,
-        "meanProbabilityMinusFrequency": -0.028772588313602798,
-        "binaryBrier": 0.2507058791135927,
-        "ece": 0.03643649754003009,
+        "meanProbability": 0.4156100574097898,
+        "observedFrequency": 0.44722222222222224,
+        "meanProbabilityMinusFrequency": -0.03161216481243245,
+        "binaryBrier": 0.25115755446971266,
+        "ece": 0.03359692104120048,
         "bins": [
           {
             "lowerInclusive": 0.0,
@@ -5474,11 +5474,11 @@
             "upper": 0.5,
             "upperInclusive": false,
             "n": 289,
-            "meanProbability": 0.4234584901756294,
-            "observedFrequency": 0.4186851211072664,
+            "meanProbability": 0.4233815090698209,
+            "observedFrequency": 0.42214532871972316,
             "observedFrequencyWilson95": [
-              0.363237459200772,
-              0.47626614049691307
+              0.36658922984070347,
+              0.4797440039123992
             ]
           },
           {
@@ -5530,11 +5530,11 @@
       },
       "X": {
         "n": 360,
-        "meanProbability": 0.28070652696523807,
-        "observedFrequency": 0.2833333333333333,
-        "meanProbabilityMinusFrequency": -0.002626806368095258,
-        "binaryBrier": 0.20416086617866835,
-        "ece": 0.036031750731161306,
+        "meanProbability": 0.2808495645571228,
+        "observedFrequency": 0.28055555555555556,
+        "meanProbabilityMinusFrequency": 0.0002940090015672303,
+        "binaryBrier": 0.2028888913588544,
+        "ece": 0.034822066810338774,
         "bins": [
           {
             "lowerInclusive": 0.0,
@@ -5558,24 +5558,24 @@
             "lowerInclusive": 0.2,
             "upper": 0.3,
             "upperInclusive": false,
-            "n": 282,
-            "meanProbability": 0.27319666568132556,
-            "observedFrequency": 0.2978723404255319,
+            "n": 281,
+            "meanProbability": 0.27325604837872286,
+            "observedFrequency": 0.29537366548042704,
             "observedFrequencyWilson95": [
-              0.24750301160761673,
-              0.3536745066210764
+              0.2450815114572726,
+              0.35118512586397566
             ]
           },
           {
             "lowerInclusive": 0.3,
             "upper": 0.4,
             "upperInclusive": false,
-            "n": 78,
-            "meanProbability": 0.3078575639147677,
-            "observedFrequency": 0.23076923076923078,
+            "n": 79,
+            "meanProbability": 0.3078594132423175,
+            "observedFrequency": 0.22784810126582278,
             "observedFrequencyWilson95": [
-              0.15125508850526875,
-              0.3355575782628359
+              0.14926774686759647,
+              0.331668482260488
             ]
           },
           {
@@ -5636,11 +5636,11 @@
       },
       "P2": {
         "n": 360,
-        "meanProbability": 0.3036216169039203,
+        "meanProbability": 0.3035403780330874,
         "observedFrequency": 0.2722222222222222,
-        "meanProbabilityMinusFrequency": 0.03139939468169811,
-        "binaryBrier": 0.20069928701897624,
-        "ece": 0.061233992615230284,
+        "meanProbabilityMinusFrequency": 0.03131815581086522,
+        "binaryBrier": 0.2006509864036783,
+        "ece": 0.059582463310944106,
         "bins": [
           {
             "lowerInclusive": 0.0,
@@ -5664,24 +5664,24 @@
             "lowerInclusive": 0.2,
             "upper": 0.3,
             "upperInclusive": false,
-            "n": 147,
-            "meanProbability": 0.28999845150996056,
-            "observedFrequency": 0.32653061224489793,
+            "n": 148,
+            "meanProbability": 0.2899488152026068,
+            "observedFrequency": 0.32432432432432434,
             "observedFrequencyWilson95": [
-              0.2559823897760879,
-              0.40591427710364636
+              0.25417816456594955,
+              0.40335937225786656
             ]
           },
           {
             "lowerInclusive": 0.3,
             "upper": 0.4,
             "upperInclusive": false,
-            "n": 213,
-            "meanProbability": 0.31302351978144183,
-            "observedFrequency": 0.2347417840375587,
+            "n": 212,
+            "meanProbability": 0.3130288275562532,
+            "observedFrequency": 0.2358490566037736,
             "observedFrequencyWilson95": [
-              0.18283298531993167,
-              0.296048956285896
+              0.18372020640012682,
+              0.2973804097097666
             ]
           },
           {
@@ -5743,10 +5743,10 @@
     }
   },
   "macroLogLossInterval": {
-    "difference": -0.02677528847097675,
+    "difference": -0.02703194018698948,
     "ci95": [
-      -0.048200280016274646,
-      -0.0077522146261847
+      -0.046900664266443265,
+      -0.0083357097430492
     ],
     "samples": 1500,
     "validSamples": 1500,
