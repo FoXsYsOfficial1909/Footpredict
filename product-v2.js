@@ -4,6 +4,30 @@ import {API,peekQuality} from './quality-data-v2.js';
 import {forecastMarkets,marketGroups,marketQuote} from './forecast-markets.js';
 export {rounded} from './forecast-display.js';
 
+
+// Score and minute must come from the provider, never from time since scheduled kickoff.
+export function liveProbabilities(match, expectedGoals) {
+  const score = match?.score?.fullTime;
+  const minute = match?.minute;
+  if (!['IN_PLAY','PAUSED'].includes(match?.status) || match?.score?.duration !== 'REGULAR' ||
+      !Number.isInteger(minute) || minute < 0 || minute >= 90 ||
+      !score || ![score.home,score.away].every(x=>Number.isSafeInteger(x)&&x>=0&&x<=30) ||
+      !Array.isArray(expectedGoals) || expectedGoals.length!==2 ||
+      !expectedGoals.every(x=>Number.isFinite(x)&&x>=0&&x<=10)) return null;
+  const weights = expectedGoals.map(x=>{
+    const rate = x*(90-minute)/90, mass = [Math.exp(-rate)];
+    for (let k=1;k<=50;k++) mass.push(mass[k-1]*rate/k);
+    return mass;
+  });
+  const result = [0,0,0];
+  for(let h=0;h<weights[0].length;h++) for(let a=0;a<weights[1].length;a++){
+    const delta=score.home+h-score.away-a;
+    result[delta>0?0:delta===0?1:2]+=weights[0][h]*weights[1][a];
+  }
+  const total=result.reduce((a,b)=>a+b,0);
+  return result.map(p=>p/total);
+}
+
 const DAY = 86400000;
 const $ = id => document.getElementById(id);
 const outcomes = ['П1', 'Ничья', 'П2'];
@@ -266,7 +290,7 @@ export function clearExplorer() {
 }
 
 export function renderExplorer({all, history, league, leagueCode, country, preview, openOwner, loadContext,
-  resetSelection, freshness, providerFetchedAt, archive = false, targetId}) {
+  resetSelection, refreshLive, freshness, providerFetchedAt, archive = false, targetId}) {
   clearExplorer();
   const target = $('content'), loadedAt = Date.now();
   const fields = {search:$('v2Search'), period:$('v2Period'), status:$('v2Status'), sort:$('v2Sort'),
@@ -342,6 +366,51 @@ export function renderExplorer({all, history, league, leagueCode, country, previ
     const content = el('div');
     details.append(controls, content);
     card.append(details);
+    if (!archive && live.has(g.status) && refreshLive) {
+      const panel = el('div', undefined, 'v2-forecast-summary');
+      panel.append(el('strong','LIVE · эксперимент'));
+      const info = el('p', undefined, 'muted small'), body = el('div');
+      panel.append(info, body);
+      details.prepend(panel);
+      let snapshot = {match:g,fetchedAt:providerFetchedAt}, lastAttempt = Date.now(), busy = false;
+      let stopped = false;
+      let expected;
+      try {
+        expected = row.record?.expectedGoals;
+        if (!expected) {
+          const c = preview(g)?.calculation;
+          expected = c && [c.homeGoals,c.awayGoals];
+        }
+      } catch { /* not enough pre-match history */ }
+      const show = () => {
+        body.replaceChildren();
+        const match = snapshot.match;
+        const age = Date.now() - snapshot.fetchedAt;
+        const fresh = Number.isFinite(snapshot.fetchedAt) && age >= 0 && age <= 6*60000;
+        const p = fresh && liveProbabilities(match,expected);
+        const stamp = Number.isFinite(snapshot.fetchedAt) ? ' · получено ' + when(snapshot.fetchedAt) : '';
+        if (!live.has(match.status)) { info.textContent = 'Матч уже не в игре' + stamp; return; }
+        if (!p) { info.textContent = 'Нет свежих подтверждённых данных о счёте и минуте для расчёта' + stamp; return; }
+        info.textContent = match.score.fullTime.home + ':' + match.score.fullTime.away +
+          ' · ' + (match.status === 'PAUSED' ? 'перерыв' : match.minute + '′') + stamp +
+          ' · данные источника могут поступать с задержкой';
+        body.append(probabilityBar(p));
+      };
+      show();
+      const timer = setInterval(async () => {
+        if (!panel.isConnected || stopped) { clearInterval(timer); return; }
+        show();
+        if (document.hidden || busy || Date.now()-lastAttempt < 5*60000) return;
+        busy = true; lastAttempt = Date.now();
+        try {
+          const next = await refreshLive(g);
+          if (!panel.isConnected) return;
+          if (next) { snapshot = next; stopped = !live.has(next.match.status); }
+          else snapshot = {match:g,fetchedAt:null};
+          show();
+        } catch { show(); } finally { busy = false; }
+      }, 30000);
+    }
     const draw = () => {
       parkContext();
       content.replaceChildren();
