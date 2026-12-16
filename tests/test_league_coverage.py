@@ -3,7 +3,7 @@ from unittest import TestCase
 from unittest.mock import patch
 
 from research.data import Match
-from research.league_coverage import DIVISIONS, collect, evaluate
+from research.league_coverage import DIVISIONS, WORLD, collect, evaluate, live_catalog, parse_world
 
 
 class LeagueCoverageTests(TestCase):
@@ -32,3 +32,21 @@ class LeagueCoverageTests(TestCase):
         self.assertEqual(len(rows), 1)
         self.assertEqual(sources, [{'season': 2025}])
         self.assertEqual(skipped[0]['season'], 2024)
+
+    def test_world_calendar_and_split_season(self):
+        csv_header = 'Country,League,Season,Date,Home,Away,HG,AG,Res\n'
+        brazil = csv_header + 'Brazil,Serie A,2024,18/04/2024,A,B,1,1,D\nBrazil,Serie A,2024,25/04/2024,C,D,,,\n'
+        russia = csv_header + 'Russia,Premier League,2023/2024,18/04/2024,A,B,2,1,H\n'
+        matches, group, excluded = parse_world(brazil.encode(), 'BRA')
+        self.assertEqual((matches[0].season, group, excluded['unscored']), (2024, ('Brazil','Serie A'), 1))
+        self.assertEqual(parse_world(russia.encode(), 'RUS')[0][0].season, 2023)
+        self.assertEqual(len(set(DIVISIONS + WORLD)), 38)
+
+    def test_live_catalog_reports_listing_not_feed_verification(self):
+        with patch('research.league_coverage.bounded_read',
+                   return_value=b'{"competitions":[{"code":"BSA","type":"LEAGUE"},{"code":"WC","type":"CUP"}]}') as source:
+            report = live_catalog()
+        source.assert_called_once()
+        self.assertEqual(report['status'], 'catalogue_observed')
+        self.assertFalse(report['fixtureFeedsVerified'])
+        self.assertEqual([x['historyDivision'] for x in report['competitions']], ['BRA', None])
