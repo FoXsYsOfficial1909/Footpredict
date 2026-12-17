@@ -6452,11 +6452,11 @@
     }
   },
   "training": {
-    "inputFingerprint": "42a20aa6f05f7245b3be742db77306cb207b0f6aa7812019626b86593c5303cb",
-    "modelSha256": "6eed5d19fa3574466294ec780c2684c31097a1f7d202b78da022673ab905c6ea",
-    "modelVersion": "neural-agent-2026-12-16-3195807e7aaf",
-    "trainedAt": "2026-12-16T08:51:48.453251+00:00",
-    "monitoringEvaluatedAt": "2026-12-16T08:51:48.453251+00:00",
-    "trainingMatches": 13250
+    "inputFingerprint": "e10adec3768e0584c28c1a5f5e127bba3759719c0d7e402f9aad8dba4ec28677",
+    "modelSha256": "61e4ff2f92349b35649c22810bc9aa6f450890fb38136a6f07507f261b5d1ce3",
+    "modelVersion": "neural-agent-2026-12-17-1bd91ebe514c",
+    "trainedAt": "2026-12-17T06:42:55.316628+00:00",
+    "monitoringEvaluatedAt": "2026-12-17T06:42:55.316628+00:00",
+    "trainingMatches": 13253
   }
 }
