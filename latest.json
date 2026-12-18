@@ -4,13 +4,13 @@
     "schemaVersion": 1,
     "protocol": "championship-nightly-1",
     "status": "success",
-    "asOf": "2026-12-17",
-    "trainingCutoffExclusive": "2026-12-16",
+    "asOf": "2026-12-18",
+    "trainingCutoffExclusive": "2026-12-17",
     "latestTrainingMatch": "2026-12-13",
     "trainingMatches": 6324,
-    "poissonTrainingMatches": 1646,
-    "modelVersion": "ELC-candidate-2026-12-17-90b6bfa33620",
-    "modelSha256": "c71e9076c17f572920278fcff7528653a4b5be76d44a986f30b04dbab78aaa21",
+    "poissonTrainingMatches": 1645,
+    "modelVersion": "ELC-candidate-2026-12-18-b12c8ca49bf7",
+    "modelSha256": "3f3db34037de75638013e9b35795a4c576c19be0b0871f76797f5e29c91f21f0",
     "dataSha256": "30b377fe5794730b65ccc5f923a5631245e8128d35e2302782aabbce2ae83bf2",
     "settingsSha256": "0cd5238d22e664061dc0c984cb22088cc88167f513cddf36ae2f6e9efec64b02",
     "codeSha256": "be5b3c7274a0e68378c5e4ef4dbcbc50d1d5a67b6afd4344bc0c4c5cbf0ced16",
@@ -78,7 +78,7 @@
           "accuracy": 0.475
         }
       },
-      "poissonFitSeconds": 0.13544484099998044
+      "poissonFitSeconds": 0.1378708049999986
     },
     "dataSources": [
       {
@@ -322,12 +322,12 @@
         "not_used": "Odds, target-match shots, cards, corners and every other post-match field"
       }
     ],
-    "durationSeconds": 1.3938795889999938,
+    "durationSeconds": 1.4359081030000027,
     "timings": {
-      "referencePreparationSeconds": 1.043824867000012,
-      "historicalValidationSeconds": 0.15398804199992355,
-      "finalFitSeconds": 0.008267794000062167,
-      "dataLoadSeconds": 0.17025332499997603
+      "referencePreparationSeconds": 1.0488941409999981,
+      "historicalValidationSeconds": 0.15708682700000054,
+      "finalFitSeconds": 0.009961201999999503,
+      "dataLoadSeconds": 0.20204729500000695
     },
     "promotedToDefault": false,
     "prospectiveValidationRequired": true,
@@ -348,28 +348,28 @@
       "retrospective": true,
       "prospectiveValidationRequired": true
     },
-    "generatedAt": "2026-12-17T06:37:37.428760+00:00",
-    "computeSeconds": 1.2229949009999928,
-    "trainingFingerprint": "9aff43dd51ad77cf5b0082403db063b006f093de3db8a8452f1a25c1dda19054",
+    "generatedAt": "2026-12-18T05:54:47.645339+00:00",
+    "computeSeconds": 1.2331766189999982,
+    "trainingFingerprint": "4fb636e419c0e8a9819bda8363390f7e23a36a3db8337ea7cb6d147613a3aa7e",
     "repository": "FoXsYsOfficial1909/Footpredict",
-    "runId": "49993518639",
+    "runId": "50235754961",
     "runAttempt": "1",
     "sourceCommit": "e4469d0994817436814f68781d2d789b0b6326c1",
-    "runUrl": "https://github.com/FoXsYsOfficial1909/Footpredict/actions/runs/49993518639",
-    "artifactsUrl": "https://github.com/FoXsYsOfficial1909/Footpredict/actions/runs/49993518639#artifacts",
-    "modelUrl": "https://raw.githubusercontent.com/FoXsYsOfficial1909/Footpredict/championship-training-reports/models/c71e9076c17f572920278fcff7528653a4b5be76d44a986f30b04dbab78aaa21.json"
+    "runUrl": "https://github.com/FoXsYsOfficial1909/Footpredict/actions/runs/50235754961",
+    "artifactsUrl": "https://github.com/FoXsYsOfficial1909/Footpredict/actions/runs/50235754961#artifacts",
+    "modelUrl": "https://raw.githubusercontent.com/FoXsYsOfficial1909/Footpredict/championship-training-reports/models/3f3db34037de75638013e9b35795a4c576c19be0b0871f76797f5e29c91f21f0.json"
   },
   "latestSuccessful": {
     "schemaVersion": 1,
     "protocol": "championship-nightly-1",
     "status": "success",
-    "asOf": "2026-12-17",
-    "trainingCutoffExclusive": "2026-12-16",
+    "asOf": "2026-12-18",
+    "trainingCutoffExclusive": "2026-12-17",
     "latestTrainingMatch": "2026-12-13",
     "trainingMatches": 6324,
-    "poissonTrainingMatches": 1646,
-    "modelVersion": "ELC-candidate-2026-12-17-90b6bfa33620",
-    "modelSha256": "c71e9076c17f572920278fcff7528653a4b5be76d44a986f30b04dbab78aaa21",
+    "poissonTrainingMatches": 1645,
+    "modelVersion": "ELC-candidate-2026-12-18-b12c8ca49bf7",
+    "modelSha256": "3f3db34037de75638013e9b35795a4c576c19be0b0871f76797f5e29c91f21f0",
     "dataSha256": "30b377fe5794730b65ccc5f923a5631245e8128d35e2302782aabbce2ae83bf2",
     "settingsSha256": "0cd5238d22e664061dc0c984cb22088cc88167f513cddf36ae2f6e9efec64b02",
     "codeSha256": "be5b3c7274a0e68378c5e4ef4dbcbc50d1d5a67b6afd4344bc0c4c5cbf0ced16",
@@ -437,7 +437,7 @@
           "accuracy": 0.475
         }
       },
-      "poissonFitSeconds": 0.13544484099998044
+      "poissonFitSeconds": 0.1378708049999986
     },
     "dataSources": [
       {
@@ -681,12 +681,12 @@
         "not_used": "Odds, target-match shots, cards, corners and every other post-match field"
       }
     ],
-    "durationSeconds": 1.3938795889999938,
+    "durationSeconds": 1.4359081030000027,
     "timings": {
-      "referencePreparationSeconds": 1.043824867000012,
-      "historicalValidationSeconds": 0.15398804199992355,
-      "finalFitSeconds": 0.008267794000062167,
-      "dataLoadSeconds": 0.17025332499997603
+      "referencePreparationSeconds": 1.0488941409999981,
+      "historicalValidationSeconds": 0.15708682700000054,
+      "finalFitSeconds": 0.009961201999999503,
+      "dataLoadSeconds": 0.20204729500000695
     },
     "promotedToDefault": false,
     "prospectiveValidationRequired": true,
@@ -707,37 +707,37 @@
       "retrospective": true,
       "prospectiveValidationRequired": true
     },
-    "generatedAt": "2026-12-17T06:37:37.428760+00:00",
-    "computeSeconds": 1.2229949009999928,
-    "trainingFingerprint": "9aff43dd51ad77cf5b0082403db063b006f093de3db8a8452f1a25c1dda19054",
+    "generatedAt": "2026-12-18T05:54:47.645339+00:00",
+    "computeSeconds": 1.2331766189999982,
+    "trainingFingerprint": "4fb636e419c0e8a9819bda8363390f7e23a36a3db8337ea7cb6d147613a3aa7e",
     "repository": "FoXsYsOfficial1909/Footpredict",
-    "runId": "49993518639",
+    "runId": "50235754961",
     "runAttempt": "1",
     "sourceCommit": "e4469d0994817436814f68781d2d789b0b6326c1",
-    "runUrl": "https://github.com/FoXsYsOfficial1909/Footpredict/actions/runs/49993518639",
-    "artifactsUrl": "https://github.com/FoXsYsOfficial1909/Footpredict/actions/runs/49993518639#artifacts",
-    "modelUrl": "https://raw.githubusercontent.com/FoXsYsOfficial1909/Footpredict/championship-training-reports/models/c71e9076c17f572920278fcff7528653a4b5be76d44a986f30b04dbab78aaa21.json"
+    "runUrl": "https://github.com/FoXsYsOfficial1909/Footpredict/actions/runs/50235754961",
+    "artifactsUrl": "https://github.com/FoXsYsOfficial1909/Footpredict/actions/runs/50235754961#artifacts",
+    "modelUrl": "https://raw.githubusercontent.com/FoXsYsOfficial1909/Footpredict/championship-training-reports/models/3f3db34037de75638013e9b35795a4c576c19be0b0871f76797f5e29c91f21f0.json"
   },
   "latestCheck": {
     "schemaVersion": 1,
     "protocol": "continuous-training-1",
-    "checkedAt": "2026-12-17T22:29:01.594556+00:00",
-    "asOf": "2026-12-17",
+    "checkedAt": "2026-12-18T05:54:45.369837+00:00",
+    "asOf": "2026-12-18",
     "league": "ELC",
     "division": "E1",
     "method": "goals",
     "promotedToDefault": false,
-    "trainingFingerprint": "9aff43dd51ad77cf5b0082403db063b006f093de3db8a8452f1a25c1dda19054",
+    "trainingFingerprint": "4fb636e419c0e8a9819bda8363390f7e23a36a3db8337ea7cb6d147613a3aa7e",
     "inputMatches": 6324,
-    "trainingCutoffExclusive": "2026-12-16",
+    "trainingCutoffExclusive": "2026-12-17",
     "latestInputMatch": "2026-12-13",
-    "status": "unchanged",
-    "modelSha256": "c71e9076c17f572920278fcff7528653a4b5be76d44a986f30b04dbab78aaa21",
-    "reason": "inputs_and_daily_cutoff_unchanged",
+    "status": "trained",
+    "modelSha256": "3f3db34037de75638013e9b35795a4c576c19be0b0871f76797f5e29c91f21f0",
+    "reason": "inputs_settings_code_or_daily_cutoff_changed",
     "repository": "FoXsYsOfficial1909/Footpredict",
-    "runId": "50173141628",
+    "runId": "50235754961",
     "runAttempt": "1",
     "sourceCommit": "e4469d0994817436814f68781d2d789b0b6326c1",
-    "runUrl": "https://github.com/FoXsYsOfficial1909/Footpredict/actions/runs/50173141628"
+    "runUrl": "https://github.com/FoXsYsOfficial1909/Footpredict/actions/runs/50235754961"
   }
 }
