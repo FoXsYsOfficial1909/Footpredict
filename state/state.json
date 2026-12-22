@@ -7530,14 +7530,23 @@
         "away": 2
       },
       "actual": 0
+    },
+    "560701": {
+      "status": "settled",
+      "checkedAt": "2026-12-22T00:37:27.923Z",
+      "score": {
+        "home": 0,
+        "away": 2
+      },
+      "actual": 2
     }
   },
   "training": {
-    "inputFingerprint": "e10adec3768e0584c28c1a5f5e127bba3759719c0d7e402f9aad8dba4ec28677",
-    "modelSha256": "61e4ff2f92349b35649c22810bc9aa6f450890fb38136a6f07507f261b5d1ce3",
-    "modelVersion": "neural-agent-2026-12-17-1bd91ebe514c",
-    "trainedAt": "2026-12-17T06:42:55.316628+00:00",
-    "monitoringEvaluatedAt": "2026-12-17T06:42:55.316628+00:00",
-    "trainingMatches": 13253
+    "inputFingerprint": "cdd18271374fc49aa433af05b45838cbf6675f80f3c9c22657f75aa1eb486cf5",
+    "modelSha256": "97800c01cda2b9990e5469f642571bda05c6685c673ae686d8bc8ec8d720be3c",
+    "modelVersion": "neural-agent-2026-12-22-fe0cbb9df2a7",
+    "trainedAt": "2026-12-22T01:03:15.851002+00:00",
+    "monitoringEvaluatedAt": "2026-12-22T01:03:15.851002+00:00",
+    "trainingMatches": 13286
   }
 }
