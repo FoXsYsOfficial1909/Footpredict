@@ -4,14 +4,14 @@
     "schemaVersion": 1,
     "protocol": "championship-nightly-1",
     "status": "success",
-    "asOf": "2026-12-21",
-    "trainingCutoffExclusive": "2026-12-20",
-    "latestTrainingMatch": "2026-12-13",
-    "trainingMatches": 6324,
-    "poissonTrainingMatches": 1644,
-    "modelVersion": "ELC-candidate-2026-12-21-818b1406e3a6",
-    "modelSha256": "120b19443fb17cf9332a56a8e71608611256afd65538c90b15c4f8ddf4c8e8a7",
-    "dataSha256": "30b377fe5794730b65ccc5f923a5631245e8128d35e2302782aabbce2ae83bf2",
+    "asOf": "2026-12-22",
+    "trainingCutoffExclusive": "2026-12-21",
+    "latestTrainingMatch": "2026-12-19",
+    "trainingMatches": 6336,
+    "poissonTrainingMatches": 1656,
+    "modelVersion": "ELC-candidate-2026-12-22-8001779882af",
+    "modelSha256": "b9945b8d0a27e217d455d15d15a959fe312b4d00e61e5fc7e477884637043ad9",
+    "dataSha256": "4451555fd3dac4cabfc8a33ff66e2ab01c850bc6d2e246ec00ff11be18d63102",
     "settingsSha256": "0cd5238d22e664061dc0c984cb22088cc88167f513cddf36ae2f6e9efec64b02",
     "codeSha256": "be5b3c7274a0e68378c5e4ef4dbcbc50d1d5a67b6afd4344bc0c4c5cbf0ced16",
     "settings": {
@@ -56,29 +56,29 @@
       "targets": 120,
       "commonMatches": 120,
       "excludedFromAll": 0,
-      "from": "2026-10-23",
-      "to": "2026-12-13",
+      "from": "2026-10-30",
+      "to": "2026-12-19",
       "metrics": {
         "candidate": {
           "n": 120,
-          "brier": 0.6415458392463589,
-          "logloss": 1.0602454582413752,
+          "brier": 0.6357790415306018,
+          "logloss": 1.0507883754456013,
           "accuracy": 0.4666666666666667
         },
         "v1": {
           "n": 120,
-          "brier": 0.6312501381371948,
-          "logloss": 1.0463150396842404,
-          "accuracy": 0.5083333333333333
+          "brier": 0.62774177078476,
+          "logloss": 1.0403538473666318,
+          "accuracy": 0.49166666666666664
         },
         "base": {
           "n": 120,
-          "brier": 0.6449361235948826,
-          "logloss": 1.06754409701929,
+          "brier": 0.6442394438036007,
+          "logloss": 1.0667247072105472,
           "accuracy": 0.475
         }
       },
-      "poissonFitSeconds": 0.13662135999999236
+      "poissonFitSeconds": 0.14128492100000045
     },
     "dataSources": [
       {
@@ -306,10 +306,10 @@
         "division": "E1",
         "league": "ELC",
         "url": "https://www.football-data.co.uk/mmz4281/2627/E1.csv",
-        "sha256": "06ffdc17729ff1ae9f8e1c306a118bb50ab23fbd32df3a300fe36dbe64accae8",
-        "rows": 252,
+        "sha256": "cb9220f23ba0231ff5ac7d059a53874b83809f6f7b8acc2ae18ad9b2836906aa",
+        "rows": 264,
         "first_date": "2026-08-14",
-        "last_date": "2026-12-13",
+        "last_date": "2026-12-19",
         "used_columns": [
           "Div",
           "Date",
@@ -322,12 +322,12 @@
         "not_used": "Odds, target-match shots, cards, corners and every other post-match field"
       }
     ],
-    "durationSeconds": 1.4055449290000013,
+    "durationSeconds": 1.4775214980000015,
     "timings": {
-      "referencePreparationSeconds": 1.0477584850000028,
-      "historicalValidationSeconds": 0.15571444499997256,
-      "finalFitSeconds": 0.008299633000007134,
-      "dataLoadSeconds": 0.17460431999998605
+      "referencePreparationSeconds": 1.1123237990000021,
+      "historicalValidationSeconds": 0.16108723899999688,
+      "finalFitSeconds": 0.00923483200000419,
+      "dataLoadSeconds": 0.17581953199999845
     },
     "promotedToDefault": false,
     "prospectiveValidationRequired": true,
@@ -348,29 +348,29 @@
       "retrospective": true,
       "prospectiveValidationRequired": true
     },
-    "generatedAt": "2026-12-21T06:19:56.979691+00:00",
-    "computeSeconds": 1.2302203599999757,
-    "trainingFingerprint": "c2d15cbee6281613776aff980126e736a12ded796aeff83ef49f50b9750bd6e3",
+    "generatedAt": "2026-12-22T01:00:06.038505+00:00",
+    "computeSeconds": 1.3010094800000047,
+    "trainingFingerprint": "71ce84602451b2affaf42bdc542013626f083858f68a3d96bbdca95bf7b23ab8",
     "repository": "FoXsYsOfficial1909/Footpredict",
-    "runId": "50741965105",
+    "runId": "50940317014",
     "runAttempt": "1",
     "sourceCommit": "e4469d0994817436814f68781d2d789b0b6326c1",
-    "runUrl": "https://github.com/FoXsYsOfficial1909/Footpredict/actions/runs/50741965105",
-    "artifactsUrl": "https://github.com/FoXsYsOfficial1909/Footpredict/actions/runs/50741965105#artifacts",
-    "modelUrl": "https://raw.githubusercontent.com/FoXsYsOfficial1909/Footpredict/championship-training-reports/models/120b19443fb17cf9332a56a8e71608611256afd65538c90b15c4f8ddf4c8e8a7.json"
+    "runUrl": "https://github.com/FoXsYsOfficial1909/Footpredict/actions/runs/50940317014",
+    "artifactsUrl": "https://github.com/FoXsYsOfficial1909/Footpredict/actions/runs/50940317014#artifacts",
+    "modelUrl": "https://raw.githubusercontent.com/FoXsYsOfficial1909/Footpredict/championship-training-reports/models/b9945b8d0a27e217d455d15d15a959fe312b4d00e61e5fc7e477884637043ad9.json"
   },
   "latestSuccessful": {
     "schemaVersion": 1,
     "protocol": "championship-nightly-1",
     "status": "success",
-    "asOf": "2026-12-21",
-    "trainingCutoffExclusive": "2026-12-20",
-    "latestTrainingMatch": "2026-12-13",
-    "trainingMatches": 6324,
-    "poissonTrainingMatches": 1644,
-    "modelVersion": "ELC-candidate-2026-12-21-818b1406e3a6",
-    "modelSha256": "120b19443fb17cf9332a56a8e71608611256afd65538c90b15c4f8ddf4c8e8a7",
-    "dataSha256": "30b377fe5794730b65ccc5f923a5631245e8128d35e2302782aabbce2ae83bf2",
+    "asOf": "2026-12-22",
+    "trainingCutoffExclusive": "2026-12-21",
+    "latestTrainingMatch": "2026-12-19",
+    "trainingMatches": 6336,
+    "poissonTrainingMatches": 1656,
+    "modelVersion": "ELC-candidate-2026-12-22-8001779882af",
+    "modelSha256": "b9945b8d0a27e217d455d15d15a959fe312b4d00e61e5fc7e477884637043ad9",
+    "dataSha256": "4451555fd3dac4cabfc8a33ff66e2ab01c850bc6d2e246ec00ff11be18d63102",
     "settingsSha256": "0cd5238d22e664061dc0c984cb22088cc88167f513cddf36ae2f6e9efec64b02",
     "codeSha256": "be5b3c7274a0e68378c5e4ef4dbcbc50d1d5a67b6afd4344bc0c4c5cbf0ced16",
     "settings": {
@@ -415,29 +415,29 @@
       "targets": 120,
       "commonMatches": 120,
       "excludedFromAll": 0,
-      "from": "2026-10-23",
-      "to": "2026-12-13",
+      "from": "2026-10-30",
+      "to": "2026-12-19",
       "metrics": {
         "candidate": {
           "n": 120,
-          "brier": 0.6415458392463589,
-          "logloss": 1.0602454582413752,
+          "brier": 0.6357790415306018,
+          "logloss": 1.0507883754456013,
           "accuracy": 0.4666666666666667
         },
         "v1": {
           "n": 120,
-          "brier": 0.6312501381371948,
-          "logloss": 1.0463150396842404,
-          "accuracy": 0.5083333333333333
+          "brier": 0.62774177078476,
+          "logloss": 1.0403538473666318,
+          "accuracy": 0.49166666666666664
         },
         "base": {
           "n": 120,
-          "brier": 0.6449361235948826,
-          "logloss": 1.06754409701929,
+          "brier": 0.6442394438036007,
+          "logloss": 1.0667247072105472,
           "accuracy": 0.475
         }
       },
-      "poissonFitSeconds": 0.13662135999999236
+      "poissonFitSeconds": 0.14128492100000045
     },
     "dataSources": [
       {
@@ -665,10 +665,10 @@
         "division": "E1",
         "league": "ELC",
         "url": "https://www.football-data.co.uk/mmz4281/2627/E1.csv",
-        "sha256": "06ffdc17729ff1ae9f8e1c306a118bb50ab23fbd32df3a300fe36dbe64accae8",
-        "rows": 252,
+        "sha256": "cb9220f23ba0231ff5ac7d059a53874b83809f6f7b8acc2ae18ad9b2836906aa",
+        "rows": 264,
         "first_date": "2026-08-14",
-        "last_date": "2026-12-13",
+        "last_date": "2026-12-19",
         "used_columns": [
           "Div",
           "Date",
@@ -681,12 +681,12 @@
         "not_used": "Odds, target-match shots, cards, corners and every other post-match field"
       }
     ],
-    "durationSeconds": 1.4055449290000013,
+    "durationSeconds": 1.4775214980000015,
     "timings": {
-      "referencePreparationSeconds": 1.0477584850000028,
-      "historicalValidationSeconds": 0.15571444499997256,
-      "finalFitSeconds": 0.008299633000007134,
-      "dataLoadSeconds": 0.17460431999998605
+      "referencePreparationSeconds": 1.1123237990000021,
+      "historicalValidationSeconds": 0.16108723899999688,
+      "finalFitSeconds": 0.00923483200000419,
+      "dataLoadSeconds": 0.17581953199999845
     },
     "promotedToDefault": false,
     "prospectiveValidationRequired": true,
@@ -707,37 +707,37 @@
       "retrospective": true,
       "prospectiveValidationRequired": true
     },
-    "generatedAt": "2026-12-21T06:19:56.979691+00:00",
-    "computeSeconds": 1.2302203599999757,
-    "trainingFingerprint": "c2d15cbee6281613776aff980126e736a12ded796aeff83ef49f50b9750bd6e3",
+    "generatedAt": "2026-12-22T01:00:06.038505+00:00",
+    "computeSeconds": 1.3010094800000047,
+    "trainingFingerprint": "71ce84602451b2affaf42bdc542013626f083858f68a3d96bbdca95bf7b23ab8",
     "repository": "FoXsYsOfficial1909/Footpredict",
-    "runId": "50741965105",
+    "runId": "50940317014",
     "runAttempt": "1",
     "sourceCommit": "e4469d0994817436814f68781d2d789b0b6326c1",
-    "runUrl": "https://github.com/FoXsYsOfficial1909/Footpredict/actions/runs/50741965105",
-    "artifactsUrl": "https://github.com/FoXsYsOfficial1909/Footpredict/actions/runs/50741965105#artifacts",
-    "modelUrl": "https://raw.githubusercontent.com/FoXsYsOfficial1909/Footpredict/championship-training-reports/models/120b19443fb17cf9332a56a8e71608611256afd65538c90b15c4f8ddf4c8e8a7.json"
+    "runUrl": "https://github.com/FoXsYsOfficial1909/Footpredict/actions/runs/50940317014",
+    "artifactsUrl": "https://github.com/FoXsYsOfficial1909/Footpredict/actions/runs/50940317014#artifacts",
+    "modelUrl": "https://raw.githubusercontent.com/FoXsYsOfficial1909/Footpredict/championship-training-reports/models/b9945b8d0a27e217d455d15d15a959fe312b4d00e61e5fc7e477884637043ad9.json"
   },
   "latestCheck": {
     "schemaVersion": 1,
     "protocol": "continuous-training-1",
-    "checkedAt": "2026-12-21T16:14:09.064727+00:00",
-    "asOf": "2026-12-21",
+    "checkedAt": "2026-12-22T01:00:02.478477+00:00",
+    "asOf": "2026-12-22",
     "league": "ELC",
     "division": "E1",
     "method": "goals",
     "promotedToDefault": false,
-    "trainingFingerprint": "c2d15cbee6281613776aff980126e736a12ded796aeff83ef49f50b9750bd6e3",
-    "inputMatches": 6324,
-    "trainingCutoffExclusive": "2026-12-20",
-    "latestInputMatch": "2026-12-13",
-    "status": "unchanged",
-    "modelSha256": "120b19443fb17cf9332a56a8e71608611256afd65538c90b15c4f8ddf4c8e8a7",
-    "reason": "inputs_and_daily_cutoff_unchanged",
+    "trainingFingerprint": "71ce84602451b2affaf42bdc542013626f083858f68a3d96bbdca95bf7b23ab8",
+    "inputMatches": 6336,
+    "trainingCutoffExclusive": "2026-12-21",
+    "latestInputMatch": "2026-12-19",
+    "status": "trained",
+    "modelSha256": "b9945b8d0a27e217d455d15d15a959fe312b4d00e61e5fc7e477884637043ad9",
+    "reason": "inputs_settings_code_or_daily_cutoff_changed",
     "repository": "FoXsYsOfficial1909/Footpredict",
-    "runId": "50843318517",
+    "runId": "50940317014",
     "runAttempt": "1",
     "sourceCommit": "e4469d0994817436814f68781d2d789b0b6326c1",
-    "runUrl": "https://github.com/FoXsYsOfficial1909/Footpredict/actions/runs/50843318517"
+    "runUrl": "https://github.com/FoXsYsOfficial1909/Footpredict/actions/runs/50940317014"
   }
 }
