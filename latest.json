@@ -5,14 +5,14 @@
     "schemaVersion": 1,
     "protocol": "corner-candidate-1",
     "status": "success",
-    "asOf": "2026-12-23",
-    "trainingCutoffExclusive": "2026-12-22",
+    "asOf": "2026-12-24",
+    "trainingCutoffExclusive": "2026-12-23",
     "latestTrainingMatch": "2026-12-21",
     "trainingMatches": 4340,
     "pairedCornerMatches": 4340,
-    "modelTrainingMatches": 1129,
-    "modelVersion": "corners-league-2026-12-23-d8745e274c2a",
-    "modelSha256": "23eb0504465177b56e84f00fe5969595781d7f04ce5cd8c64df67cf2faa44c7e",
+    "modelTrainingMatches": 1123,
+    "modelVersion": "corners-league-2026-12-24-e1912f96b816",
+    "modelSha256": "e600e6049e11c88a0c8e8589c7c9e706bdd4ec373f19504eef0e58c9395ca638",
     "settings": {
       "id": "empirical-league",
       "family": "empirical",
@@ -687,7 +687,7 @@
         "not_used": "Target-match statistics and future corner counts never enter their own prediction."
       }
     ],
-    "durationSeconds": 1.8709258429999949,
+    "durationSeconds": 1.9209050360000077,
     "promotedToDefault": false,
     "prospectiveValidationRequired": true,
     "limitations": [
@@ -697,28 +697,28 @@
       "Target and immediately preceding calendar-day observations are excluded.",
       "Weather, injuries, actual lineups and unverified workload are not numeric corner predictors."
     ],
-    "computeSeconds": 0.06087194100000204,
-    "generatedAt": "2026-12-23T06:35:26.781454+00:00",
+    "computeSeconds": 0.04940555499999277,
+    "generatedAt": "2026-12-24T06:46:07.789827+00:00",
     "repository": "FoXsYsOfficial1909/Footpredict",
-    "runId": "51267162049",
+    "runId": "51529512627",
     "runAttempt": "1",
     "sourceCommit": "e4469d0994817436814f68781d2d789b0b6326c1",
-    "runUrl": "https://github.com/FoXsYsOfficial1909/Footpredict/actions/runs/51267162049",
-    "artifactsUrl": "https://github.com/FoXsYsOfficial1909/Footpredict/actions/runs/51267162049#artifacts",
-    "modelUrl": "https://raw.githubusercontent.com/FoXsYsOfficial1909/Footpredict/corner-reports/models/23eb0504465177b56e84f00fe5969595781d7f04ce5cd8c64df67cf2faa44c7e.json"
+    "runUrl": "https://github.com/FoXsYsOfficial1909/Footpredict/actions/runs/51529512627",
+    "artifactsUrl": "https://github.com/FoXsYsOfficial1909/Footpredict/actions/runs/51529512627#artifacts",
+    "modelUrl": "https://raw.githubusercontent.com/FoXsYsOfficial1909/Footpredict/corner-reports/models/e600e6049e11c88a0c8e8589c7c9e706bdd4ec373f19504eef0e58c9395ca638.json"
   },
   "latestSuccessful": {
     "schemaVersion": 1,
     "protocol": "corner-candidate-1",
     "status": "success",
-    "asOf": "2026-12-23",
-    "trainingCutoffExclusive": "2026-12-22",
+    "asOf": "2026-12-24",
+    "trainingCutoffExclusive": "2026-12-23",
     "latestTrainingMatch": "2026-12-21",
     "trainingMatches": 4340,
     "pairedCornerMatches": 4340,
-    "modelTrainingMatches": 1129,
-    "modelVersion": "corners-league-2026-12-23-d8745e274c2a",
-    "modelSha256": "23eb0504465177b56e84f00fe5969595781d7f04ce5cd8c64df67cf2faa44c7e",
+    "modelTrainingMatches": 1123,
+    "modelVersion": "corners-league-2026-12-24-e1912f96b816",
+    "modelSha256": "e600e6049e11c88a0c8e8589c7c9e706bdd4ec373f19504eef0e58c9395ca638",
     "settings": {
       "id": "empirical-league",
       "family": "empirical",
@@ -1393,7 +1393,7 @@
         "not_used": "Target-match statistics and future corner counts never enter their own prediction."
       }
     ],
-    "durationSeconds": 1.8709258429999949,
+    "durationSeconds": 1.9209050360000077,
     "promotedToDefault": false,
     "prospectiveValidationRequired": true,
     "limitations": [
@@ -1403,14 +1403,14 @@
       "Target and immediately preceding calendar-day observations are excluded.",
       "Weather, injuries, actual lineups and unverified workload are not numeric corner predictors."
     ],
-    "computeSeconds": 0.06087194100000204,
-    "generatedAt": "2026-12-23T06:35:26.781454+00:00",
+    "computeSeconds": 0.04940555499999277,
+    "generatedAt": "2026-12-24T06:46:07.789827+00:00",
     "repository": "FoXsYsOfficial1909/Footpredict",
-    "runId": "51267162049",
+    "runId": "51529512627",
     "runAttempt": "1",
     "sourceCommit": "e4469d0994817436814f68781d2d789b0b6326c1",
-    "runUrl": "https://github.com/FoXsYsOfficial1909/Footpredict/actions/runs/51267162049",
-    "artifactsUrl": "https://github.com/FoXsYsOfficial1909/Footpredict/actions/runs/51267162049#artifacts",
-    "modelUrl": "https://raw.githubusercontent.com/FoXsYsOfficial1909/Footpredict/corner-reports/models/23eb0504465177b56e84f00fe5969595781d7f04ce5cd8c64df67cf2faa44c7e.json"
+    "runUrl": "https://github.com/FoXsYsOfficial1909/Footpredict/actions/runs/51529512627",
+    "artifactsUrl": "https://github.com/FoXsYsOfficial1909/Footpredict/actions/runs/51529512627#artifacts",
+    "modelUrl": "https://raw.githubusercontent.com/FoXsYsOfficial1909/Footpredict/corner-reports/models/e600e6049e11c88a0c8e8589c7c9e706bdd4ec373f19504eef0e58c9395ca638.json"
   }
 }
