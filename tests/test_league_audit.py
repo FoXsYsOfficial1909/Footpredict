@@ -15,7 +15,8 @@ from research.league_audit.outcomes import ALL, check_gate, coverage, evaluate_p
 from research.league_audit.replay import cutoff_for, read_league, replay_league, write_gzip
 from research.league_audit.scoring import binary_losses, outcome_scores, paired, reliability
 from research.league_audit.secondary import expectation, summarize
-from research.league_audit.sources import CHARTS, OPEN, League, load_charts, load_openfootball
+from research.league_audit.sources import (CHARTS, OPEN, League, exclude_shared_fixtures,
+                                           fixture_identity, load_charts, load_openfootball)
 from research.league_coverage import DIVISIONS, WORLD
 
 
@@ -31,6 +32,31 @@ def add_game(league, day, home='H', away='A', score=(2,1), season=2024):
 
 
 class SourceTests(unittest.TestCase):
+    def test_cross_division_repetitions_are_excluded_from_both_histories(self):
+        top = League('country1', 'Top', country='Country')
+        second = League('country2', 'Second', country='Country')
+        unrelated = League('other', 'Other', country='Elsewhere')
+        add_game(top,'2025-01-01T10:00:00Z','São Club','United',score=[1,0])
+        add_game(second,'2025-01-01T11:00:00Z','united','SA\u0303O  CLUB',score=[4,3])
+        add_game(unrelated,'2025-01-01T10:00:00Z','São Club','United',score=[1,0])
+        add_game(top,'2025-01-02','Shared','One')
+        add_game(second,'2025-01-02','Shared','Two')
+        self.assertEqual(fixture_identity(top,top.results[0]),fixture_identity(second,second.results[0]))
+        original = {l.code:l for l in (top,second,unrelated)}
+        result = exclude_shared_fixtures(original)
+        self.assertEqual(len(result['other'].results),1)
+        self.assertFalse(result['other'].issues)
+        for league in (top,second):
+            self.assertEqual(league.issues,{'cross_division_fixture':1})
+            self.assertEqual(len(league.results),1)
+            self.assertEqual(league.results[0].home,'Shared')
+        # With no country metadata, OpenFootball uses a national prefix.
+        a, b = League('en.1','A'), League('en.2','B')
+        for league in (a,b):
+            add_game(league,'2025-01-01')
+        exclude_shared_fixtures({a.code:a,b.code:b})
+        self.assertFalse(a.results or b.results)
+
     def test_registry_covers_the_original_38_without_aliasing(self):
         self.assertEqual(set(CHARTS), set(DIVISIONS+WORLD))
         self.assertEqual(len(set(CHARTS.values())-{None}), 35)

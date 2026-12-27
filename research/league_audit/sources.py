@@ -6,6 +6,7 @@ from datetime import date, datetime
 from hashlib import sha256
 import json
 import re
+import unicodedata
 
 from research.data import Match
 from research.league_coverage import DIVISIONS, WORLD, LIVE
@@ -23,6 +24,10 @@ OPEN = dict(E0='en.1', E1='en.2', E2='en.3', E3='en.4', SC0='sco.1', D1='de.1', 
             I1='it.1', I2='it.2', SP1='es.1', SP2='es.2', F1='fr.1', F2='fr.2', N1='nl.1',
             B1='be.1', P1='pt.1', T1='tr.1', G1='gr.1', ARG='ar.1', AUT='at.1', BRA='br.1',
             CHN='cn.1', JPN='jp.1', MEX='mx.1', USA='mls')
+
+
+def normalized(text):
+    return ' '.join(unicodedata.normalize('NFC', text).casefold().split())
 
 
 @dataclass(frozen=True)
@@ -62,7 +67,7 @@ class League:
             self.issues['outside_season'] += 1
             return
         if not all(isinstance(t, str) and t.strip() and t == t.strip() and t != 'N.N.'
-                   for t in (home, away)) or home == away:
+                   for t in (home, away)) or normalized(home) == normalized(away):
             self.issues['invalid_teams'] += 1
             return
         if isinstance(score, dict):
@@ -81,10 +86,10 @@ class League:
     def validate(self):
         # Reject all scored appearances involved in a conflict. No use of the
         # later row's result to decide which version of a fixture to keep.
-        counts = Counter((r.day, t) for r in self.results for t in (r.home, r.away))
+        counts = Counter((r.day, normalized(t)) for r in self.results for t in (r.home, r.away))
         clean = []
         for r in self.results:
-            if max(counts[r.day, t] for t in (r.home, r.away)) > 1:
+            if max(counts[r.day, normalized(t)] for t in (r.home, r.away)) > 1:
                 self.issues['repeated_team_day'] += 1
             else:
                 clean.append(r)
@@ -104,6 +109,31 @@ class League:
                     ageDays=(date.fromisoformat(PLAN['asOfExclusive'])-max(days)).days if days else None,
                     acceptedSha256=digest([(r.kickoff, r.season, r.home, r.away, r.home_goals, r.away_goals)
                                            for r in self.results]))
+
+
+def fixture_identity(league, game):
+    """A date and BOTH participants, independent of division, score or venue order."""
+    country = league.country or league.code.split('.')[0]
+    return (normalized(country), game.day, *sorted((normalized(game.home),normalized(game.away))))
+
+
+def exclude_shared_fixtures(leagues):
+    """Do not assign a promotion play-off to one of two competing divisions."""
+    memberships = defaultdict(set)
+    for code, league in leagues.items():
+        for game in league.results:
+            memberships[fixture_identity(league,game)].add(code)
+    ambiguous = {identity for identity, codes in memberships.items() if len(codes) > 1}
+    for league in leagues.values():
+        clean = []
+        for game in league.results:
+            if fixture_identity(league,game) in ambiguous:
+                league.issues['cross_division_fixture'] += 1
+            else:
+                clean.append(game)
+        league.results = clean
+        league.validate()
+    return leagues
 
 
 def load_charts(root):
@@ -149,8 +179,7 @@ def load_charts(root):
         if (league.raw != int(expected['matches']) or goals[code] != int(expected['goals'])
                 or seasons[code] != set(expected['seasons'].split())):
             raise ValueError('League totals disagree: ' + code)
-        league.validate()
-    return leagues
+    return exclude_shared_fixtures(leagues)
 
 
 def load_openfootball(root):
@@ -172,8 +201,6 @@ def load_openfootball(root):
         for g in contents['matches']:
             league.add(season=int(season[:4]), kickoff=g.get('date'), home=g.get('team1'),
                        away=g.get('team2'), score=g.get('score'), split_season='-' in season)
-    for league in leagues.values():
-        league.validate()
     if set(OPEN.values()) - set(leagues):
         raise ValueError('Missing OpenFootball league')
-    return leagues
+    return exclude_shared_fixtures(leagues)
