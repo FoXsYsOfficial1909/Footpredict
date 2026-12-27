@@ -1,0 +1,896 @@
+{
+  "attribution": {
+    "attribution": "OpenFootball contributors. League results, season starts from 2022. Filtered, replayed and aggregated independently.",
+    "commit": "d2e7f3a19cc33c927bc094a6206e6251475cfa20",
+    "files": 81,
+    "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "manifestSha256": "29133f1af7b108a84cf39eb3ff10d9e10e41f6de5e23b5410598f7bea48ede5c",
+    "repository": "https://github.com/openfootball/football.json"
+  },
+  "dependenciesSha256": "10901c162a77d467bffebe99c8fc3f108454d4b7e3f7f2d9047688841ddafbf4",
+  "eventIds": [
+    "home",
+    "draw",
+    "away",
+    "home-draw",
+    "away-draw",
+    "not-draw",
+    "both-yes",
+    "both-no",
+    "total-over-0.5",
+    "total-under-0.5",
+    "total-over-1.5",
+    "total-under-1.5",
+    "total-over-2.5",
+    "total-under-2.5",
+    "total-over-3.5",
+    "total-under-3.5",
+    "home-total-over-0.5",
+    "home-total-under-0.5",
+    "home-total-over-1.5",
+    "home-total-under-1.5",
+    "home-total-over-2.5",
+    "home-total-under-2.5",
+    "away-total-over-0.5",
+    "away-total-under-0.5",
+    "away-total-over-1.5",
+    "away-total-under-1.5",
+    "away-total-over-2.5",
+    "away-total-under-2.5",
+    "home-handicap--1.5",
+    "away-handicap--1.5",
+    "home-handicap--0.5",
+    "away-handicap--0.5",
+    "home-handicap-0.5",
+    "away-handicap-0.5",
+    "home-handicap-1.5",
+    "away-handicap-1.5"
+  ],
+  "leagues": {
+    "ar.1": {
+      "accepted": 240,
+      "acceptedSha256": "1bd90cee96c9dc3041839fa454a00b65b268df3b68c2f8fd0c9ad3fcb6a17a4e",
+      "ageDays": 602,
+      "appCode": null,
+      "archiveCode": "ARG",
+      "country": "",
+      "excluded": {},
+      "files": [
+        "2025/ar.1.json"
+      ],
+      "firstDate": "2025-01-23",
+      "lastDate": "2025-05-04",
+      "league": "ar.1",
+      "name": "Argentina Primera Division",
+      "raw": 240,
+      "replaySha256": "dec3f39b426ccc3fb9cc316af0e4cc5d2c8e3b726bb528fa96e999fc3a81d0ae",
+      "seasonCounts": {
+        "2025": 240
+      }
+    },
+    "at.1": {
+      "accepted": 654,
+      "acceptedSha256": "0ad23bc328ab1e447246f5f8e3d025a4f092d8dcd025c698bfc47020a4923973",
+      "ageDays": 420,
+      "appCode": null,
+      "archiveCode": "AUT",
+      "country": "",
+      "excluded": {
+        "extra_time_or_penalties": 1,
+        "unscored": 62
+      },
+      "files": [
+        "2022-23/at.1.json",
+        "2023-24/at.1.json",
+        "2024-25/at.1.json",
+        "2025-26/at.1.json"
+      ],
+      "firstDate": "2022-07-22",
+      "lastDate": "2025-11-02",
+      "league": "at.1",
+      "name": "Österr. Bundesliga 2025/26",
+      "raw": 717,
+      "replaySha256": "77a67e3fb73f263cb949dc13c9e633e79c13a7dd94c7f6144506365b92b76b93",
+      "seasonCounts": {
+        "2022": 194,
+        "2023": 195,
+        "2024": 194,
+        "2025": 71
+      }
+    },
+    "at.2": {
+      "accepted": 336,
+      "acceptedSha256": "8f0f56850a185a6bb0e392b4ae8cc893d4607856665a6c4cca61373086e93d73",
+      "ageDays": 420,
+      "appCode": null,
+      "archiveCode": null,
+      "country": "",
+      "excluded": {
+        "unscored": 144
+      },
+      "files": [
+        "2024-25/at.2.json",
+        "2025-26/at.2.json"
+      ],
+      "firstDate": "2024-08-02",
+      "lastDate": "2025-11-02",
+      "league": "at.2",
+      "name": "Österr. 2. Liga 2025/26",
+      "raw": 480,
+      "replaySha256": "1211bc0fd6028d6e25efec1a9d0176f9fb02881d1955238a0d9da37e1c1da0a8",
+      "seasonCounts": {
+        "2024": 240,
+        "2025": 96
+      }
+    },
+    "au.1": {
+      "accepted": 169,
+      "acceptedSha256": "fff815bae476719f5780d8d5b8b84b635a6344d404ba79443914540ba5ae88d1",
+      "ageDays": 602,
+      "appCode": null,
+      "archiveCode": null,
+      "country": "",
+      "excluded": {
+        "invalid_teams": 1,
+        "unscored": 6
+      },
+      "files": [
+        "2024-25/au.1.json"
+      ],
+      "firstDate": "2024-10-18",
+      "lastDate": "2025-05-04",
+      "league": "au.1",
+      "name": "Australia | A-League 2024/25",
+      "raw": 176,
+      "replaySha256": "9ef7c67bfee8a167dea162e2cfe18245c380af41e415781b0ebadab55e95a4e2",
+      "seasonCounts": {
+        "2024": 169
+      }
+    },
+    "be.1": {
+      "accepted": 417,
+      "acceptedSha256": "66eccb90fee342ae894e9631ff95c199c2e267e24482ab31cec2acc95eb2f5b8",
+      "ageDays": 420,
+      "appCode": null,
+      "archiveCode": "B1",
+      "country": "",
+      "excluded": {
+        "unscored": 136
+      },
+      "files": [
+        "2024-25/be.1.json",
+        "2025-26/be.1.json"
+      ],
+      "firstDate": "2024-07-26",
+      "lastDate": "2025-11-02",
+      "league": "be.1",
+      "name": "Belgium First Division A 2025/26",
+      "raw": 553,
+      "replaySha256": "705810f44464ab280e35f248fa2e8fc252fcd1d9576c06f1e21a202cc602a43b",
+      "seasonCounts": {
+        "2024": 313,
+        "2025": 104
+      }
+    },
+    "br.1": {
+      "accepted": 657,
+      "acceptedSha256": "6a9c3258ec0d19e96cb59f09aca6fc697d40208ed466e920e0d3449b9ba1b732",
+      "ageDays": 98,
+      "appCode": "BSA",
+      "archiveCode": "BRA",
+      "country": "",
+      "excluded": {
+        "unscored": 103
+      },
+      "files": [
+        "2025/br.1.json",
+        "2026/br.1.json"
+      ],
+      "firstDate": "2025-03-29",
+      "lastDate": "2026-09-20",
+      "league": "br.1",
+      "name": "Brasileiro Série A",
+      "raw": 760,
+      "replaySha256": "fa785fd63fa41a1d8b6d1851d3e629ee33fef9068cd310725c3b8bbf785d301e",
+      "seasonCounts": {
+        "2025": 380,
+        "2026": 277
+      }
+    },
+    "br.2": {
+      "accepted": 57,
+      "acceptedSha256": "697f455fa212b499f4f6378d609ab85b475aca6a4e8d87383434d435737464e5",
+      "ageDays": 602,
+      "appCode": null,
+      "archiveCode": null,
+      "country": "",
+      "excluded": {
+        "unscored": 323
+      },
+      "files": [
+        "2025/br.2.json"
+      ],
+      "firstDate": "2025-04-04",
+      "lastDate": "2025-05-04",
+      "league": "br.2",
+      "name": "Brasileiro Série B",
+      "raw": 380,
+      "replaySha256": "f169d31b2bfd0cb5d4da7594d7b01cc4d314ffed5cfd8b55132094bd85229485",
+      "seasonCounts": {
+        "2025": 57
+      }
+    },
+    "cn.1": {
+      "accepted": 79,
+      "acceptedSha256": "9454c9bfdca139cc5873f30bd738aeb9b04d4ef7686d392c5ae1ce7f18346f99",
+      "ageDays": 601,
+      "appCode": null,
+      "archiveCode": "CHN",
+      "country": "",
+      "excluded": {
+        "unscored": 161
+      },
+      "files": [
+        "2025/cn.1.json"
+      ],
+      "firstDate": "2025-02-22",
+      "lastDate": "2025-05-05",
+      "league": "cn.1",
+      "name": "China | Super League",
+      "raw": 240,
+      "replaySha256": "ce16eafc060d71f23039e500717fb40afc5d27249ebf76c997afa33912e945a8",
+      "seasonCounts": {
+        "2025": 79
+      }
+    },
+    "co.1": {
+      "accepted": 167,
+      "acceptedSha256": "511308e86984066241307b715416a316c0c7970eea73f9398fcc300120204cb7",
+      "ageDays": 602,
+      "appCode": null,
+      "archiveCode": null,
+      "country": "",
+      "excluded": {
+        "unscored": 33
+      },
+      "files": [
+        "2025/co.1.json"
+      ],
+      "firstDate": "2025-01-24",
+      "lastDate": "2025-05-04",
+      "league": "co.1",
+      "name": "Colombia Primera A",
+      "raw": 200,
+      "replaySha256": "aac69a2dad9c09478b6abb144a577c10cf18803b63efe36fac45bb7021ebaa6d",
+      "seasonCounts": {
+        "2025": 167
+      }
+    },
+    "de.1": {
+      "accepted": 1260,
+      "acceptedSha256": "42599ea2bcd12bcc01ce13691365a241d7b1dae9a85e57bb6802b35c1e00c04d",
+      "ageDays": 98,
+      "appCode": "BL1",
+      "archiveCode": "D1",
+      "country": "",
+      "excluded": {
+        "future": 180,
+        "unscored": 90
+      },
+      "files": [
+        "2022-23/de.1.json",
+        "2023-24/de.1.json",
+        "2024-25/de.1.json",
+        "2025-26/de.1.json",
+        "2026-27/de.1.json"
+      ],
+      "firstDate": "2022-08-05",
+      "lastDate": "2026-09-20",
+      "league": "de.1",
+      "name": "Deutsche Bundesliga 2026/27",
+      "raw": 1530,
+      "replaySha256": "59d10d11eed88400612545bbea830d039ecb03be5fb03ba82ce752db6e614bb3",
+      "seasonCounts": {
+        "2022": 306,
+        "2023": 306,
+        "2024": 306,
+        "2025": 306,
+        "2026": 36
+      }
+    },
+    "de.2": {
+      "accepted": 1017,
+      "acceptedSha256": "6a198486ca27248ed2b2f4e11fda7829539efdd063c58749bf2ee73d7662a8c4",
+      "ageDays": 420,
+      "appCode": null,
+      "archiveCode": "D2",
+      "country": "",
+      "excluded": {
+        "unscored": 207
+      },
+      "files": [
+        "2022-23/de.2.json",
+        "2023-24/de.2.json",
+        "2024-25/de.2.json",
+        "2025-26/de.2.json"
+      ],
+      "firstDate": "2022-07-15",
+      "lastDate": "2025-11-02",
+      "league": "de.2",
+      "name": "Deutsche 2. Bundesliga 2025/26",
+      "raw": 1224,
+      "replaySha256": "c994351c55645b5e1bd9a650ae7a22978cc2d7d757d404b5c0d105adad6203bf",
+      "seasonCounts": {
+        "2022": 306,
+        "2023": 306,
+        "2024": 306,
+        "2025": 99
+      }
+    },
+    "dz.1": {
+      "accepted": 160,
+      "acceptedSha256": "4589b5ac160f48d8f7f45aff26f2ec7f4ab6fe1bdcf4f9959d135941a8890960",
+      "ageDays": 651,
+      "appCode": null,
+      "archiveCode": null,
+      "country": "",
+      "excluded": {
+        "unscored": 80
+      },
+      "files": [
+        "2024-25/dz.1.json"
+      ],
+      "firstDate": "2024-09-19",
+      "lastDate": "2025-03-16",
+      "league": "dz.1",
+      "name": "Algeria | Ligue 1 2024/25",
+      "raw": 240,
+      "replaySha256": "0e5905ef228cc6f58417005a063eaa5d21d5c7d70b11ecb21f08da911cd849b0",
+      "seasonCounts": {
+        "2024": 160
+      }
+    },
+    "eg.1": {
+      "accepted": 183,
+      "acceptedSha256": "5875b850e6aecc44521f0de6e9c50b2453a4ab2109efc732be6ea2059dee2a3d",
+      "ageDays": 602,
+      "appCode": null,
+      "archiveCode": null,
+      "country": "",
+      "excluded": {
+        "unscored": 42
+      },
+      "files": [
+        "2024-25/eg.1.json"
+      ],
+      "firstDate": "2024-10-30",
+      "lastDate": "2025-05-04",
+      "league": "eg.1",
+      "name": "Egypt | Premiership 2024/25",
+      "raw": 225,
+      "replaySha256": "026922b771cba0b95210ff2f6b5e7281159013ab70dc3554c5c7fdf4ae682228",
+      "seasonCounts": {
+        "2024": 183
+      }
+    },
+    "en.1": {
+      "accepted": 1570,
+      "acceptedSha256": "aeaf0f0330e6f9ebe1501cd01b69fd812e645f7b57a5285df298149eb6454c08",
+      "ageDays": 98,
+      "appCode": "PL",
+      "archiveCode": "E0",
+      "country": "",
+      "excluded": {
+        "future": 213,
+        "unscored": 117
+      },
+      "files": [
+        "2022-23/en.1.json",
+        "2023-24/en.1.json",
+        "2024-25/en.1.json",
+        "2025-26/en.1.json",
+        "2026-27/en.1.json"
+      ],
+      "firstDate": "2022-08-05",
+      "lastDate": "2026-09-20",
+      "league": "en.1",
+      "name": "English Premier League 2026/27",
+      "raw": 1900,
+      "replaySha256": "3e40734eda32ef1228cc653dac633106969523f0e34b1ee7fa7ef20715752c56",
+      "seasonCounts": {
+        "2022": 380,
+        "2023": 380,
+        "2024": 380,
+        "2025": 380,
+        "2026": 50
+      }
+    },
+    "en.2": {
+      "accepted": 2320,
+      "acceptedSha256": "3760ca98a63750a167c29222b587ece5fcbb223fb48fd76acd71501cffd1c475",
+      "ageDays": 98,
+      "appCode": "ELC",
+      "archiveCode": "E1",
+      "country": "",
+      "excluded": {
+        "extra_time_or_penalties": 3,
+        "future": 276,
+        "unscored": 181
+      },
+      "files": [
+        "2022-23/en.2.json",
+        "2023-24/en.2.json",
+        "2024-25/en.2.json",
+        "2025-26/en.2.json",
+        "2026-27/en.2.json"
+      ],
+      "firstDate": "2022-07-29",
+      "lastDate": "2026-09-20",
+      "league": "en.2",
+      "name": "English Championship 2026/27",
+      "raw": 2780,
+      "replaySha256": "c08a38d2171cd1ff4de56a5ce6c2c86109d15335b307a652f3eab3a81b3458b3",
+      "seasonCounts": {
+        "2022": 556,
+        "2023": 557,
+        "2024": 556,
+        "2025": 556,
+        "2026": 95
+      }
+    },
+    "en.3": {
+      "accepted": 823,
+      "acceptedSha256": "f39b4c147d087f03d7fcacec2a81da5a174d0f8f643291148578be9a573e77e7",
+      "ageDays": 363,
+      "appCode": null,
+      "archiveCode": "E2",
+      "country": "",
+      "excluded": {
+        "outside_season": 276,
+        "unscored": 5
+      },
+      "files": [
+        "2024-25/en.3.json",
+        "2025-26/en.3.json"
+      ],
+      "firstDate": "2024-08-09",
+      "lastDate": "2025-12-29",
+      "league": "en.3",
+      "name": "English League One 2025/26",
+      "raw": 1104,
+      "replaySha256": "cee7cd49c73931adb41a35d020753da3f0719f4c664c5948b2e1ce3b11456828",
+      "seasonCounts": {
+        "2024": 552,
+        "2025": 271
+      }
+    },
+    "en.4": {
+      "accepted": 828,
+      "acceptedSha256": "e9dfc381eba64129aa88884fcd749983fc98119117da10b98489083121a872e5",
+      "ageDays": 363,
+      "appCode": null,
+      "archiveCode": "E3",
+      "country": "",
+      "excluded": {
+        "unscored": 288
+      },
+      "files": [
+        "2024-25/en.4.json",
+        "2025-26/en.4.json"
+      ],
+      "firstDate": "2024-08-09",
+      "lastDate": "2025-12-29",
+      "league": "en.4",
+      "name": "English League Two 2025/26",
+      "raw": 1116,
+      "replaySha256": "f1239aac650f1471947bcde5564cd72276d55d99a8966a9fc5a22b0fd72839c7",
+      "seasonCounts": {
+        "2024": 552,
+        "2025": 276
+      }
+    },
+    "es.1": {
+      "accepted": 1589,
+      "acceptedSha256": "a2693c87e78b82c13459833a66179f6b3b20f4c8b05a9f7c21ec36d8b4bd7fc3",
+      "ageDays": 98,
+      "appCode": "PD",
+      "archiveCode": "SP1",
+      "country": "",
+      "excluded": {
+        "future": 210,
+        "unscored": 101
+      },
+      "files": [
+        "2022-23/es.1.json",
+        "2023-24/es.1.json",
+        "2024-25/es.1.json",
+        "2025-26/es.1.json",
+        "2026-27/es.1.json"
+      ],
+      "firstDate": "2022-08-12",
+      "lastDate": "2026-09-20",
+      "league": "es.1",
+      "name": "Spain Primera División 2026/27",
+      "raw": 1900,
+      "replaySha256": "16eb0c3751ce3a8de43dc253b896155d5b89195bd46bfbb2c4d198ffba522322",
+      "seasonCounts": {
+        "2022": 380,
+        "2023": 380,
+        "2024": 380,
+        "2025": 380,
+        "2026": 69
+      }
+    },
+    "es.2": {
+      "accepted": 584,
+      "acceptedSha256": "ad0c90357c067514f71207c763e7c89d6fb225e0fa769067477274043b92133f",
+      "ageDays": 419,
+      "appCode": null,
+      "archiveCode": "SP2",
+      "country": "",
+      "excluded": {
+        "unscored": 340
+      },
+      "files": [
+        "2024-25/es.2.json",
+        "2025-26/es.2.json"
+      ],
+      "firstDate": "2024-08-15",
+      "lastDate": "2025-11-03",
+      "league": "es.2",
+      "name": "Spain Segunda División 2025/26",
+      "raw": 924,
+      "replaySha256": "c30fbeef2a22dfc2e94812739668b4d6dae271eaf9d2810e324fff1488430cc4",
+      "seasonCounts": {
+        "2024": 453,
+        "2025": 131
+      }
+    },
+    "fr.1": {
+      "accepted": 1342,
+      "acceptedSha256": "f51bf3a4f49bf27d5d225fa178e2e05d195d175f857883d4f4155a94c0967b7a",
+      "ageDays": 98,
+      "appCode": "FL1",
+      "archiveCode": "F1",
+      "country": "",
+      "excluded": {
+        "future": 180,
+        "unscored": 82
+      },
+      "files": [
+        "2022-23/fr.1.json",
+        "2023-24/fr.1.json",
+        "2024-25/fr.1.json",
+        "2025-26/fr.1.json",
+        "2026-27/fr.1.json"
+      ],
+      "firstDate": "2022-08-05",
+      "lastDate": "2026-09-20",
+      "league": "fr.1",
+      "name": "French Ligue 1 2026/27",
+      "raw": 1604,
+      "replaySha256": "72f35643177a2a455a6da7dd792c559cafce4055feaea466a002685dbd3dc9d8",
+      "seasonCounts": {
+        "2022": 380,
+        "2023": 306,
+        "2024": 306,
+        "2025": 305,
+        "2026": 45
+      }
+    },
+    "fr.2": {
+      "accepted": 422,
+      "acceptedSha256": "bff92b57602444a80729a06cda6489b55b60a1d1589ead7737e2c599f4c2b15c",
+      "ageDays": 419,
+      "appCode": null,
+      "archiveCode": "F2",
+      "country": "",
+      "excluded": {
+        "unscored": 190
+      },
+      "files": [
+        "2024-25/fr.2.json",
+        "2025-26/fr.2.json"
+      ],
+      "firstDate": "2024-08-16",
+      "lastDate": "2025-11-03",
+      "league": "fr.2",
+      "name": "French Ligue 2 2025/26",
+      "raw": 612,
+      "replaySha256": "852915e703a7ce74f7c361a7ba0aa61e562acceadd020a902736c34197fb8946",
+      "seasonCounts": {
+        "2024": 306,
+        "2025": 116
+      }
+    },
+    "gr.1": {
+      "accepted": 298,
+      "acceptedSha256": "6469c30462c8cdb7f0cfc2cc725762a8ff05e4470eb2b59527d2ba5c91e7c2b6",
+      "ageDays": 419,
+      "appCode": null,
+      "archiveCode": "G1",
+      "country": "",
+      "excluded": {
+        "unscored": 120
+      },
+      "files": [
+        "2024-25/gr.1.json",
+        "2025-26/gr.1.json"
+      ],
+      "firstDate": "2024-08-17",
+      "lastDate": "2025-11-03",
+      "league": "gr.1",
+      "name": "Greek Super League 2025/26",
+      "raw": 418,
+      "replaySha256": "3b9f170134c3a66c9459e775c7dc0fcfcdb40e82183820dffcb15074da40d1cd",
+      "seasonCounts": {
+        "2024": 236,
+        "2025": 62
+      }
+    },
+    "it.1": {
+      "accepted": 1560,
+      "acceptedSha256": "42649d1902af733bb7db10422d9d735ac312bffc26d878259cceefbb4700e100",
+      "ageDays": 98,
+      "appCode": "SA",
+      "archiveCode": "I1",
+      "country": "",
+      "excluded": {
+        "future": 220,
+        "unscored": 120
+      },
+      "files": [
+        "2022-23/it.1.json",
+        "2023-24/it.1.json",
+        "2024-25/it.1.json",
+        "2025-26/it.1.json",
+        "2026-27/it.1.json"
+      ],
+      "firstDate": "2022-08-13",
+      "lastDate": "2026-09-20",
+      "league": "it.1",
+      "name": "Italian Serie A 2026/27",
+      "raw": 1900,
+      "replaySha256": "a5e883c4aba68494cd11a53ab39c7db8e0d50a57f531b666d5719a3854b40880",
+      "seasonCounts": {
+        "2022": 380,
+        "2023": 380,
+        "2024": 370,
+        "2025": 380,
+        "2026": 50
+      }
+    },
+    "it.2": {
+      "accepted": 696,
+      "acceptedSha256": "cc37c4571c8bcb22e25377529f737e00edbc82baf6d09f7d9e59c59fc14f605d",
+      "ageDays": 285,
+      "appCode": null,
+      "archiveCode": "I2",
+      "country": "",
+      "excluded": {
+        "unscored": 74
+      },
+      "files": [
+        "2024-25/it.2.json",
+        "2025-26/it.2.json"
+      ],
+      "firstDate": "2024-08-16",
+      "lastDate": "2026-03-17",
+      "league": "it.2",
+      "name": "Italian Serie B 2025/26",
+      "raw": 770,
+      "replaySha256": "8a93cd09ac516b8195b00d7229c8964d5ae91eeb5e2aab01ad6cff16531eedf8",
+      "seasonCounts": {
+        "2024": 387,
+        "2025": 309
+      }
+    },
+    "jp.1": {
+      "accepted": 136,
+      "acceptedSha256": "6a107197667f96268bb11b4aa3a9090fec282a2c4fae238f3da030a2aab62dea",
+      "ageDays": 603,
+      "appCode": null,
+      "archiveCode": "JPN",
+      "country": "",
+      "excluded": {
+        "unscored": 244
+      },
+      "files": [
+        "2025/jp.1.json"
+      ],
+      "firstDate": "2025-02-14",
+      "lastDate": "2025-05-03",
+      "league": "jp.1",
+      "name": "Japan | J1 League",
+      "raw": 380,
+      "replaySha256": "1dff2d418060fec36e04a08c576d797e1715bed912c23580db4f84f28297cce9",
+      "seasonCounts": {
+        "2025": 136
+      }
+    },
+    "ma.1": {
+      "accepted": 200,
+      "acceptedSha256": "1b567e7ad64dd2144edcbfe5ae6d6916fcc098019c4d49443931b111383618dd",
+      "ageDays": 651,
+      "appCode": null,
+      "archiveCode": null,
+      "country": "",
+      "excluded": {},
+      "files": [
+        "2024-25/ma.1.json"
+      ],
+      "firstDate": "2024-08-30",
+      "lastDate": "2025-03-16",
+      "league": "ma.1",
+      "name": "Morocco | Botola Pro 1 2024/25",
+      "raw": 200,
+      "replaySha256": "3123482031ba4def3ab988c8e504a762ae9d4df1b25738ce27c72dd51b1b58c7",
+      "seasonCounts": {
+        "2024": 200
+      }
+    },
+    "mls": {
+      "accepted": 164,
+      "acceptedSha256": "a79f656630b47e6c9ea693f3356e98e8c64a9daa55e1d21ff2fb2247959db5f4",
+      "ageDays": 602,
+      "appCode": null,
+      "archiveCode": "USA",
+      "country": "",
+      "excluded": {
+        "unscored": 346
+      },
+      "files": [
+        "2025/mls.json"
+      ],
+      "firstDate": "2025-02-22",
+      "lastDate": "2025-05-04",
+      "league": "mls",
+      "name": "Major League Soccer",
+      "raw": 510,
+      "replaySha256": "063e82c3a1814a0fbebc1b67a6c6e5819d56b054f1a4039f50cef3bf290032ef",
+      "seasonCounts": {
+        "2025": 164
+      }
+    },
+    "mx.1": {
+      "accepted": 338,
+      "acceptedSha256": "517ff0a937c275f37a3c00a78c5990e9496800d9d5f6d577923ea8215eea5662",
+      "ageDays": 581,
+      "appCode": null,
+      "archiveCode": "MEX",
+      "country": "",
+      "excluded": {
+        "extra_time_or_penalties": 2
+      },
+      "files": [
+        "2024-25/mx.1.json"
+      ],
+      "firstDate": "2024-07-05",
+      "lastDate": "2025-05-25",
+      "league": "mx.1",
+      "name": "Liga MX 2024/25",
+      "raw": 340,
+      "replaySha256": "025937733b49cda534c1ce6cce5030de5c979ecebb819968bf82685c3c5ce4d8",
+      "seasonCounts": {
+        "2024": 338
+      }
+    },
+    "nl.1": {
+      "accepted": 1286,
+      "acceptedSha256": "e622e7e06a7c485b5f9f296b3e9881024dbe3577bfce7156c05838fbac4c69cd",
+      "ageDays": 98,
+      "appCode": "DED",
+      "archiveCode": "N1",
+      "country": "",
+      "excluded": {
+        "future": 154,
+        "unscored": 90
+      },
+      "files": [
+        "2022-23/nl.1.json",
+        "2023-24/nl.1.json",
+        "2024-25/nl.1.json",
+        "2025-26/nl.1.json",
+        "2026-27/nl.1.json"
+      ],
+      "firstDate": "2022-08-05",
+      "lastDate": "2026-09-20",
+      "league": "nl.1",
+      "name": "Netherlands Eredivisie 2026/27",
+      "raw": 1530,
+      "replaySha256": "fd8bcaf33c1b95a63c154cb6a4689764c4329c9d608597251399dc85087abe4d",
+      "seasonCounts": {
+        "2022": 306,
+        "2023": 306,
+        "2024": 306,
+        "2025": 305,
+        "2026": 63
+      }
+    },
+    "pt.1": {
+      "accepted": 1286,
+      "acceptedSha256": "5d6454aa44f9d4432faef04ef24d0a4f69b2666e7603ebbca165f77e8d0c7135",
+      "ageDays": 98,
+      "appCode": "PPL",
+      "archiveCode": "P1",
+      "country": "",
+      "excluded": {
+        "future": 171,
+        "unscored": 73
+      },
+      "files": [
+        "2022-23/pt.1.json",
+        "2023-24/pt.1.json",
+        "2024-25/pt.1.json",
+        "2025-26/pt.1.json",
+        "2026-27/pt.1.json"
+      ],
+      "firstDate": "2022-08-05",
+      "lastDate": "2026-09-20",
+      "league": "pt.1",
+      "name": "Portuguese Primeira Liga 2026/27",
+      "raw": 1530,
+      "replaySha256": "4340c7663fb89f2da73f9d5c25ed427cc46bb5a7752037ad3dc3970645cf5898",
+      "seasonCounts": {
+        "2022": 306,
+        "2023": 306,
+        "2024": 306,
+        "2025": 306,
+        "2026": 62
+      }
+    },
+    "sco.1": {
+      "accepted": 291,
+      "acceptedSha256": "cb0abcb5991d0186ce7648f644d4e40949b82c2c6b6f8080dc004f863aa7781a",
+      "ageDays": 421,
+      "appCode": null,
+      "archiveCode": "SC0",
+      "country": "",
+      "excluded": {
+        "unscored": 135
+      },
+      "files": [
+        "2024-25/sco.1.json",
+        "2025-26/sco.1.json"
+      ],
+      "firstDate": "2024-08-03",
+      "lastDate": "2025-11-01",
+      "league": "sco.1",
+      "name": "Scottish Premiership 2025/26",
+      "raw": 426,
+      "replaySha256": "0401f8223a90810fa7705e9d8995322fc6ca002366dcf3f8b2ad10b80e118e13",
+      "seasonCounts": {
+        "2024": 228,
+        "2025": 63
+      }
+    },
+    "tr.1": {
+      "accepted": 437,
+      "acceptedSha256": "143f967612adf871a6f1c239f21db571d9741c4eca4bb034c65ff570dc7f87cc",
+      "ageDays": 419,
+      "appCode": null,
+      "archiveCode": "T1",
+      "country": "",
+      "excluded": {
+        "unscored": 211
+      },
+      "files": [
+        "2024-25/tr.1.json",
+        "2025-26/tr.1.json"
+      ],
+      "firstDate": "2024-08-09",
+      "lastDate": "2025-11-03",
+      "league": "tr.1",
+      "name": "Turkish Süper Lig 2025/26",
+      "raw": 648,
+      "replaySha256": "f3bdef6065644b550c37009ca3ce763e1a8adccf9ea4401a393ac74f2092a03e",
+      "seasonCounts": {
+        "2024": 338,
+        "2025": 99
+      }
+    }
+  },
+  "planSha256": "7dc96791a116721b556ab9b55d7b285d2199656d12059f15fb2d4f4083bc0b5b",
+  "protocol": "league-calibration-1",
+  "source": "openfootball"
+}

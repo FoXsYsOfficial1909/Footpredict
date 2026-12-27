@@ -1,0 +1,2217 @@
+{
+  "common": {
+    "latestTrainingDate": "2024-12-28",
+    "mode": "temperature_bias",
+    "parameters": [
+      0.9141850835907935,
+      0.012461652774025084,
+      -0.030427404561785953
+    ],
+    "precision": 1,
+    "trainingRows": 35515
+  },
+  "cutoffExclusive": "2024-12-29",
+  "leagues": {
+    "algir1": {
+      "partial": {
+        "latestTrainingDate": "2024-12-28",
+        "mode": "temperature_bias",
+        "parameters": [
+          1.0059560030294736,
+          -0.016505798596054715,
+          -0.06744512371785046
+        ],
+        "precision": 30,
+        "trainingRows": 306
+      },
+      "specialist": {
+        "latestTrainingDate": "2024-12-28",
+        "mode": "temperature_bias",
+        "parameters": [
+          1.1634452347407247,
+          -0.12294019758003893,
+          -0.08604818767966625
+        ],
+        "precision": 1,
+        "trainingRows": 306
+      }
+    },
+    "australia": {
+      "partial": {
+        "latestTrainingDate": "2024-12-28",
+        "mode": "temperature_bias",
+        "parameters": [
+          0.7837912708062429,
+          -0.0726198458798795,
+          0.09030242808232225
+        ],
+        "precision": 30,
+        "trainingRows": 187
+      },
+      "specialist": {
+        "latestTrainingDate": "2024-12-28",
+        "mode": "temperature_bias",
+        "parameters": [
+          0.6,
+          0.03827541949592604,
+          0.2300643891286161
+        ],
+        "precision": 1,
+        "trainingRows": 187
+      }
+    },
+    "austria1": {
+      "partial": {
+        "latestTrainingDate": "2024-12-14",
+        "mode": "temperature_bias",
+        "parameters": [
+          0.9323084035384042,
+          0.03546771458412364,
+          -0.05080283621154231
+        ],
+        "precision": 30,
+        "trainingRows": 200
+      },
+      "specialist": {
+        "latestTrainingDate": "2024-12-14",
+        "mode": "temperature_bias",
+        "parameters": [
+          0.956040500024601,
+          0.03326355086747945,
+          -0.06644213877695922
+        ],
+        "precision": 1,
+        "trainingRows": 200
+      }
+    },
+    "austria2": {
+      "partial": {
+        "latestTrainingDate": "2024-12-08",
+        "mode": "temperature_bias",
+        "parameters": [
+          0.9550405972833556,
+          0.0343530231094678,
+          0.1710881060255168
+        ],
+        "precision": 30,
+        "trainingRows": 326
+      },
+      "specialist": {
+        "latestTrainingDate": "2024-12-08",
+        "mode": "temperature_bias",
+        "parameters": [
+          0.9114501363199993,
+          0.14978847913078613,
+          0.32193074120098875
+        ],
+        "precision": 1,
+        "trainingRows": 326
+      }
+    },
+    "azer": {
+      "partial": {
+        "latestTrainingDate": "2024-12-22",
+        "mode": "temperature_bias",
+        "parameters": [
+          1.0244134991757499,
+          0.07976347712466748,
+          0.03657999452509264
+        ],
+        "precision": 30,
+        "trainingRows": 239
+      },
+      "specialist": {
+        "latestTrainingDate": "2024-12-22",
+        "mode": "temperature_bias",
+        "parameters": [
+          1.1106036282796745,
+          0.1235896751911447,
+          0.1032516648283521
+        ],
+        "precision": 1,
+        "trainingRows": 239
+      }
+    },
+    "belgium1": {
+      "partial": {
+        "latestTrainingDate": "2024-12-27",
+        "mode": "temperature_bias",
+        "parameters": [
+          0.8419240526190538,
+          -0.0004295297028293966,
+          -0.182704129976754
+        ],
+        "precision": 30,
+        "trainingRows": 360
+      },
+      "specialist": {
+        "latestTrainingDate": "2024-12-27",
+        "mode": "temperature_bias",
+        "parameters": [
+          0.815013280458005,
+          -0.030454909956114974,
+          -0.2713325197385299
+        ],
+        "precision": 1,
+        "trainingRows": 360
+      }
+    },
+    "brazil1": {
+      "partial": {
+        "latestTrainingDate": "2024-12-08",
+        "mode": "temperature_bias",
+        "parameters": [
+          0.7699246179934932,
+          0.13106096882789137,
+          -0.05846770745053574
+        ],
+        "precision": 30,
+        "trainingRows": 700
+      },
+      "specialist": {
+        "latestTrainingDate": "2024-12-08",
+        "mode": "temperature_bias",
+        "parameters": [
+          0.6486392480718878,
+          0.22295030766013776,
+          -0.036355804666929684
+        ],
+        "precision": 1,
+        "trainingRows": 700
+      }
+    },
+    "brazil2": {
+      "partial": {
+        "latestTrainingDate": "2024-11-24",
+        "mode": "temperature_bias",
+        "parameters": [
+          0.6515915091509012,
+          0.20884146131000947,
+          -0.06333028688808116
+        ],
+        "precision": 30,
+        "trainingRows": 682
+      },
+      "specialist": {
+        "latestTrainingDate": "2024-11-24",
+        "mode": "temperature_bias",
+        "parameters": [
+          0.6,
+          0.2763509197315662,
+          -0.050713746400824954
+        ],
+        "precision": 1,
+        "trainingRows": 682
+      }
+    },
+    "bulgaria1": {
+      "partial": {
+        "latestTrainingDate": "2024-12-19",
+        "mode": "temperature_bias",
+        "parameters": [
+          1.1092892451430345,
+          0.061649392174456134,
+          0.18917327223220584
+        ],
+        "precision": 30,
+        "trainingRows": 348
+      },
+      "specialist": {
+        "latestTrainingDate": "2024-12-19",
+        "mode": "temperature_bias",
+        "parameters": [
+          1.2098911112082895,
+          0.1095197408243476,
+          0.32484268856274023
+        ],
+        "precision": 1,
+        "trainingRows": 348
+      }
+    },
+    "cha": {
+      "partial": {
+        "latestTrainingDate": "2024-12-26",
+        "mode": "temperature_bias",
+        "parameters": [
+          0.786164434848377,
+          0.09684005461825365,
+          -0.03370914040729481
+        ],
+        "precision": 30,
+        "trainingRows": 752
+      },
+      "specialist": {
+        "latestTrainingDate": "2024-12-26",
+        "mode": "temperature_bias",
+        "parameters": [
+          0.7010622732900444,
+          0.1646066141790214,
+          -0.0031451715719878937
+        ],
+        "precision": 1,
+        "trainingRows": 752
+      }
+    },
+    "china": {
+      "partial": {
+        "latestTrainingDate": "2024-11-02",
+        "mode": "temperature_bias",
+        "parameters": [
+          1.1976092908571723,
+          0.006856853662871479,
+          -0.14558517158294998
+        ],
+        "precision": 30,
+        "trainingRows": 436
+      },
+      "specialist": {
+        "latestTrainingDate": "2024-11-02",
+        "mode": "temperature_bias",
+        "parameters": [
+          1.4514241182412757,
+          -0.17011037254389214,
+          -0.3075725443457496
+        ],
+        "precision": 1,
+        "trainingRows": 436
+      }
+    },
+    "czech1": {
+      "partial": {
+        "latestTrainingDate": "2024-12-15",
+        "mode": "temperature_bias",
+        "parameters": [
+          1.0544203044017024,
+          -0.09149390830176789,
+          -0.02142330095280156
+        ],
+        "precision": 30,
+        "trainingRows": 352
+      },
+      "specialist": {
+        "latestTrainingDate": "2024-12-15",
+        "mode": "temperature_bias",
+        "parameters": [
+          1.2668782719897087,
+          -0.28213208234551035,
+          -0.09942241069330111
+        ],
+        "precision": 1,
+        "trainingRows": 352
+      }
+    },
+    "czech2": {
+      "partial": {
+        "latestTrainingDate": "2024-11-16",
+        "mode": "temperature_bias",
+        "parameters": [
+          0.746777261753639,
+          -0.019292415786454777,
+          -0.10914355678331207
+        ],
+        "precision": 30,
+        "trainingRows": 322
+      },
+      "specialist": {
+        "latestTrainingDate": "2024-11-16",
+        "mode": "temperature_bias",
+        "parameters": [
+          0.6,
+          0.030024142830765047,
+          -0.13627279306205084
+        ],
+        "precision": 1,
+        "trainingRows": 322
+      }
+    },
+    "czech3a": {
+      "partial": {
+        "latestTrainingDate": "2024-11-24",
+        "mode": "temperature_bias",
+        "parameters": [
+          0.7463387565721025,
+          0.08774649020549034,
+          0.014192664763764393
+        ],
+        "precision": 30,
+        "trainingRows": 310
+      },
+      "specialist": {
+        "latestTrainingDate": "2024-11-24",
+        "mode": "temperature_bias",
+        "parameters": [
+          0.6,
+          0.2664097046547575,
+          0.12545690726042283
+        ],
+        "precision": 1,
+        "trainingRows": 310
+      }
+    },
+    "czech3b": {
+      "partial": {
+        "latestTrainingDate": "2024-11-27",
+        "mode": "temperature_bias",
+        "parameters": [
+          0.8285880716045861,
+          0.07703858525471863,
+          -0.015431081554227764
+        ],
+        "precision": 30,
+        "trainingRows": 326
+      },
+      "specialist": {
+        "latestTrainingDate": "2024-11-27",
+        "mode": "temperature_bias",
+        "parameters": [
+          0.6724432602485911,
+          0.23163541718312167,
+          0.05615389806103834
+        ],
+        "precision": 1,
+        "trainingRows": 326
+      }
+    },
+    "denmark1": {
+      "partial": {
+        "latestTrainingDate": "2024-12-02",
+        "mode": "temperature_bias",
+        "parameters": [
+          0.9536022467871405,
+          -0.04822346433637842,
+          -0.18050591291818133
+        ],
+        "precision": 30,
+        "trainingRows": 200
+      },
+      "specialist": {
+        "latestTrainingDate": "2024-12-02",
+        "mode": "temperature_bias",
+        "parameters": [
+          1.2253637089276526,
+          -0.3281605732580131,
+          -0.46330557599493494
+        ],
+        "precision": 1,
+        "trainingRows": 200
+      }
+    },
+    "denmark2": {
+      "partial": {
+        "latestTrainingDate": "2024-12-02",
+        "mode": "temperature_bias",
+        "parameters": [
+          0.9814968756706436,
+          -0.048280009513719545,
+          -0.0015930364244355992
+        ],
+        "precision": 30,
+        "trainingRows": 201
+      },
+      "specialist": {
+        "latestTrainingDate": "2024-12-02",
+        "mode": "temperature_bias",
+        "parameters": [
+          1.111074675052831,
+          -0.15570726928325662,
+          -0.07811082688541657
+        ],
+        "precision": 1,
+        "trainingRows": 201
+      }
+    },
+    "egypt": {
+      "partial": {
+        "latestTrainingDate": "2024-12-26",
+        "mode": "temperature_bias",
+        "parameters": [
+          1.0102093563378693,
+          -0.17422044206951923,
+          -0.09548216420798729
+        ],
+        "precision": 30,
+        "trainingRows": 309
+      },
+      "specialist": {
+        "latestTrainingDate": "2024-12-26",
+        "mode": "temperature_bias",
+        "parameters": [
+          1.28577288393539,
+          -0.4127861092915933,
+          -0.24900399426872122
+        ],
+        "precision": 1,
+        "trainingRows": 309
+      }
+    },
+    "eng1": {
+      "partial": {
+        "latestTrainingDate": "2024-12-26",
+        "mode": "temperature_bias",
+        "parameters": [
+          0.774223264662449,
+          0.14073031506925035,
+          0.07854528919589979
+        ],
+        "precision": 30,
+        "trainingRows": 730
+      },
+      "specialist": {
+        "latestTrainingDate": "2024-12-26",
+        "mode": "temperature_bias",
+        "parameters": [
+          0.6684687625932957,
+          0.24335497384199614,
+          0.1544751690526916
+        ],
+        "precision": 1,
+        "trainingRows": 730
+      }
+    },
+    "eng2": {
+      "partial": {
+        "latestTrainingDate": "2024-12-26",
+        "mode": "temperature_bias",
+        "parameters": [
+          0.6503393480900171,
+          0.11862939981734585,
+          0.03538191125718026
+        ],
+        "precision": 30,
+        "trainingRows": 733
+      },
+      "specialist": {
+        "latestTrainingDate": "2024-12-26",
+        "mode": "temperature_bias",
+        "parameters": [
+          0.6,
+          0.18540591639157325,
+          0.08314195542875483
+        ],
+        "precision": 1,
+        "trainingRows": 733
+      }
+    },
+    "estonia": {
+      "partial": {
+        "latestTrainingDate": "2024-11-09",
+        "mode": "temperature_bias",
+        "parameters": [
+          1.1071505463029605,
+          0.005851862198504364,
+          -0.09049462337074483
+        ],
+        "precision": 30,
+        "trainingRows": 332
+      },
+      "specialist": {
+        "latestTrainingDate": "2024-11-09",
+        "mode": "temperature_bias",
+        "parameters": [
+          1.2813081922535983,
+          -0.10524217699695952,
+          -0.21757649254136974
+        ],
+        "precision": 1,
+        "trainingRows": 332
+      }
+    },
+    "finland1": {
+      "partial": {
+        "latestTrainingDate": "2024-09-01",
+        "mode": "temperature_bias",
+        "parameters": [
+          0.8457220483106702,
+          0.06617362723449553,
+          -0.014250863663935449
+        ],
+        "precision": 30,
+        "trainingRows": 223
+      },
+      "specialist": {
+        "latestTrainingDate": "2024-09-01",
+        "mode": "temperature_bias",
+        "parameters": [
+          0.6672804592723905,
+          0.20864673239708278,
+          0.06630245780064194
+        ],
+        "precision": 1,
+        "trainingRows": 223
+      }
+    },
+    "finland2": {
+      "partial": {
+        "latestTrainingDate": "2024-10-19",
+        "mode": "temperature_bias",
+        "parameters": [
+          0.9062436403932598,
+          -0.07558289003916599,
+          0.03561425691588884
+        ],
+        "precision": 30,
+        "trainingRows": 228
+      },
+      "specialist": {
+        "latestTrainingDate": "2024-10-19",
+        "mode": "temperature_bias",
+        "parameters": [
+          0.95254101480218,
+          -0.14526123184284603,
+          0.04243329118264957
+        ],
+        "precision": 1,
+        "trainingRows": 228
+      }
+    },
+    "france1": {
+      "partial": {
+        "latestTrainingDate": "2024-12-18",
+        "mode": "temperature_bias",
+        "parameters": [
+          1.0153664598859269,
+          -0.054884330377594666,
+          0.04243685164593114
+        ],
+        "precision": 30,
+        "trainingRows": 390
+      },
+      "specialist": {
+        "latestTrainingDate": "2024-12-18",
+        "mode": "temperature_bias",
+        "parameters": [
+          1.1424631129529297,
+          -0.1401870988290662,
+          0.02937189446529091
+        ],
+        "precision": 1,
+        "trainingRows": 390
+      }
+    },
+    "france2": {
+      "partial": {
+        "latestTrainingDate": "2024-12-16",
+        "mode": "temperature_bias",
+        "parameters": [
+          0.8395230857973913,
+          0.06552764212241285,
+          -0.05169453587285968
+        ],
+        "precision": 30,
+        "trainingRows": 463
+      },
+      "specialist": {
+        "latestTrainingDate": "2024-12-16",
+        "mode": "temperature_bias",
+        "parameters": [
+          0.7465965014649837,
+          0.12335258204710045,
+          -0.03404055105638661
+        ],
+        "precision": 1,
+        "trainingRows": 463
+      }
+    },
+    "france3": {
+      "partial": {
+        "latestTrainingDate": "2024-12-14",
+        "mode": "temperature_bias",
+        "parameters": [
+          0.7512009752080557,
+          0.10574609141221902,
+          0.04054992699546343
+        ],
+        "precision": 30,
+        "trainingRows": 360
+      },
+      "specialist": {
+        "latestTrainingDate": "2024-12-14",
+        "mode": "temperature_bias",
+        "parameters": [
+          0.6,
+          0.25023952245761183,
+          0.1171684700710488
+        ],
+        "precision": 1,
+        "trainingRows": 360
+      }
+    },
+    "germany-north": {
+      "partial": {
+        "latestTrainingDate": "2024-12-14",
+        "mode": "temperature_bias",
+        "parameters": [
+          0.8225203403841379,
+          -0.008343462929142235,
+          0.008560059947871733
+        ],
+        "precision": 30,
+        "trainingRows": 435
+      },
+      "specialist": {
+        "latestTrainingDate": "2024-12-14",
+        "mode": "temperature_bias",
+        "parameters": [
+          0.7588858490373952,
+          0.040433987039912085,
+          0.04911933772508524
+        ],
+        "precision": 1,
+        "trainingRows": 435
+      }
+    },
+    "germany1": {
+      "partial": {
+        "latestTrainingDate": "2024-12-22",
+        "mode": "temperature_bias",
+        "parameters": [
+          1.009883046725505,
+          -0.12377875724636515,
+          -0.10889990884533794
+        ],
+        "precision": 30,
+        "trainingRows": 397
+      },
+      "specialist": {
+        "latestTrainingDate": "2024-12-22",
+        "mode": "temperature_bias",
+        "parameters": [
+          1.1952648098806122,
+          -0.35642858763169355,
+          -0.2718044717980466
+        ],
+        "precision": 1,
+        "trainingRows": 397
+      }
+    },
+    "germany2": {
+      "partial": {
+        "latestTrainingDate": "2024-12-22",
+        "mode": "temperature_bias",
+        "parameters": [
+          0.8033895870264399,
+          -0.043667209601152925,
+          -0.04526997400875819
+        ],
+        "precision": 30,
+        "trainingRows": 402
+      },
+      "specialist": {
+        "latestTrainingDate": "2024-12-22",
+        "mode": "temperature_bias",
+        "parameters": [
+          0.738114993039895,
+          -0.026771651787949786,
+          -0.04472995997984114
+        ],
+        "precision": 1,
+        "trainingRows": 402
+      }
+    },
+    "germany3": {
+      "partial": {
+        "latestTrainingDate": "2024-12-22",
+        "mode": "temperature_bias",
+        "parameters": [
+          0.7200462571043049,
+          0.08550769238821541,
+          -0.06602768746335143
+        ],
+        "precision": 30,
+        "trainingRows": 507
+      },
+      "specialist": {
+        "latestTrainingDate": "2024-12-22",
+        "mode": "temperature_bias",
+        "parameters": [
+          0.6,
+          0.17311395201444849,
+          -0.03701012159787211
+        ],
+        "precision": 1,
+        "trainingRows": 507
+      }
+    },
+    "greece1": {
+      "partial": {
+        "latestTrainingDate": "2024-12-23",
+        "mode": "temperature_bias",
+        "parameters": [
+          1.05896098939765,
+          -0.13589322783093877,
+          -0.001839758394631925
+        ],
+        "precision": 30,
+        "trainingRows": 256
+      },
+      "specialist": {
+        "latestTrainingDate": "2024-12-23",
+        "mode": "temperature_bias",
+        "parameters": [
+          1.322940828922527,
+          -0.4086544659625399,
+          -0.1273194273944308
+        ],
+        "precision": 1,
+        "trainingRows": 256
+      }
+    },
+    "greece2": {
+      "partial": {
+        "latestTrainingDate": "2024-12-23",
+        "mode": "temperature_bias",
+        "parameters": [
+          1.0288488949616745,
+          0.06878067931761923,
+          0.011053866802486193
+        ],
+        "precision": 30,
+        "trainingRows": 327
+      },
+      "specialist": {
+        "latestTrainingDate": "2024-12-23",
+        "mode": "temperature_bias",
+        "parameters": [
+          1.1326764987640423,
+          0.06175911272679037,
+          0.04953480225205789
+        ],
+        "precision": 1,
+        "trainingRows": 327
+      }
+    },
+    "holland1": {
+      "partial": {
+        "latestTrainingDate": "2024-12-22",
+        "mode": "temperature_bias",
+        "parameters": [
+          1.1540200212651999,
+          -0.104931582696921,
+          -0.09171673879006975
+        ],
+        "precision": 30,
+        "trainingRows": 407
+      },
+      "specialist": {
+        "latestTrainingDate": "2024-12-22",
+        "mode": "temperature_bias",
+        "parameters": [
+          1.410003027053709,
+          -0.3738040286697234,
+          -0.2802576646701914
+        ],
+        "precision": 1,
+        "trainingRows": 407
+      }
+    },
+    "holland2": {
+      "partial": {
+        "latestTrainingDate": "2024-12-23",
+        "mode": "temperature_bias",
+        "parameters": [
+          0.844926703588345,
+          -0.03312982965278724,
+          -0.08969429575055962
+        ],
+        "precision": 30,
+        "trainingRows": 524
+      },
+      "specialist": {
+        "latestTrainingDate": "2024-12-23",
+        "mode": "temperature_bias",
+        "parameters": [
+          0.8342321265398962,
+          -0.053648710876342626,
+          -0.11766071082850711
+        ],
+        "precision": 1,
+        "trainingRows": 524
+      }
+    },
+    "holland3": {
+      "partial": {
+        "latestTrainingDate": "2024-12-14",
+        "mode": "temperature_bias",
+        "parameters": [
+          0.9074062239520826,
+          -0.06496697073438126,
+          0.06331134274101563
+        ],
+        "precision": 30,
+        "trainingRows": 413
+      },
+      "specialist": {
+        "latestTrainingDate": "2024-12-14",
+        "mode": "temperature_bias",
+        "parameters": [
+          0.9080732732844408,
+          -0.07593975619445342,
+          0.08630272564162539
+        ],
+        "precision": 1,
+        "trainingRows": 413
+      }
+    },
+    "hungary1": {
+      "partial": {
+        "latestTrainingDate": "2024-12-15",
+        "mode": "temperature_bias",
+        "parameters": [
+          0.89210966087496,
+          0.07502558636984108,
+          0.04081400273206467
+        ],
+        "precision": 30,
+        "trainingRows": 260
+      },
+      "specialist": {
+        "latestTrainingDate": "2024-12-15",
+        "mode": "temperature_bias",
+        "parameters": [
+          0.7714246966024,
+          0.23891716895416817,
+          0.16308663646894436
+        ],
+        "precision": 1,
+        "trainingRows": 260
+      }
+    },
+    "hungary2": {
+      "partial": {
+        "latestTrainingDate": "2024-12-01",
+        "mode": "temperature_bias",
+        "parameters": [
+          0.9634704984353167,
+          0.05532627636111883,
+          -0.05694888390745605
+        ],
+        "precision": 30,
+        "trainingRows": 369
+      },
+      "specialist": {
+        "latestTrainingDate": "2024-12-01",
+        "mode": "temperature_bias",
+        "parameters": [
+          1.00979383735289,
+          0.04732851033229194,
+          -0.06908841636278343
+        ],
+        "precision": 1,
+        "trainingRows": 369
+      }
+    },
+    "india1": {
+      "partial": {
+        "latestTrainingDate": "2024-12-28",
+        "mode": "temperature_bias",
+        "parameters": [
+          1.03590832483112,
+          0.11803062839176456,
+          0.006238822857356342
+        ],
+        "precision": 30,
+        "trainingRows": 180
+      },
+      "specialist": {
+        "latestTrainingDate": "2024-12-28",
+        "mode": "temperature_bias",
+        "parameters": [
+          1.1724477005357057,
+          0.18431569755219326,
+          0.07388335338923516
+        ],
+        "precision": 1,
+        "trainingRows": 180
+      }
+    },
+    "ireland1": {
+      "partial": {
+        "latestTrainingDate": "2024-11-01",
+        "mode": "temperature_bias",
+        "parameters": [
+          0.9546692489633872,
+          0.02196386332540981,
+          -0.05302512138132604
+        ],
+        "precision": 30,
+        "trainingRows": 332
+      },
+      "specialist": {
+        "latestTrainingDate": "2024-11-01",
+        "mode": "temperature_bias",
+        "parameters": [
+          0.997210087925057,
+          0.0003701578744980537,
+          -0.07135794757628006
+        ],
+        "precision": 1,
+        "trainingRows": 332
+      }
+    },
+    "ireland2": {
+      "partial": {
+        "latestTrainingDate": "2024-10-18",
+        "mode": "temperature_bias",
+        "parameters": [
+          1.0182863437348437,
+          -0.06367264573168796,
+          -0.13892865511527963
+        ],
+        "precision": 30,
+        "trainingRows": 331
+      },
+      "specialist": {
+        "latestTrainingDate": "2024-10-18",
+        "mode": "temperature_bias",
+        "parameters": [
+          1.1915310366642804,
+          -0.23885514247341913,
+          -0.3030151255338075
+        ],
+        "precision": 1,
+        "trainingRows": 331
+      }
+    },
+    "italy1": {
+      "partial": {
+        "latestTrainingDate": "2024-12-28",
+        "mode": "temperature_bias",
+        "parameters": [
+          1.0985891142529662,
+          -0.16791689984236435,
+          -0.0862459354073415
+        ],
+        "precision": 30,
+        "trainingRows": 495
+      },
+      "specialist": {
+        "latestTrainingDate": "2024-12-28",
+        "mode": "temperature_bias",
+        "parameters": [
+          1.3247250801627568,
+          -0.3784647833812183,
+          -0.2073407330197697
+        ],
+        "precision": 1,
+        "trainingRows": 495
+      }
+    },
+    "italy19": {
+      "partial": {
+        "latestTrainingDate": "2024-12-23",
+        "mode": "temperature_bias",
+        "parameters": [
+          0.81617106548474,
+          -0.032963361968066325,
+          -0.05847785019897178
+        ],
+        "precision": 30,
+        "trainingRows": 426
+      },
+      "specialist": {
+        "latestTrainingDate": "2024-12-23",
+        "mode": "temperature_bias",
+        "parameters": [
+          0.7613644128488418,
+          -0.016690322830600006,
+          -0.0674430136268479
+        ],
+        "precision": 1,
+        "trainingRows": 426
+      }
+    },
+    "italy2": {
+      "partial": {
+        "latestTrainingDate": "2024-12-26",
+        "mode": "temperature_bias",
+        "parameters": [
+          0.6906615718411758,
+          -0.09112810474094385,
+          -0.17909762581645913
+        ],
+        "precision": 30,
+        "trainingRows": 499
+      },
+      "specialist": {
+        "latestTrainingDate": "2024-12-26",
+        "mode": "temperature_bias",
+        "parameters": [
+          0.6,
+          -0.11597473154011971,
+          -0.23188857930450998
+        ],
+        "precision": 1,
+        "trainingRows": 499
+      }
+    },
+    "italy3a": {
+      "partial": {
+        "latestTrainingDate": "2024-12-22",
+        "mode": "temperature_bias",
+        "parameters": [
+          0.9232020378756821,
+          -0.007451711776649166,
+          -0.020238683291793864
+        ],
+        "precision": 30,
+        "trainingRows": 519
+      },
+      "specialist": {
+        "latestTrainingDate": "2024-12-22",
+        "mode": "temperature_bias",
+        "parameters": [
+          0.9364794799626588,
+          -0.016825531568264187,
+          -0.02256714682520602
+        ],
+        "precision": 1,
+        "trainingRows": 519
+      }
+    },
+    "italy3b": {
+      "partial": {
+        "latestTrainingDate": "2024-12-22",
+        "mode": "temperature_bias",
+        "parameters": [
+          0.9558205310030842,
+          -0.08163076891602607,
+          -0.07537484893275033
+        ],
+        "precision": 30,
+        "trainingRows": 515
+      },
+      "specialist": {
+        "latestTrainingDate": "2024-12-22",
+        "mode": "temperature_bias",
+        "parameters": [
+          1.034047299284345,
+          -0.16008438951204207,
+          -0.1195941490502966
+        ],
+        "precision": 1,
+        "trainingRows": 515
+      }
+    },
+    "japan1": {
+      "partial": {
+        "latestTrainingDate": "2024-12-08",
+        "mode": "temperature_bias",
+        "parameters": [
+          0.6635741768524493,
+          0.0722963683562866,
+          -9.840523634561131e-05
+        ],
+        "precision": 30,
+        "trainingRows": 336
+      },
+      "specialist": {
+        "latestTrainingDate": "2024-12-08",
+        "mode": "temperature_bias",
+        "parameters": [
+          0.6,
+          0.14111708092823758,
+          0.05288837163912686
+        ],
+        "precision": 1,
+        "trainingRows": 336
+      }
+    },
+    "japan2": {
+      "partial": {
+        "latestTrainingDate": "2024-11-10",
+        "mode": "temperature_bias",
+        "parameters": [
+          0.8631125357497924,
+          0.054410269695865036,
+          0.07277231390127091
+        ],
+        "precision": 30,
+        "trainingRows": 780
+      },
+      "specialist": {
+        "latestTrainingDate": "2024-11-10",
+        "mode": "temperature_bias",
+        "parameters": [
+          0.8212617285203699,
+          0.09736557335768437,
+          0.11558088899373177
+        ],
+        "precision": 1,
+        "trainingRows": 780
+      }
+    },
+    "korea1": {
+      "partial": {
+        "latestTrainingDate": "2024-10-06",
+        "mode": "temperature_bias",
+        "parameters": [
+          0.6841945847634509,
+          0.07855330950737881,
+          -0.024324880895829952
+        ],
+        "precision": 30,
+        "trainingRows": 368
+      },
+      "specialist": {
+        "latestTrainingDate": "2024-10-06",
+        "mode": "temperature_bias",
+        "parameters": [
+          0.6,
+          0.15437218775623526,
+          0.01417045217048435
+        ],
+        "precision": 1,
+        "trainingRows": 368
+      }
+    },
+    "korea2": {
+      "partial": {
+        "latestTrainingDate": "2024-11-09",
+        "mode": "temperature_bias",
+        "parameters": [
+          0.8508580822105581,
+          0.004668214096827974,
+          -0.03927642097209893
+        ],
+        "precision": 30,
+        "trainingRows": 435
+      },
+      "specialist": {
+        "latestTrainingDate": "2024-11-09",
+        "mode": "temperature_bias",
+        "parameters": [
+          0.7921586700657444,
+          0.02157690866001916,
+          -0.02387659123037181
+        ],
+        "precision": 1,
+        "trainingRows": 435
+      }
+    },
+    "kuwait": {
+      "partial": {
+        "latestTrainingDate": "2024-11-06",
+        "mode": "temperature_bias",
+        "parameters": [
+          1.1973311384992469,
+          0.016027030608814174,
+          0.03172178687905167
+        ],
+        "precision": 30,
+        "trainingRows": 107
+      },
+      "specialist": {
+        "latestTrainingDate": "2024-11-06",
+        "mode": "temperature_bias",
+        "parameters": [
+          1.8,
+          -0.27104987660640645,
+          -0.09900903682722399
+        ],
+        "precision": 1,
+        "trainingRows": 107
+      }
+    },
+    "latvia": {
+      "partial": {
+        "latestTrainingDate": "2024-11-10",
+        "mode": "temperature_bias",
+        "parameters": [
+          1.1127376490983607,
+          -0.015450208323079294,
+          -0.0049043624167229355
+        ],
+        "precision": 30,
+        "trainingRows": 332
+      },
+      "specialist": {
+        "latestTrainingDate": "2024-11-10",
+        "mode": "temperature_bias",
+        "parameters": [
+          1.2320073441292283,
+          -0.1025743822009345,
+          -0.06111634451635525
+        ],
+        "precision": 1,
+        "trainingRows": 332
+      }
+    },
+    "lithuania": {
+      "partial": {
+        "latestTrainingDate": "2024-11-09",
+        "mode": "temperature_bias",
+        "parameters": [
+          1.0052505698360983,
+          -0.01656334386161328,
+          0.0030413218945175755
+        ],
+        "precision": 30,
+        "trainingRows": 331
+      },
+      "specialist": {
+        "latestTrainingDate": "2024-11-09",
+        "mode": "temperature_bias",
+        "parameters": [
+          1.0827706986489714,
+          -0.05306392525941384,
+          -0.0064002471500338885
+        ],
+        "precision": 1,
+        "trainingRows": 331
+      }
+    },
+    "morocco": {
+      "partial": {
+        "latestTrainingDate": "2024-12-28",
+        "mode": "temperature_bias",
+        "parameters": [
+          1.040371515147618,
+          -0.022598840155514166,
+          -0.07647732829983715
+        ],
+        "precision": 30,
+        "trainingRows": 320
+      },
+      "specialist": {
+        "latestTrainingDate": "2024-12-28",
+        "mode": "temperature_bias",
+        "parameters": [
+          1.2426105233612816,
+          -0.13812544662063367,
+          -0.13640745308860888
+        ],
+        "precision": 1,
+        "trainingRows": 320
+      }
+    },
+    "national": {
+      "partial": {
+        "latestTrainingDate": "2024-12-26",
+        "mode": "temperature_bias",
+        "parameters": [
+          0.7962012278638021,
+          0.011795993803269473,
+          -0.02822248032689211
+        ],
+        "precision": 30,
+        "trainingRows": 765
+      },
+      "specialist": {
+        "latestTrainingDate": "2024-12-26",
+        "mode": "temperature_bias",
+        "parameters": [
+          0.728473498980651,
+          0.053744127932860784,
+          -0.00910235428165002
+        ],
+        "precision": 1,
+        "trainingRows": 765
+      }
+    },
+    "north": {
+      "partial": {
+        "latestTrainingDate": "2024-12-26",
+        "mode": "temperature_bias",
+        "parameters": [
+          0.784011050504543,
+          0.14026868934519285,
+          0.1732113974635759
+        ],
+        "precision": 30,
+        "trainingRows": 756
+      },
+      "specialist": {
+        "latestTrainingDate": "2024-12-26",
+        "mode": "temperature_bias",
+        "parameters": [
+          0.682893305160352,
+          0.262704803559588,
+          0.2708114254661781
+        ],
+        "precision": 1,
+        "trainingRows": 756
+      }
+    },
+    "norway": {
+      "partial": {
+        "latestTrainingDate": "2024-12-01",
+        "mode": "temperature_bias",
+        "parameters": [
+          0.879388219078356,
+          0.16490813741378593,
+          0.10915868466018061
+        ],
+        "precision": 30,
+        "trainingRows": 437
+      },
+      "specialist": {
+        "latestTrainingDate": "2024-12-01",
+        "mode": "temperature_bias",
+        "parameters": [
+          0.7499479793257957,
+          0.3564430067170775,
+          0.2659831934540444
+        ],
+        "precision": 1,
+        "trainingRows": 437
+      }
+    },
+    "poland1": {
+      "partial": {
+        "latestTrainingDate": "2024-12-14",
+        "mode": "temperature_bias",
+        "parameters": [
+          0.7236581527065502,
+          0.002255099595018549,
+          -0.08300715856043683
+        ],
+        "precision": 30,
+        "trainingRows": 416
+      },
+      "specialist": {
+        "latestTrainingDate": "2024-12-14",
+        "mode": "temperature_bias",
+        "parameters": [
+          0.6,
+          0.06058776562991231,
+          -0.09307691434537096
+        ],
+        "precision": 1,
+        "trainingRows": 416
+      }
+    },
+    "poland2": {
+      "partial": {
+        "latestTrainingDate": "2024-12-12",
+        "mode": "temperature_bias",
+        "parameters": [
+          0.8167151641871047,
+          0.050128904748822666,
+          -0.0002611350045847532
+        ],
+        "precision": 30,
+        "trainingRows": 413
+      },
+      "specialist": {
+        "latestTrainingDate": "2024-12-12",
+        "mode": "temperature_bias",
+        "parameters": [
+          0.7048257569286751,
+          0.13329191116615863,
+          0.05090881058441862
+        ],
+        "precision": 1,
+        "trainingRows": 413
+      }
+    },
+    "portugal1": {
+      "partial": {
+        "latestTrainingDate": null,
+        "mode": "temperature_bias",
+        "parameters": [
+          0.9141850835907935,
+          0.012461652774025084,
+          -0.030427404561785953
+        ],
+        "precision": 30,
+        "trainingRows": 0
+      },
+      "specialist": null
+    },
+    "portugal2": {
+      "partial": {
+        "latestTrainingDate": "2024-12-22",
+        "mode": "temperature_bias",
+        "parameters": [
+          0.8439804895859019,
+          0.006429269413568392,
+          0.003702534343434527
+        ],
+        "precision": 30,
+        "trainingRows": 387
+      },
+      "specialist": {
+        "latestTrainingDate": "2024-12-22",
+        "mode": "temperature_bias",
+        "parameters": [
+          0.7607016249960138,
+          0.04672626468765902,
+          0.040194173529864936
+        ],
+        "precision": 1,
+        "trainingRows": 387
+      }
+    },
+    "premier": {
+      "partial": {
+        "latestTrainingDate": "2024-12-27",
+        "mode": "temperature_bias",
+        "parameters": [
+          1.0602716830860777,
+          -0.03457684027211058,
+          -0.07569276542354669
+        ],
+        "precision": 30,
+        "trainingRows": 498
+      },
+      "specialist": {
+        "latestTrainingDate": "2024-12-27",
+        "mode": "temperature_bias",
+        "parameters": [
+          1.2124476456857924,
+          -0.16813408094204174,
+          -0.17231111970940802
+        ],
+        "precision": 1,
+        "trainingRows": 498
+      }
+    },
+    "primera1": {
+      "partial": {
+        "latestTrainingDate": "2024-12-22",
+        "mode": "temperature_bias",
+        "parameters": [
+          0.8258924964726843,
+          0.019675046406842592,
+          -0.07896481796636111
+        ],
+        "precision": 30,
+        "trainingRows": 492
+      },
+      "specialist": {
+        "latestTrainingDate": "2024-12-22",
+        "mode": "temperature_bias",
+        "parameters": [
+          0.7470722790416797,
+          0.04542510465040736,
+          -0.10133073880379992
+        ],
+        "precision": 1,
+        "trainingRows": 492
+      }
+    },
+    "primera2": {
+      "partial": {
+        "latestTrainingDate": "2024-12-22",
+        "mode": "temperature_bias",
+        "parameters": [
+          0.7734482936524857,
+          0.045796589829396724,
+          -0.0686932487242815
+        ],
+        "precision": 30,
+        "trainingRows": 491
+      },
+      "specialist": {
+        "latestTrainingDate": "2024-12-22",
+        "mode": "temperature_bias",
+        "parameters": [
+          0.650866196799255,
+          0.10451587630959976,
+          -0.06839285628611234
+        ],
+        "precision": 1,
+        "trainingRows": 491
+      }
+    },
+    "romania1": {
+      "partial": {
+        "latestTrainingDate": "2024-12-23",
+        "mode": "temperature_bias",
+        "parameters": [
+          0.767003721701853,
+          -0.055586315180968744,
+          -0.29673248008511804
+        ],
+        "precision": 30,
+        "trainingRows": 366
+      },
+      "specialist": {
+        "latestTrainingDate": "2024-12-23",
+        "mode": "temperature_bias",
+        "parameters": [
+          0.6895815509270584,
+          -0.11056664029482667,
+          -0.4405849747673817
+        ],
+        "precision": 1,
+        "trainingRows": 366
+      }
+    },
+    "russia": {
+      "partial": {
+        "latestTrainingDate": "2024-12-08",
+        "mode": "temperature_bias",
+        "parameters": [
+          0.878997061896117,
+          -0.04031141402523638,
+          -0.139036864591467
+        ],
+        "precision": 30,
+        "trainingRows": 338
+      },
+      "specialist": {
+        "latestTrainingDate": "2024-12-08",
+        "mode": "temperature_bias",
+        "parameters": [
+          0.905421883204471,
+          -0.1132529097303763,
+          -0.22578026081659242
+        ],
+        "precision": 1,
+        "trainingRows": 338
+      }
+    },
+    "saudi1": {
+      "partial": {
+        "latestTrainingDate": "2024-12-07",
+        "mode": "temperature_bias",
+        "parameters": [
+          1.1715242939713484,
+          -0.04194631220009263,
+          -0.042529678701216114
+        ],
+        "precision": 30,
+        "trainingRows": 369
+      },
+      "specialist": {
+        "latestTrainingDate": "2024-12-07",
+        "mode": "temperature_bias",
+        "parameters": [
+          1.4340619830969672,
+          -0.23524743163906117,
+          -0.18674993412944596
+        ],
+        "precision": 1,
+        "trainingRows": 369
+      }
+    },
+    "saudi2": {
+      "partial": {
+        "latestTrainingDate": "2024-12-18",
+        "mode": "temperature_bias",
+        "parameters": [
+          0.8146941896007351,
+          0.041602874666609765,
+          -0.05186269977008592
+        ],
+        "precision": 30,
+        "trainingRows": 370
+      },
+      "specialist": {
+        "latestTrainingDate": "2024-12-18",
+        "mode": "temperature_bias",
+        "parameters": [
+          0.6897523787184373,
+          0.11228374050566703,
+          -0.030495125268342384
+        ],
+        "precision": 1,
+        "trainingRows": 370
+      }
+    },
+    "scot-champ": {
+      "partial": {
+        "latestTrainingDate": "2024-12-28",
+        "mode": "temperature_bias",
+        "parameters": [
+          0.9423501183159583,
+          0.04648169013222964,
+          -0.0797169613412675
+        ],
+        "precision": 30,
+        "trainingRows": 238
+      },
+      "specialist": {
+        "latestTrainingDate": "2024-12-28",
+        "mode": "temperature_bias",
+        "parameters": [
+          0.9891001162405648,
+          0.02892316438035009,
+          -0.12277142530457583
+        ],
+        "precision": 1,
+        "trainingRows": 238
+      }
+    },
+    "scot-premier": {
+      "partial": {
+        "latestTrainingDate": "2024-12-26",
+        "mode": "temperature_bias",
+        "parameters": [
+          1.054202422034582,
+          0.016167005549271925,
+          -0.04743958130451607
+        ],
+        "precision": 30,
+        "trainingRows": 280
+      },
+      "specialist": {
+        "latestTrainingDate": "2024-12-26",
+        "mode": "temperature_bias",
+        "parameters": [
+          1.2172107786935493,
+          -0.08452171567858106,
+          -0.10681851884508016
+        ],
+        "precision": 1,
+        "trainingRows": 280
+      }
+    },
+    "scot1": {
+      "partial": {
+        "latestTrainingDate": "2024-12-28",
+        "mode": "temperature_bias",
+        "parameters": [
+          0.9109709974166526,
+          0.038011616110015654,
+          -0.019279158591619362
+        ],
+        "precision": 30,
+        "trainingRows": 241
+      },
+      "specialist": {
+        "latestTrainingDate": "2024-12-28",
+        "mode": "temperature_bias",
+        "parameters": [
+          0.8876557915844744,
+          0.0757320290161744,
+          0.011866966696230568
+        ],
+        "precision": 1,
+        "trainingRows": 241
+      }
+    },
+    "scot2": {
+      "partial": {
+        "latestTrainingDate": "2024-12-28",
+        "mode": "temperature_bias",
+        "parameters": [
+          0.793842234714063,
+          0.11795389979569092,
+          -0.24029697162336547
+        ],
+        "precision": 30,
+        "trainingRows": 240
+      },
+      "specialist": {
+        "latestTrainingDate": "2024-12-28",
+        "mode": "temperature_bias",
+        "parameters": [
+          0.6182070737588081,
+          0.18687842126129947,
+          -0.3317463305717324
+        ],
+        "precision": 1,
+        "trainingRows": 240
+      }
+    },
+    "segunda1": {
+      "partial": {
+        "latestTrainingDate": "2024-12-22",
+        "mode": "temperature_bias",
+        "parameters": [
+          0.7818431589697058,
+          0.03662105973270148,
+          -0.11455106324175161
+        ],
+        "precision": 30,
+        "trainingRows": 399
+      },
+      "specialist": {
+        "latestTrainingDate": "2024-12-22",
+        "mode": "temperature_bias",
+        "parameters": [
+          0.6719272067597661,
+          0.07575190408167146,
+          -0.13748665008582472
+        ],
+        "precision": 1,
+        "trainingRows": 399
+      }
+    },
+    "segunda2": {
+      "partial": {
+        "latestTrainingDate": "2024-12-22",
+        "mode": "temperature_bias",
+        "parameters": [
+          1.0843363740280927,
+          0.03454894717921506,
+          0.01815723247386413
+        ],
+        "precision": 30,
+        "trainingRows": 400
+      },
+      "specialist": {
+        "latestTrainingDate": "2024-12-22",
+        "mode": "temperature_bias",
+        "parameters": [
+          1.2093532695650955,
+          -0.006187808736492537,
+          0.03883624380838734
+        ],
+        "precision": 1,
+        "trainingRows": 400
+      }
+    },
+    "segunda3": {
+      "partial": {
+        "latestTrainingDate": "2024-12-22",
+        "mode": "temperature_bias",
+        "parameters": [
+          0.7943387864942099,
+          0.04114384277566604,
+          -0.0002624204114634076
+        ],
+        "precision": 30,
+        "trainingRows": 397
+      },
+      "specialist": {
+        "latestTrainingDate": "2024-12-22",
+        "mode": "temperature_bias",
+        "parameters": [
+          0.6410791429435254,
+          0.13066370411282177,
+          0.03799974601200998
+        ],
+        "precision": 1,
+        "trainingRows": 397
+      }
+    },
+    "segunda4": {
+      "partial": {
+        "latestTrainingDate": "2024-12-22",
+        "mode": "temperature_bias",
+        "parameters": [
+          0.7246915314755865,
+          0.046634906082278535,
+          -0.08358424680295455
+        ],
+        "precision": 30,
+        "trainingRows": 388
+      },
+      "specialist": {
+        "latestTrainingDate": "2024-12-22",
+        "mode": "temperature_bias",
+        "parameters": [
+          0.6,
+          0.10444289393691976,
+          -0.11577308135943057
+        ],
+        "precision": 1,
+        "trainingRows": 388
+      }
+    },
+    "segunda5": {
+      "partial": {
+        "latestTrainingDate": "2024-12-22",
+        "mode": "temperature_bias",
+        "parameters": [
+          0.7515858253820631,
+          0.1498645561319263,
+          0.04393078235863638
+        ],
+        "precision": 30,
+        "trainingRows": 394
+      },
+      "specialist": {
+        "latestTrainingDate": "2024-12-22",
+        "mode": "temperature_bias",
+        "parameters": [
+          0.6,
+          0.2975284886084066,
+          0.11794201662572108
+        ],
+        "precision": 1,
+        "trainingRows": 394
+      }
+    },
+    "serbia1": {
+      "partial": {
+        "latestTrainingDate": "2024-12-26",
+        "mode": "temperature_bias",
+        "parameters": [
+          1.128032669830115,
+          0.07538781487728813,
+          0.06536682015603637
+        ],
+        "precision": 30,
+        "trainingRows": 353
+      },
+      "specialist": {
+        "latestTrainingDate": "2024-12-26",
+        "mode": "temperature_bias",
+        "parameters": [
+          1.2848590637094126,
+          0.05257963234758476,
+          0.09730098402681871
+        ],
+        "precision": 1,
+        "trainingRows": 353
+      }
+    },
+    "slovenia1": {
+      "partial": {
+        "latestTrainingDate": "2024-12-08",
+        "mode": "temperature_bias",
+        "parameters": [
+          0.9568459006879215,
+          -0.046447471037452094,
+          -0.029084009885990837
+        ],
+        "precision": 30,
+        "trainingRows": 240
+      },
+      "specialist": {
+        "latestTrainingDate": "2024-12-08",
+        "mode": "temperature_bias",
+        "parameters": [
+          1.060439200222846,
+          -0.14765898451715273,
+          -0.09108283983102851
+        ],
+        "precision": 1,
+        "trainingRows": 240
+      }
+    },
+    "south": {
+      "partial": {
+        "latestTrainingDate": "2024-12-26",
+        "mode": "temperature_bias",
+        "parameters": [
+          0.8181831855038709,
+          0.004254101097209328,
+          -0.025384508420879578
+        ],
+        "precision": 30,
+        "trainingRows": 746
+      },
+      "specialist": {
+        "latestTrainingDate": "2024-12-26",
+        "mode": "temperature_bias",
+        "parameters": [
+          0.761774818612519,
+          0.035430710936737525,
+          -0.00811635353728434
+        ],
+        "precision": 1,
+        "trainingRows": 746
+      }
+    },
+    "spain1": {
+      "partial": {
+        "latestTrainingDate": "2024-12-22",
+        "mode": "temperature_bias",
+        "parameters": [
+          1.099765578033727,
+          -0.10902995635173447,
+          -0.1515480760314305
+        ],
+        "precision": 30,
+        "trainingRows": 505
+      },
+      "specialist": {
+        "latestTrainingDate": "2024-12-22",
+        "mode": "temperature_bias",
+        "parameters": [
+          1.3462783740155013,
+          -0.31841180852742235,
+          -0.2826122020187724
+        ],
+        "precision": 1,
+        "trainingRows": 505
+      }
+    },
+    "spain2": {
+      "partial": {
+        "latestTrainingDate": "2024-12-22",
+        "mode": "temperature_bias",
+        "parameters": [
+          0.6705301038456409,
+          0.12613565229994514,
+          -0.17322369448889266
+        ],
+        "precision": 30,
+        "trainingRows": 616
+      },
+      "specialist": {
+        "latestTrainingDate": "2024-12-22",
+        "mode": "temperature_bias",
+        "parameters": [
+          0.6,
+          0.16874703250663073,
+          -0.20354889303236212
+        ],
+        "precision": 1,
+        "trainingRows": 616
+      }
+    },
+    "sweden1": {
+      "partial": {
+        "latestTrainingDate": "2024-11-10",
+        "mode": "temperature_bias",
+        "parameters": [
+          0.8249752747834361,
+          0.1276927911626568,
+          0.12815012469796594
+        ],
+        "precision": 30,
+        "trainingRows": 440
+      },
+      "specialist": {
+        "latestTrainingDate": "2024-11-10",
+        "mode": "temperature_bias",
+        "parameters": [
+          0.694092818897057,
+          0.307292286035757,
+          0.2755696292156433
+        ],
+        "precision": 1,
+        "trainingRows": 440
+      }
+    },
+    "sweden2": {
+      "partial": {
+        "latestTrainingDate": "2024-11-09",
+        "mode": "temperature_bias",
+        "parameters": [
+          0.7471784522421446,
+          0.0417925198108492,
+          -0.07795590397363697
+        ],
+        "precision": 30,
+        "trainingRows": 430
+      },
+      "specialist": {
+        "latestTrainingDate": "2024-11-09",
+        "mode": "temperature_bias",
+        "parameters": [
+          0.6,
+          0.13074524445624683,
+          -0.07500444855845627
+        ],
+        "precision": 1,
+        "trainingRows": 430
+      }
+    },
+    "swiss1": {
+      "partial": {
+        "latestTrainingDate": "2024-12-15",
+        "mode": "temperature_bias",
+        "parameters": [
+          0.8254455220705957,
+          0.025146318763946483,
+          -0.0832990851090019
+        ],
+        "precision": 30,
+        "trainingRows": 276
+      },
+      "specialist": {
+        "latestTrainingDate": "2024-12-15",
+        "mode": "temperature_bias",
+        "parameters": [
+          0.6776678845198288,
+          0.11930644064586707,
+          -0.08742456895703538
+        ],
+        "precision": 1,
+        "trainingRows": 276
+      }
+    },
+    "swiss2": {
+      "partial": {
+        "latestTrainingDate": "2024-12-14",
+        "mode": "temperature_bias",
+        "parameters": [
+          0.8440697199269656,
+          -0.03103551716677708,
+          -0.14164882689878966
+        ],
+        "precision": 30,
+        "trainingRows": 242
+      },
+      "specialist": {
+        "latestTrainingDate": "2024-12-14",
+        "mode": "temperature_bias",
+        "parameters": [
+          0.8441619852184914,
+          -0.10638010242751292,
+          -0.24684298920001163
+        ],
+        "precision": 1,
+        "trainingRows": 242
+      }
+    },
+    "thai1": {
+      "partial": {
+        "latestTrainingDate": "2024-12-22",
+        "mode": "temperature_bias",
+        "parameters": [
+          0.9774773864801367,
+          -0.07897097077215334,
+          -0.13680822589962607
+        ],
+        "precision": 30,
+        "trainingRows": 313
+      },
+      "specialist": {
+        "latestTrainingDate": "2024-12-22",
+        "mode": "temperature_bias",
+        "parameters": [
+          1.1704283074599924,
+          -0.32114732756315556,
+          -0.29064080883732873
+        ],
+        "precision": 1,
+        "trainingRows": 313
+      }
+    },
+    "turkey1": {
+      "partial": {
+        "latestTrainingDate": "2024-12-23",
+        "mode": "temperature_bias",
+        "parameters": [
+          1.1732184903999012,
+          -0.02453912118794231,
+          -0.12337640235156035
+        ],
+        "precision": 30,
+        "trainingRows": 479
+      },
+      "specialist": {
+        "latestTrainingDate": "2024-12-23",
+        "mode": "temperature_bias",
+        "parameters": [
+          1.4347629737295322,
+          -0.22288693981943533,
+          -0.2588439235379534
+        ],
+        "precision": 1,
+        "trainingRows": 479
+      }
+    },
+    "turkey2": {
+      "partial": {
+        "latestTrainingDate": "2024-12-23",
+        "mode": "temperature_bias",
+        "parameters": [
+          0.8461808936586989,
+          0.12225091011791785,
+          0.009279703566081252
+        ],
+        "precision": 30,
+        "trainingRows": 410
+      },
+      "specialist": {
+        "latestTrainingDate": "2024-12-23",
+        "mode": "temperature_bias",
+        "parameters": [
+          0.7642943260456571,
+          0.2192249260110429,
+          0.07588827646906349
+        ],
+        "precision": 1,
+        "trainingRows": 410
+      }
+    },
+    "wbelgium1": {
+      "partial": {
+        "latestTrainingDate": "2024-12-14",
+        "mode": "temperature_bias",
+        "parameters": [
+          1.2889245488081205,
+          0.2027333769476875,
+          0.029396348532818715
+        ],
+        "precision": 30,
+        "trainingRows": 112
+      },
+      "specialist": {
+        "latestTrainingDate": "2024-12-14",
+        "mode": "temperature_bias",
+        "parameters": [
+          1.8,
+          0.4148947709301207,
+          0.20425592776944113
+        ],
+        "precision": 1,
+        "trainingRows": 112
+      }
+    },
+    "wfrance1": {
+      "partial": {
+        "latestTrainingDate": "2024-12-14",
+        "mode": "temperature_bias",
+        "parameters": [
+          1.098900789627315,
+          0.06709292149536564,
+          0.017362824214076145
+        ],
+        "precision": 30,
+        "trainingRows": 162
+      },
+      "specialist": {
+        "latestTrainingDate": "2024-12-14",
+        "mode": "temperature_bias",
+        "parameters": [
+          1.2571597136616701,
+          0.0642745404089581,
+          0.04548240789961411
+        ],
+        "precision": 1,
+        "trainingRows": 162
+      }
+    },
+    "wgermany1": {
+      "partial": {
+        "latestTrainingDate": "2024-12-16",
+        "mode": "temperature_bias",
+        "parameters": [
+          1.1120950795331719,
+          -0.007666636108796166,
+          0.13588535192449155
+        ],
+        "precision": 30,
+        "trainingRows": 170
+      },
+      "specialist": {
+        "latestTrainingDate": "2024-12-16",
+        "mode": "temperature_bias",
+        "parameters": [
+          1.3167353094696175,
+          -0.0463950549242345,
+          0.24829271299929717
+        ],
+        "precision": 1,
+        "trainingRows": 170
+      }
+    },
+    "wsweden": {
+      "partial": {
+        "latestTrainingDate": "2024-11-09",
+        "mode": "temperature_bias",
+        "parameters": [
+          1.2405754129541842,
+          -0.021087209956039698,
+          0.049531932606607675
+        ],
+        "precision": 30,
+        "trainingRows": 328
+      },
+      "specialist": {
+        "latestTrainingDate": "2024-11-09",
+        "mode": "temperature_bias",
+        "parameters": [
+          1.4879935725836164,
+          -0.187492890268525,
+          -0.021885251939740356
+        ],
+        "precision": 1,
+        "trainingRows": 328
+      }
+    }
+  },
+  "planSha256": "7dc96791a116721b556ab9b55d7b285d2199656d12059f15fb2d4f4083bc0b5b",
+  "source": "charts",
+  "trainingSha256": "b8bcb6a7c29a6215e772ddd3e383f1b28c7033280f6bcd5ce87714921dbc7520"
+}

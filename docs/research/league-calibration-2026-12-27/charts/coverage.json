@@ -1,0 +1,2200 @@
+{
+  "attribution": {
+    "attribution": "Damir Devetak, Football Charts, Football Match Results and Goal Timing, 92 Leagues (2023–2026), 2026.12. Filtered, replayed and aggregated.",
+    "commit": "6c393d702874b64aaac22fd5927b10806cd5c84a",
+    "leagues": 92,
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "rawRows": 76805,
+    "repository": "https://github.com/ddevetak/football-results-dataset",
+    "sha256": {
+      "football_results.csv": "2717d7504cf263d69756365daea615bc11e4378026819e24bb4acbd28de18e9c",
+      "leagues.csv": "a527ab1d12cf1e46aba9def599aea7fd1a0c5bb58c4b858827b520519486896f"
+    }
+  },
+  "dependenciesSha256": "10901c162a77d467bffebe99c8fc3f108454d4b7e3f7f2d9047688841ddafbf4",
+  "eventIds": [
+    "home",
+    "draw",
+    "away",
+    "home-draw",
+    "away-draw",
+    "not-draw",
+    "both-yes",
+    "both-no",
+    "total-over-0.5",
+    "total-under-0.5",
+    "total-over-1.5",
+    "total-under-1.5",
+    "total-over-2.5",
+    "total-under-2.5",
+    "total-over-3.5",
+    "total-under-3.5",
+    "home-total-over-0.5",
+    "home-total-under-0.5",
+    "home-total-over-1.5",
+    "home-total-under-1.5",
+    "home-total-over-2.5",
+    "home-total-under-2.5",
+    "away-total-over-0.5",
+    "away-total-under-0.5",
+    "away-total-over-1.5",
+    "away-total-under-1.5",
+    "away-total-over-2.5",
+    "away-total-under-2.5",
+    "home-handicap--1.5",
+    "away-handicap--1.5",
+    "home-handicap--0.5",
+    "away-handicap--0.5",
+    "home-handicap-0.5",
+    "away-handicap-0.5",
+    "home-handicap-1.5",
+    "away-handicap-1.5"
+  ],
+  "leagues": {
+    "algir1": {
+      "accepted": 720,
+      "acceptedSha256": "5a6bf9ad8def5cac4cbc898847110039fc427eed170108b6501c3ff4b199d41f",
+      "ageDays": 204,
+      "appCode": null,
+      "archiveCode": null,
+      "country": "Algeria",
+      "excluded": {},
+      "files": [
+        "football_results.csv"
+      ],
+      "firstDate": "2023-09-15",
+      "lastDate": "2026-06-06",
+      "league": "algir1",
+      "name": "Ligue 1",
+      "raw": 720,
+      "replaySha256": "2736ca737f7e1f2acc2bccd07d820991ec00512c34551b2a32ccc7e4875a0a01",
+      "seasonCounts": {
+        "2023": 240,
+        "2024": 240,
+        "2025": 240
+      }
+    },
+    "australia": {
+      "accepted": 492,
+      "acceptedSha256": "afe78aa16003099f3a18b8d6d751cf2fb14dd3182ab3a5472d0b90209268f656",
+      "ageDays": 218,
+      "appCode": null,
+      "archiveCode": null,
+      "country": "Australia",
+      "excluded": {},
+      "files": [
+        "football_results.csv"
+      ],
+      "firstDate": "2023-10-20",
+      "lastDate": "2026-05-23",
+      "league": "australia",
+      "name": "A-League",
+      "raw": 492,
+      "replaySha256": "7da27a933386be535c545b343ec008a8ef6f017385f6fbbfa390e57737879902",
+      "seasonCounts": {
+        "2023": 162,
+        "2024": 169,
+        "2025": 161
+      }
+    },
+    "austria1": {
+      "accepted": 459,
+      "acceptedSha256": "44974c1ebfe1041ebb5afc937fad2dc2c193207131116174509e0cdbf4871b5e",
+      "ageDays": 216,
+      "appCode": null,
+      "archiveCode": "AUT",
+      "country": "Austria",
+      "excluded": {},
+      "files": [
+        "football_results.csv"
+      ],
+      "firstDate": "2023-07-28",
+      "lastDate": "2026-05-25",
+      "league": "austria1",
+      "name": "Bundesliga",
+      "raw": 459,
+      "replaySha256": "4ce55f7a3baca3d5c9897e16680bb6377743b2d71b92a7d0a1649d3dcb60e36b",
+      "seasonCounts": {
+        "2023": 132,
+        "2024": 132,
+        "2025": 195
+      }
+    },
+    "austria2": {
+      "accepted": 703,
+      "acceptedSha256": "0a6424c1a4a1c18ae77ac48d4a8309b56747107bef047e46c8534b82c8075440",
+      "ageDays": 227,
+      "appCode": null,
+      "archiveCode": null,
+      "country": "Austria",
+      "excluded": {},
+      "files": [
+        "football_results.csv"
+      ],
+      "firstDate": "2023-07-28",
+      "lastDate": "2026-05-14",
+      "league": "austria2",
+      "name": "2. Liga",
+      "raw": 703,
+      "replaySha256": "7947df6127cef92d764ea56b7e3d23d06299869ad8f846cac8a35c634ba5c046",
+      "seasonCounts": {
+        "2023": 240,
+        "2024": 240,
+        "2025": 223
+      }
+    },
+    "azer": {
+      "accepted": 558,
+      "acceptedSha256": "1b317c5bf4136312e112d9cd82a55f3b1a8ec0bf2def59e59b8fbdf1b3d289cf",
+      "ageDays": 213,
+      "appCode": null,
+      "archiveCode": null,
+      "country": "Azerbaijan",
+      "excluded": {
+        "missing_or_inconsistent_utc": 1
+      },
+      "files": [
+        "football_results.csv"
+      ],
+      "firstDate": "2023-08-04",
+      "lastDate": "2026-05-28",
+      "league": "azer",
+      "name": "Premier League",
+      "raw": 559,
+      "replaySha256": "a578acbaf9ae946535f98247238d2fed1ec0cad063852c9ac57bcea70ba0dc1b",
+      "seasonCounts": {
+        "2023": 180,
+        "2024": 180,
+        "2025": 198
+      }
+    },
+    "belgium1": {
+      "accepted": 799,
+      "acceptedSha256": "295ca51eaae2180a7725c76c184f911f34099dfc982b9cce246f437abc6bb4e3",
+      "ageDays": 217,
+      "appCode": null,
+      "archiveCode": "B1",
+      "country": "Belgium",
+      "excluded": {},
+      "files": [
+        "football_results.csv"
+      ],
+      "firstDate": "2023-07-28",
+      "lastDate": "2026-05-24",
+      "league": "belgium1",
+      "name": "Jupiler Pro League",
+      "raw": 799,
+      "replaySha256": "ba9076494ec3db6092d1b5099c4f983fe0033d0520bd275add70053eb252460a",
+      "seasonCounts": {
+        "2023": 240,
+        "2024": 240,
+        "2025": 319
+      }
+    },
+    "brazil1": {
+      "accepted": 1135,
+      "acceptedSha256": "b895ce8e27a29dae9236798223ecae3f4bbdeea0d9017a5a17650ae1ec1e2e29",
+      "ageDays": 385,
+      "appCode": "BSA",
+      "archiveCode": "BRA",
+      "country": "Brazil",
+      "excluded": {},
+      "files": [
+        "football_results.csv"
+      ],
+      "firstDate": "2023-04-15",
+      "lastDate": "2025-12-07",
+      "league": "brazil1",
+      "name": "Serie A Betano",
+      "raw": 1135,
+      "replaySha256": "8eb2ad08df8a5e9a90d04d9bfb062047ebd979066512ed607e0456f110fdd569",
+      "seasonCounts": {
+        "2023": 375,
+        "2024": 380,
+        "2025": 380
+      }
+    },
+    "brazil2": {
+      "accepted": 1133,
+      "acceptedSha256": "c612db9569671b8866d22e492eed24aead936c8214bcd082baa7e1ec08d1d0bc",
+      "ageDays": 399,
+      "appCode": null,
+      "archiveCode": null,
+      "country": "Brazil",
+      "excluded": {},
+      "files": [
+        "football_results.csv"
+      ],
+      "firstDate": "2023-04-14",
+      "lastDate": "2025-11-23",
+      "league": "brazil2",
+      "name": "Serie B Superbet",
+      "raw": 1133,
+      "replaySha256": "d3de5f74fe5d1c591d633303e3c562f63afc4d6815f497d109e60484bf161a59",
+      "seasonCounts": {
+        "2023": 380,
+        "2024": 373,
+        "2025": 380
+      }
+    },
+    "bulgaria1": {
+      "accepted": 773,
+      "acceptedSha256": "7f327847b947ab99e33574c6f1132d9b0c89a3795be88e0d00a81e249e5ff479",
+      "ageDays": 213,
+      "appCode": null,
+      "archiveCode": null,
+      "country": "Bulgaria",
+      "excluded": {},
+      "files": [
+        "football_results.csv"
+      ],
+      "firstDate": "2023-07-14",
+      "lastDate": "2026-05-28",
+      "league": "bulgaria1",
+      "name": "Parva liga",
+      "raw": 773,
+      "replaySha256": "e0e2169ae8e0d4d69abdbe843815f132c7a459f26977979b6b2de4b0ccb939ff",
+      "seasonCounts": {
+        "2023": 240,
+        "2024": 240,
+        "2025": 293
+      }
+    },
+    "cha": {
+      "accepted": 1660,
+      "acceptedSha256": "e6f865a15e3ff2b5c65ea63a15470a3e10c2ffe8f37f7aba0a0ca9cdc995be75",
+      "ageDays": 218,
+      "appCode": "ELC",
+      "archiveCode": "E1",
+      "country": "England",
+      "excluded": {},
+      "files": [
+        "football_results.csv"
+      ],
+      "firstDate": "2023-08-04",
+      "lastDate": "2026-05-23",
+      "league": "cha",
+      "name": "Championship",
+      "raw": 1660,
+      "replaySha256": "6c178651986eeca089fe9de7a779837253bd8fff0f86dc307480d8f9b9cc06df",
+      "seasonCounts": {
+        "2023": 552,
+        "2024": 552,
+        "2025": 556
+      }
+    },
+    "china": {
+      "accepted": 720,
+      "acceptedSha256": "a02d45e442a1eeaee3977734455f9321d528d57b24b35d3b56eca68f4ec72451",
+      "ageDays": 400,
+      "appCode": null,
+      "archiveCode": "CHN",
+      "country": "China",
+      "excluded": {},
+      "files": [
+        "football_results.csv"
+      ],
+      "firstDate": "2023-04-15",
+      "lastDate": "2025-11-22",
+      "league": "china",
+      "name": "Super League",
+      "raw": 720,
+      "replaySha256": "fb23bde38b14e3b1cc9971c11c9b20687f8aae79fea2a48d8d4e7d6071d837ac",
+      "seasonCounts": {
+        "2023": 240,
+        "2024": 240,
+        "2025": 240
+      }
+    },
+    "czech1": {
+      "accepted": 758,
+      "acceptedSha256": "40be9afb09e940266af4de59245994c0ac9b09125fb7eb39e74ce742b07110a9",
+      "ageDays": 210,
+      "appCode": null,
+      "archiveCode": null,
+      "country": "Czech Republic",
+      "excluded": {},
+      "files": [
+        "football_results.csv"
+      ],
+      "firstDate": "2023-07-22",
+      "lastDate": "2026-05-31",
+      "league": "czech1",
+      "name": "Chance Liga",
+      "raw": 758,
+      "replaySha256": "423eb60770896b7483164890d2b7ff9d9ac4e2d947392f38670dd4318efb3805",
+      "seasonCounts": {
+        "2023": 240,
+        "2024": 240,
+        "2025": 278
+      }
+    },
+    "czech2": {
+      "accepted": 720,
+      "acceptedSha256": "2380182197c55d9dade70cd48393f674156c4d252e10fcbbe716474554319c3a",
+      "ageDays": 218,
+      "appCode": null,
+      "archiveCode": null,
+      "country": "Czech Republic",
+      "excluded": {},
+      "files": [
+        "football_results.csv"
+      ],
+      "firstDate": "2023-07-21",
+      "lastDate": "2026-05-23",
+      "league": "czech2",
+      "name": "ChNL",
+      "raw": 720,
+      "replaySha256": "467e34abe3b5153b30888e9bbedbc7a13abcf5873575e5a478af7488857fda5e",
+      "seasonCounts": {
+        "2023": 240,
+        "2024": 240,
+        "2025": 240
+      }
+    },
+    "czech3a": {
+      "accepted": 752,
+      "acceptedSha256": "e181c478d362ad492a4d9b86ae98644869e84e36c136d6450faa5f8900b0b2e0",
+      "ageDays": 204,
+      "appCode": null,
+      "archiveCode": null,
+      "country": "Czech Republic",
+      "excluded": {},
+      "files": [
+        "football_results.csv"
+      ],
+      "firstDate": "2023-08-04",
+      "lastDate": "2026-06-06",
+      "league": "czech3a",
+      "name": "3. CFL - Group A",
+      "raw": 752,
+      "replaySha256": "c4d03866d2c15b064da5fef370dbcd32105c7dc0d3c456bac4bba1324fabc9bf",
+      "seasonCounts": {
+        "2023": 240,
+        "2024": 240,
+        "2025": 272
+      }
+    },
+    "czech3b": {
+      "accepted": 784,
+      "acceptedSha256": "f89068f157defd775fb7548910e3400e6773fea21a4565ade3a8ca5ef258623b",
+      "ageDays": 203,
+      "appCode": null,
+      "archiveCode": null,
+      "country": "Czech Republic",
+      "excluded": {},
+      "files": [
+        "football_results.csv"
+      ],
+      "firstDate": "2023-08-05",
+      "lastDate": "2026-06-07",
+      "league": "czech3b",
+      "name": "3. CFL - Group B",
+      "raw": 784,
+      "replaySha256": "54f5a12b18a164377308a411e05d7e70a486cda4e4aacfe40281e7e3be9ddd9f",
+      "seasonCounts": {
+        "2023": 240,
+        "2024": 272,
+        "2025": 272
+      }
+    },
+    "denmark1": {
+      "accepted": 456,
+      "acceptedSha256": "755026a99d46b3b5dd0a732d564b7b02b471c11f204ad83e6963ea5fed4a142f",
+      "ageDays": 224,
+      "appCode": null,
+      "archiveCode": "DNK",
+      "country": "Denmark",
+      "excluded": {},
+      "files": [
+        "football_results.csv"
+      ],
+      "firstDate": "2023-07-21",
+      "lastDate": "2026-05-17",
+      "league": "denmark1",
+      "name": "Superliga",
+      "raw": 456,
+      "replaySha256": "5b8b29d7d37647804cc9bd9d23efff954f5d390fa243f88b13454fa725e8e75d",
+      "seasonCounts": {
+        "2023": 132,
+        "2024": 132,
+        "2025": 192
+      }
+    },
+    "denmark2": {
+      "accepted": 456,
+      "acceptedSha256": "2cef4b1f7cad193a639ca6969563daf425922e86140701c2b0b3316973f337d3",
+      "ageDays": 210,
+      "appCode": null,
+      "archiveCode": null,
+      "country": "Denmark",
+      "excluded": {},
+      "files": [
+        "football_results.csv"
+      ],
+      "firstDate": "2023-07-21",
+      "lastDate": "2026-05-31",
+      "league": "denmark2",
+      "name": "1st Division",
+      "raw": 456,
+      "replaySha256": "e9478af831e7388a9844684b19a9dccfa80fdce3f742d3d7766e14f9f2c839ec",
+      "seasonCounts": {
+        "2023": 132,
+        "2024": 132,
+        "2025": 192
+      }
+    },
+    "egypt": {
+      "accepted": 781,
+      "acceptedSha256": "00b8e6d989f78598b5c8d5cfc036216c7448a9ef48475ba2c4e179a7c0d3a70c",
+      "ageDays": 212,
+      "appCode": null,
+      "archiveCode": null,
+      "country": "Egypt",
+      "excluded": {},
+      "files": [
+        "football_results.csv"
+      ],
+      "firstDate": "2023-09-18",
+      "lastDate": "2026-05-29",
+      "league": "egypt",
+      "name": "Premier League",
+      "raw": 781,
+      "replaySha256": "b35f3027149b6b33d299f1085c1ec81ec462c4c31ddfb5b452db7bd0880a40fe",
+      "seasonCounts": {
+        "2023": 306,
+        "2024": 153,
+        "2025": 322
+      }
+    },
+    "eng1": {
+      "accepted": 1661,
+      "acceptedSha256": "8cf1d66f11ba8d24f0516d9b9d3829b1a43442df6963567504259a9499f02865",
+      "ageDays": 217,
+      "appCode": null,
+      "archiveCode": "E2",
+      "country": "England",
+      "excluded": {},
+      "files": [
+        "football_results.csv"
+      ],
+      "firstDate": "2023-08-05",
+      "lastDate": "2026-05-24",
+      "league": "eng1",
+      "name": "League One",
+      "raw": 1661,
+      "replaySha256": "6f378f897a38c7d962580ca8d1cad45c7879a8090e34bc3cfc8b3637d2a15195",
+      "seasonCounts": {
+        "2023": 552,
+        "2024": 552,
+        "2025": 557
+      }
+    },
+    "eng2": {
+      "accepted": 1660,
+      "acceptedSha256": "d0381cafdeec468b96fbe302f630625a6d57a80aa921389868013ec43735f4f9",
+      "ageDays": 216,
+      "appCode": null,
+      "archiveCode": "E3",
+      "country": "England",
+      "excluded": {},
+      "files": [
+        "football_results.csv"
+      ],
+      "firstDate": "2023-08-05",
+      "lastDate": "2026-05-25",
+      "league": "eng2",
+      "name": "League Two",
+      "raw": 1660,
+      "replaySha256": "30e299994962974c11a2dbc8d98c0259a8a9eb4133aa3785cadc86d9abfe20e9",
+      "seasonCounts": {
+        "2023": 552,
+        "2024": 552,
+        "2025": 556
+      }
+    },
+    "estonia": {
+      "accepted": 540,
+      "acceptedSha256": "3076725a9f905e58512c067ff760c28ab30a9cf3004cb4510811d75f630123e1",
+      "ageDays": 414,
+      "appCode": null,
+      "archiveCode": null,
+      "country": "Estonia",
+      "excluded": {},
+      "files": [
+        "football_results.csv"
+      ],
+      "firstDate": "2023-03-03",
+      "lastDate": "2025-11-08",
+      "league": "estonia",
+      "name": "Meistriliiga",
+      "raw": 540,
+      "replaySha256": "a1b1679e99aafaf49616f0037b4ee89f0f186535cbd76668a5dc92e65e40568d",
+      "seasonCounts": {
+        "2023": 180,
+        "2024": 180,
+        "2025": 180
+      }
+    },
+    "finland1": {
+      "accepted": 396,
+      "acceptedSha256": "3d7a3089eefa566cb182b918ba14c5b5017ca5e5264353a4a92f0e7dc014ac67",
+      "ageDays": 483,
+      "appCode": null,
+      "archiveCode": "FIN",
+      "country": "Finland",
+      "excluded": {},
+      "files": [
+        "football_results.csv"
+      ],
+      "firstDate": "2023-04-05",
+      "lastDate": "2025-08-31",
+      "league": "finland1",
+      "name": "Veikkausliiga",
+      "raw": 396,
+      "replaySha256": "1cb4c4b33de38de20bcf9ed65f5ca30ad3a303997beef730833884d1e2a85870",
+      "seasonCounts": {
+        "2023": 132,
+        "2024": 132,
+        "2025": 132
+      }
+    },
+    "finland2": {
+      "accepted": 402,
+      "acceptedSha256": "2809ef9f22a968db9f42ebc660446e04daeebde7ae989981da4be34a10ad0429",
+      "ageDays": 435,
+      "appCode": null,
+      "archiveCode": null,
+      "country": "Finland",
+      "excluded": {},
+      "files": [
+        "football_results.csv"
+      ],
+      "firstDate": "2023-04-14",
+      "lastDate": "2025-10-18",
+      "league": "finland2",
+      "name": "Ykkonen",
+      "raw": 402,
+      "replaySha256": "1de5d7ee425c2b6137bfe5558ed112de286bb4b04e25ad45d7c99e63c9bc832e",
+      "seasonCounts": {
+        "2023": 132,
+        "2024": 135,
+        "2025": 135
+      }
+    },
+    "france1": {
+      "accepted": 920,
+      "acceptedSha256": "11f514592698d80fa8256152f546de5c9f3ed2072a8758b7e836d543a6756bed",
+      "ageDays": 212,
+      "appCode": "FL1",
+      "archiveCode": "F1",
+      "country": "France",
+      "excluded": {
+        "cross_division_fixture": 1
+      },
+      "files": [
+        "football_results.csv"
+      ],
+      "firstDate": "2023-08-11",
+      "lastDate": "2026-05-29",
+      "league": "france1",
+      "name": "Ligue 1",
+      "raw": 921,
+      "replaySha256": "393676c989ce49288118c012d22808a86707ada26bd7ade7c773fe45e3b5cf76",
+      "seasonCounts": {
+        "2023": 306,
+        "2024": 306,
+        "2025": 308
+      }
+    },
+    "france2": {
+      "accepted": 994,
+      "acceptedSha256": "e6d427833679c2a855c7bd170b5e0dd33dfaa35cfb54a047c3ef373a3578a931",
+      "ageDays": 217,
+      "appCode": null,
+      "archiveCode": "F2",
+      "country": "France",
+      "excluded": {
+        "cross_division_fixture": 1
+      },
+      "files": [
+        "football_results.csv"
+      ],
+      "firstDate": "2023-08-05",
+      "lastDate": "2026-05-24",
+      "league": "france2",
+      "name": "Ligue 2",
+      "raw": 995,
+      "replaySha256": "d2c280c64186f8559ce8b5e12fe94b8b6cb47d9e1b7e31403614d9d2c79de62d",
+      "seasonCounts": {
+        "2023": 380,
+        "2024": 306,
+        "2025": 308
+      }
+    },
+    "france3": {
+      "accepted": 850,
+      "acceptedSha256": "d657ffdb754c6b5508ca19183f4dc1b286e652ae9f10e37b46e1e56d20aee2de",
+      "ageDays": 226,
+      "appCode": null,
+      "archiveCode": null,
+      "country": "France",
+      "excluded": {},
+      "files": [
+        "football_results.csv"
+      ],
+      "firstDate": "2023-08-11",
+      "lastDate": "2026-05-15",
+      "league": "france3",
+      "name": "National",
+      "raw": 850,
+      "replaySha256": "085609ac86a88e56046a900bc3dc1deb8c61301af2ab7d8d1f24c689e6981a90",
+      "seasonCounts": {
+        "2023": 306,
+        "2024": 272,
+        "2025": 272
+      }
+    },
+    "germany-north": {
+      "accepted": 918,
+      "acceptedSha256": "15f8c0b31843a73ff0f89e7b8f7be54aeedfe16972c2c8ef954019fa0c926961",
+      "ageDays": 225,
+      "appCode": null,
+      "archiveCode": null,
+      "country": "Germany",
+      "excluded": {},
+      "files": [
+        "football_results.csv"
+      ],
+      "firstDate": "2023-07-28",
+      "lastDate": "2026-05-16",
+      "league": "germany-north",
+      "name": "Regionalliga North",
+      "raw": 918,
+      "replaySha256": "f71398517de637265fd2ad3c15973f1d217d9ec9cc9b90abf9d0dcdf83aecf02",
+      "seasonCounts": {
+        "2023": 306,
+        "2024": 306,
+        "2025": 306
+      }
+    },
+    "germany1": {
+      "accepted": 918,
+      "acceptedSha256": "0c6e9265f421dfb65e3fcdeed0dbd387c5375c77714e6f2f7f2964a4aa97c7a5",
+      "ageDays": 225,
+      "appCode": "BL1",
+      "archiveCode": "D1",
+      "country": "Germany",
+      "excluded": {
+        "cross_division_fixture": 1
+      },
+      "files": [
+        "football_results.csv"
+      ],
+      "firstDate": "2023-08-18",
+      "lastDate": "2026-05-16",
+      "league": "germany1",
+      "name": "Bundesliga",
+      "raw": 919,
+      "replaySha256": "7b46f5ae5e71a077c86b771a8b3c64587693a5a09eb5fc988db72c56dbf1a90a",
+      "seasonCounts": {
+        "2023": 306,
+        "2024": 306,
+        "2025": 306
+      }
+    },
+    "germany2": {
+      "accepted": 920,
+      "acceptedSha256": "c98df202f91e0d6bbbffb2704c91abe372df9fca2a985dfd3a165b706d8121a6",
+      "ageDays": 215,
+      "appCode": null,
+      "archiveCode": "D2",
+      "country": "Germany",
+      "excluded": {
+        "cross_division_fixture": 1
+      },
+      "files": [
+        "football_results.csv"
+      ],
+      "firstDate": "2023-07-28",
+      "lastDate": "2026-05-26",
+      "league": "germany2",
+      "name": "2. Bundesliga",
+      "raw": 921,
+      "replaySha256": "8ba640cdf16f0db0c4bbbafadf4fc506cf66ae14e6192005203fe89778222c0f",
+      "seasonCounts": {
+        "2023": 306,
+        "2024": 306,
+        "2025": 308
+      }
+    },
+    "germany3": {
+      "accepted": 1140,
+      "acceptedSha256": "c8ae989da3e4247818c6d52aa50da289a6782908976e12dc88da0effc17ec1db",
+      "ageDays": 225,
+      "appCode": null,
+      "archiveCode": null,
+      "country": "Germany",
+      "excluded": {},
+      "files": [
+        "football_results.csv"
+      ],
+      "firstDate": "2023-08-04",
+      "lastDate": "2026-05-16",
+      "league": "germany3",
+      "name": "3. Liga",
+      "raw": 1140,
+      "replaySha256": "bbed5d9b99eca2eb6832a03ca61814bcc96b69e66e1e6b956aa308cdc6a928f1",
+      "seasonCounts": {
+        "2023": 380,
+        "2024": 380,
+        "2025": 380
+      }
+    },
+    "greece1": {
+      "accepted": 600,
+      "acceptedSha256": "da831260d5e3b3322526fdd15325d91f95c171771c1d2c4e79302136f713e7ed",
+      "ageDays": 220,
+      "appCode": null,
+      "archiveCode": "G1",
+      "country": "Greece",
+      "excluded": {},
+      "files": [
+        "football_results.csv"
+      ],
+      "firstDate": "2023-08-18",
+      "lastDate": "2026-05-21",
+      "league": "greece1",
+      "name": "Super League",
+      "raw": 600,
+      "replaySha256": "e88e498147dede92fc4fa9c572ac7e3901985ad7b3e4f848c94e8fd29ec11546",
+      "seasonCounts": {
+        "2023": 182,
+        "2024": 182,
+        "2025": 236
+      }
+    },
+    "greece2": {
+      "accepted": 709,
+      "acceptedSha256": "23002b00d795229da5548131bd6b3f792fad2080f5287877d3a273f41c633db1",
+      "ageDays": 245,
+      "appCode": null,
+      "archiveCode": null,
+      "country": "Greece",
+      "excluded": {},
+      "files": [
+        "football_results.csv"
+      ],
+      "firstDate": "2023-09-23",
+      "lastDate": "2026-04-26",
+      "league": "greece2",
+      "name": "Super League 2",
+      "raw": 709,
+      "replaySha256": "7b4228931a064ab4ea809e8f1b223e853b583fb2edb5c634863a51377dd09b2b",
+      "seasonCounts": {
+        "2023": 264,
+        "2024": 180,
+        "2025": 265
+      }
+    },
+    "holland1": {
+      "accepted": 920,
+      "acceptedSha256": "21e57c09b06956f15682f9876d3a2d49282f7c41966a7163ad76a9569e678fa8",
+      "ageDays": 220,
+      "appCode": "DED",
+      "archiveCode": "N1",
+      "country": "Netherlands",
+      "excluded": {
+        "cross_division_fixture": 10
+      },
+      "files": [
+        "football_results.csv"
+      ],
+      "firstDate": "2023-08-11",
+      "lastDate": "2026-05-21",
+      "league": "holland1",
+      "name": "Eredivisie",
+      "raw": 930,
+      "replaySha256": "dda6570b2a6600c8a57285f22c8468451c3b826d19a2bd63b60788acc1b6c37b",
+      "seasonCounts": {
+        "2023": 306,
+        "2024": 306,
+        "2025": 308
+      }
+    },
+    "holland2": {
+      "accepted": 1140,
+      "acceptedSha256": "8612b03bd52112482912a51822e83ec9e8b65c5b9cfd713de909b0a7f81ad883",
+      "ageDays": 247,
+      "appCode": null,
+      "archiveCode": null,
+      "country": "Netherlands",
+      "excluded": {
+        "cross_division_fixture": 10
+      },
+      "files": [
+        "football_results.csv"
+      ],
+      "firstDate": "2023-08-11",
+      "lastDate": "2026-04-24",
+      "league": "holland2",
+      "name": "Eerste Divisie",
+      "raw": 1150,
+      "replaySha256": "8ee87de81395c96d9679759425d373e73511e1b9baece58c1ba825ec1a6c75cd",
+      "seasonCounts": {
+        "2023": 380,
+        "2024": 380,
+        "2025": 380
+      }
+    },
+    "holland3": {
+      "accepted": 932,
+      "acceptedSha256": "deff8581c2a37a5f5ecfbdffb8ea13f47ec9682f2b2188d72c5b689efeecc5f1",
+      "ageDays": 200,
+      "appCode": null,
+      "archiveCode": null,
+      "country": "Netherlands",
+      "excluded": {},
+      "files": [
+        "football_results.csv"
+      ],
+      "firstDate": "2023-08-19",
+      "lastDate": "2026-06-10",
+      "league": "holland3",
+      "name": "Tweede Divisie",
+      "raw": 932,
+      "replaySha256": "18aa71af92da3edcc881b5cec3d9abd914eb00ac39c13db4128b14f1c9423c17",
+      "seasonCounts": {
+        "2023": 306,
+        "2024": 306,
+        "2025": 320
+      }
+    },
+    "hungary1": {
+      "accepted": 594,
+      "acceptedSha256": "22e5664b41d50f30ebb705c078c666f8f5906057c586fc3e8185694c3e1da75d",
+      "ageDays": 225,
+      "appCode": null,
+      "archiveCode": null,
+      "country": "Hungary",
+      "excluded": {},
+      "files": [
+        "football_results.csv"
+      ],
+      "firstDate": "2023-07-28",
+      "lastDate": "2026-05-16",
+      "league": "hungary1",
+      "name": "NB I.",
+      "raw": 594,
+      "replaySha256": "6595fe9d25cd2a9afbd2b144208d0620429d0a606b560b917d961350421f9229",
+      "seasonCounts": {
+        "2023": 198,
+        "2024": 198,
+        "2025": 198
+      }
+    },
+    "hungary2": {
+      "accepted": 786,
+      "acceptedSha256": "67abf7cf8c7d0d205bd9145a982d76cce676d2fbeb8e373205fb0a21549d8fbf",
+      "ageDays": 224,
+      "appCode": null,
+      "archiveCode": null,
+      "country": "Hungary",
+      "excluded": {},
+      "files": [
+        "football_results.csv"
+      ],
+      "firstDate": "2023-07-30",
+      "lastDate": "2026-05-17",
+      "league": "hungary2",
+      "name": "Merkantil Bank Liga",
+      "raw": 786,
+      "replaySha256": "60bff317cffd707ed28724d2992772c6eb0c5d07a5a6e0e6882bdea0d6ce4e34",
+      "seasonCounts": {
+        "2023": 306,
+        "2024": 240,
+        "2025": 240
+      }
+    },
+    "india1": {
+      "accepted": 379,
+      "acceptedSha256": "e7bd4a65fe61a75d43422f93ea35f3a240849c1e90a9fa26733992de732b0e00",
+      "ageDays": 220,
+      "appCode": null,
+      "archiveCode": null,
+      "country": "India",
+      "excluded": {},
+      "files": [
+        "football_results.csv"
+      ],
+      "firstDate": "2023-09-21",
+      "lastDate": "2026-05-21",
+      "league": "india1",
+      "name": "ISL",
+      "raw": 379,
+      "replaySha256": "80558da36c7e70f78096f486fc31d42a3d35f2dca1f75116c97c570b1cbef464",
+      "seasonCounts": {
+        "2023": 132,
+        "2024": 156,
+        "2025": 91
+      }
+    },
+    "ireland1": {
+      "accepted": 540,
+      "acceptedSha256": "cc6b32dc1abd10541b5b063d64a265db9f8007578ed91e0d606c4d4f7580a861",
+      "ageDays": 421,
+      "appCode": null,
+      "archiveCode": "IRL",
+      "country": "Ireland",
+      "excluded": {},
+      "files": [
+        "football_results.csv"
+      ],
+      "firstDate": "2023-02-17",
+      "lastDate": "2025-11-01",
+      "league": "ireland1",
+      "name": "Premier Division",
+      "raw": 540,
+      "replaySha256": "cdc09f71af8e12b4dfafcbf49fb719392b79baa61c8627c3b2e4dad254065f85",
+      "seasonCounts": {
+        "2023": 180,
+        "2024": 180,
+        "2025": 180
+      }
+    },
+    "ireland2": {
+      "accepted": 539,
+      "acceptedSha256": "5d89b5ce5014db5b64902007c40c61466c5e586262bee7e4e1e1f6e9c33e4053",
+      "ageDays": 436,
+      "appCode": null,
+      "archiveCode": null,
+      "country": "Ireland",
+      "excluded": {},
+      "files": [
+        "football_results.csv"
+      ],
+      "firstDate": "2023-02-17",
+      "lastDate": "2025-10-17",
+      "league": "ireland2",
+      "name": "Division 1",
+      "raw": 539,
+      "replaySha256": "77fe72f8906443d51e784cc73995eee2bca690aaa807f7e7fe699d755ed8ff2d",
+      "seasonCounts": {
+        "2023": 180,
+        "2024": 180,
+        "2025": 179
+      }
+    },
+    "italy1": {
+      "accepted": 1140,
+      "acceptedSha256": "b4c03f89c0353102640e40c5a1165622b7e23c4f4277d4007e776e1954d3ee1c",
+      "ageDays": 217,
+      "appCode": "SA",
+      "archiveCode": "I1",
+      "country": "Italy",
+      "excluded": {},
+      "files": [
+        "football_results.csv"
+      ],
+      "firstDate": "2023-08-19",
+      "lastDate": "2026-05-24",
+      "league": "italy1",
+      "name": "Serie A",
+      "raw": 1140,
+      "replaySha256": "25a33c5c4ee01d7b36942fefbfcb89039f22edba72fedc2f1cf71c63a3f65ab8",
+      "seasonCounts": {
+        "2023": 380,
+        "2024": 380,
+        "2025": 380
+      }
+    },
+    "italy19": {
+      "accepted": 1068,
+      "acceptedSha256": "2b71a33581689a0b79427c4a0848699e77a321ef85e4c825c6e11eb0ea912935",
+      "ageDays": 219,
+      "appCode": null,
+      "archiveCode": null,
+      "country": "Italy",
+      "excluded": {},
+      "files": [
+        "football_results.csv"
+      ],
+      "firstDate": "2023-08-25",
+      "lastDate": "2026-05-22",
+      "league": "italy19",
+      "name": "Primavera 1",
+      "raw": 1068,
+      "replaySha256": "7b0efe792a5c288fc6bd3d24d24edcb6495c410870be07eef0de65431c759706",
+      "seasonCounts": {
+        "2023": 306,
+        "2024": 380,
+        "2025": 382
+      }
+    },
+    "italy2": {
+      "accepted": 1150,
+      "acceptedSha256": "b1da39cb00b0f630d4dd1486eeecb1ffbba25cc2475e7818cea5a49b37c38baa",
+      "ageDays": 212,
+      "appCode": null,
+      "archiveCode": "I2",
+      "country": "Italy",
+      "excluded": {},
+      "files": [
+        "football_results.csv"
+      ],
+      "firstDate": "2023-08-18",
+      "lastDate": "2026-05-29",
+      "league": "italy2",
+      "name": "Serie B",
+      "raw": 1150,
+      "replaySha256": "c9324dad68bf02a116f5973b6f419723ef8db779044d1199b82987f7b71ad8ff",
+      "seasonCounts": {
+        "2023": 380,
+        "2024": 380,
+        "2025": 390
+      }
+    },
+    "italy3a": {
+      "accepted": 1140,
+      "acceptedSha256": "73208b7a212aec4cab465ea82a4877c71fa6065ea859b55b0c1935398e8734aa",
+      "ageDays": 246,
+      "appCode": null,
+      "archiveCode": null,
+      "country": "Italy",
+      "excluded": {},
+      "files": [
+        "football_results.csv"
+      ],
+      "firstDate": "2023-09-03",
+      "lastDate": "2026-04-25",
+      "league": "italy3a",
+      "name": "Serie C - Group A",
+      "raw": 1140,
+      "replaySha256": "b1fdb3c1bb040180e7e1150a459330733cb2c6267d8fedf0815cf2ef5c69ea49",
+      "seasonCounts": {
+        "2023": 380,
+        "2024": 380,
+        "2025": 380
+      }
+    },
+    "italy3b": {
+      "accepted": 1117,
+      "acceptedSha256": "2bb0fea62970f6976766f1288858ed5cd7e163df9b8be2c9b7f63321b24b8fef",
+      "ageDays": 245,
+      "appCode": null,
+      "archiveCode": null,
+      "country": "Italy",
+      "excluded": {},
+      "files": [
+        "football_results.csv"
+      ],
+      "firstDate": "2023-09-01",
+      "lastDate": "2026-04-26",
+      "league": "italy3b",
+      "name": "Serie C - Group B",
+      "raw": 1117,
+      "replaySha256": "6fe2b230eee6d56c1a61915b69b6592cc3db0efc8dcfa3f2ef9f8430a247f56c",
+      "seasonCounts": {
+        "2023": 380,
+        "2024": 380,
+        "2025": 357
+      }
+    },
+    "japan1": {
+      "accepted": 873,
+      "acceptedSha256": "45e4f34d5f764293634bca44ac77531c5792fce951ba5243ea73a8304c2a1cd7",
+      "ageDays": 228,
+      "appCode": null,
+      "archiveCode": "JPN",
+      "country": "Japan",
+      "excluded": {},
+      "files": [
+        "football_results.csv"
+      ],
+      "firstDate": "2024-02-23",
+      "lastDate": "2026-05-13",
+      "league": "japan1",
+      "name": "J1 League",
+      "raw": 873,
+      "replaySha256": "d6eca3033f03b1a070929689f5fd5a2257b91bb9184ff7ea275da7f2d7358ae1",
+      "seasonCounts": {
+        "2024": 380,
+        "2025": 380,
+        "2026": 113
+      }
+    },
+    "japan2": {
+      "accepted": 1222,
+      "acceptedSha256": "636af74ea2909ef6a50b05117203e0ea2eaede8698a06edae64d1fd1c97dc6bc",
+      "ageDays": 393,
+      "appCode": null,
+      "archiveCode": null,
+      "country": "Japan",
+      "excluded": {},
+      "files": [
+        "football_results.csv"
+      ],
+      "firstDate": "2023-02-18",
+      "lastDate": "2025-11-29",
+      "league": "japan2",
+      "name": "J2 League",
+      "raw": 1222,
+      "replaySha256": "3eb7cc97ca3ae9677ac92ffa5a0f9a7c62829c89b364c0884a96e658e58ca8fb",
+      "seasonCounts": {
+        "2023": 462,
+        "2024": 380,
+        "2025": 380
+      }
+    },
+    "korea1": {
+      "accepted": 594,
+      "acceptedSha256": "5fbdf7c4335e144d7fd8f2a0746c7f63fc0b8d816dbbd2a7329d309d7c355e56",
+      "ageDays": 435,
+      "appCode": null,
+      "archiveCode": null,
+      "country": "South Korea",
+      "excluded": {},
+      "files": [
+        "football_results.csv"
+      ],
+      "firstDate": "2023-02-25",
+      "lastDate": "2025-10-18",
+      "league": "korea1",
+      "name": "K League 1",
+      "raw": 594,
+      "replaySha256": "d2c498b23e0987a66b47b42b27d5a9ca2c2b982140c435e7f54bc141130601ac",
+      "seasonCounts": {
+        "2023": 198,
+        "2024": 198,
+        "2025": 198
+      }
+    },
+    "korea2": {
+      "accepted": 741,
+      "acceptedSha256": "c850cd65afb6ecf76dacf79b0f8bd47fe05ee591b4ba8d37f06e8ff35371772a",
+      "ageDays": 399,
+      "appCode": null,
+      "archiveCode": null,
+      "country": "South Korea",
+      "excluded": {},
+      "files": [
+        "football_results.csv"
+      ],
+      "firstDate": "2023-03-01",
+      "lastDate": "2025-11-23",
+      "league": "korea2",
+      "name": "K League 2",
+      "raw": 741,
+      "replaySha256": "f0184f1c6d61606658889af5aa6d11c567065d12c98482af5e393892062689fb",
+      "seasonCounts": {
+        "2023": 234,
+        "2024": 234,
+        "2025": 273
+      }
+    },
+    "kuwait": {
+      "accepted": 278,
+      "acceptedSha256": "d7d7c9f0873bef4632a3f53869bddf0e15ad7102a4c906bf496ebfb928c017d0",
+      "ageDays": 181,
+      "appCode": null,
+      "archiveCode": null,
+      "country": "Kuwait",
+      "excluded": {},
+      "files": [
+        "football_results.csv"
+      ],
+      "firstDate": "2023-08-24",
+      "lastDate": "2026-06-29",
+      "league": "kuwait",
+      "name": "Premier League",
+      "raw": 278,
+      "replaySha256": "03d27c1b3804a6983fe00d144f9abf43509e09b9785e2d71c3c0f9da16a82557",
+      "seasonCounts": {
+        "2023": 90,
+        "2024": 90,
+        "2025": 98
+      }
+    },
+    "latvia": {
+      "accepted": 546,
+      "acceptedSha256": "c7bcb3e362a967c17c8644bff03c896bbdaeb46bd5a766001835c8612a9b8372",
+      "ageDays": 399,
+      "appCode": null,
+      "archiveCode": null,
+      "country": "Latvia",
+      "excluded": {},
+      "files": [
+        "football_results.csv"
+      ],
+      "firstDate": "2023-03-11",
+      "lastDate": "2025-11-23",
+      "league": "latvia",
+      "name": "Virsliga",
+      "raw": 546,
+      "replaySha256": "e1aa3df26b7f13b391f4c4eb6dbae76b5574bf905e468ee9f25995bb900927e0",
+      "seasonCounts": {
+        "2023": 182,
+        "2024": 182,
+        "2025": 182
+      }
+    },
+    "lithuania": {
+      "accepted": 540,
+      "acceptedSha256": "807fb5c31412ad30071006bee6f9ea44544d4cd98d79942164330c956d7f65b4",
+      "ageDays": 414,
+      "appCode": null,
+      "archiveCode": null,
+      "country": "Lithuania",
+      "excluded": {},
+      "files": [
+        "football_results.csv"
+      ],
+      "firstDate": "2023-03-03",
+      "lastDate": "2025-11-08",
+      "league": "lithuania",
+      "name": "A Lyga",
+      "raw": 540,
+      "replaySha256": "83acac3f1f00f6c8c5f98f785f9fc74c24f329b1e5ecdc71d2001aa5537f8942",
+      "seasonCounts": {
+        "2023": 180,
+        "2024": 180,
+        "2025": 180
+      }
+    },
+    "morocco": {
+      "accepted": 720,
+      "acceptedSha256": "4532fc6b136a4a5d746f547f9ffa19d5fbe176fcaa86a58705ec67be8d706130",
+      "ageDays": 175,
+      "appCode": null,
+      "archiveCode": null,
+      "country": "Morocco",
+      "excluded": {},
+      "files": [
+        "football_results.csv"
+      ],
+      "firstDate": "2023-08-25",
+      "lastDate": "2026-07-05",
+      "league": "morocco",
+      "name": "Botola Pro",
+      "raw": 720,
+      "replaySha256": "62c55c6b68de5263cee8cb293a2e3d7182b5f67c750705352d9f0c649611973e",
+      "seasonCounts": {
+        "2023": 240,
+        "2024": 240,
+        "2025": 240
+      }
+    },
+    "national": {
+      "accepted": 1657,
+      "acceptedSha256": "e5596bcd5584262de48d9d7904f0e2c7a567207c91c708528000d8ba4276ae1f",
+      "ageDays": 238,
+      "appCode": null,
+      "archiveCode": "EC",
+      "country": "England",
+      "excluded": {},
+      "files": [
+        "football_results.csv"
+      ],
+      "firstDate": "2023-08-05",
+      "lastDate": "2026-05-03",
+      "league": "national",
+      "name": "National League",
+      "raw": 1657,
+      "replaySha256": "4b67bd3cb46c205ce7b4a86e36450bb88c84b3307726ce2a453c90b7e83b65bd",
+      "seasonCounts": {
+        "2023": 552,
+        "2024": 552,
+        "2025": 553
+      }
+    },
+    "north": {
+      "accepted": 1661,
+      "acceptedSha256": "0d1fca5e71e8df3f3bb5ddeb18bc20c7f51b325cfd286aaaa0fb9d971171ccfc",
+      "ageDays": 232,
+      "appCode": null,
+      "archiveCode": null,
+      "country": "England",
+      "excluded": {},
+      "files": [
+        "football_results.csv"
+      ],
+      "firstDate": "2023-08-05",
+      "lastDate": "2026-05-09",
+      "league": "north",
+      "name": "National League North",
+      "raw": 1661,
+      "replaySha256": "132b26f4650fda90a0209a4f629290f66865de11167177d746c7b87f96334707",
+      "seasonCounts": {
+        "2023": 552,
+        "2024": 552,
+        "2025": 557
+      }
+    },
+    "norway": {
+      "accepted": 720,
+      "acceptedSha256": "4bd1f5841e787fb4688f51147f0a9b128e487c03f2b420470464a2178b6096ca",
+      "ageDays": 392,
+      "appCode": null,
+      "archiveCode": "NOR",
+      "country": "Norway",
+      "excluded": {},
+      "files": [
+        "football_results.csv"
+      ],
+      "firstDate": "2023-04-10",
+      "lastDate": "2025-11-30",
+      "league": "norway",
+      "name": "Eliteserien",
+      "raw": 720,
+      "replaySha256": "6e0f2b128a19b204e6997a5940b74f205c56e51a562e20fa6c586996e16d8661",
+      "seasonCounts": {
+        "2023": 240,
+        "2024": 240,
+        "2025": 240
+      }
+    },
+    "poland1": {
+      "accepted": 918,
+      "acceptedSha256": "8be47c5f0ad2d82cf7d2275780bed468d773c77d5b858b4ab112db0a2da35222",
+      "ageDays": 218,
+      "appCode": null,
+      "archiveCode": "POL",
+      "country": "Poland",
+      "excluded": {},
+      "files": [
+        "football_results.csv"
+      ],
+      "firstDate": "2023-07-21",
+      "lastDate": "2026-05-23",
+      "league": "poland1",
+      "name": "Ekstraklasa",
+      "raw": 918,
+      "replaySha256": "b5504d49d70a2f46808390a7b86598cdaba04d2f9d5824a716376337831f65f5",
+      "seasonCounts": {
+        "2023": 306,
+        "2024": 306,
+        "2025": 306
+      }
+    },
+    "poland2": {
+      "accepted": 920,
+      "acceptedSha256": "bb28c48d412b38ba667202a875fbbc4c0d816579a3ff13cfc72a54206ad8305c",
+      "ageDays": 210,
+      "appCode": null,
+      "archiveCode": null,
+      "country": "Poland",
+      "excluded": {},
+      "files": [
+        "football_results.csv"
+      ],
+      "firstDate": "2023-07-21",
+      "lastDate": "2026-05-31",
+      "league": "poland2",
+      "name": "Division 1",
+      "raw": 920,
+      "replaySha256": "4b929877762b2bab9c7eb7d27bed583392b555cea163db4bb34f759e2590f429",
+      "seasonCounts": {
+        "2023": 306,
+        "2024": 306,
+        "2025": 308
+      }
+    },
+    "portugal1": {
+      "accepted": 306,
+      "acceptedSha256": "5556f8e52a357931374345bc2ee5d01cb0111c32fe6e8a5429da2561659f6f77",
+      "ageDays": 225,
+      "appCode": "PPL",
+      "archiveCode": "P1",
+      "country": "Portugal",
+      "excluded": {
+        "cross_division_fixture": 2
+      },
+      "files": [
+        "football_results.csv"
+      ],
+      "firstDate": "2025-08-08",
+      "lastDate": "2026-05-16",
+      "league": "portugal1",
+      "name": "Liga Portugal",
+      "raw": 308,
+      "replaySha256": "1ba376fe193f52e3bbaab233003c3c3919b94b362455b70ca797a1a7db91a905",
+      "seasonCounts": {
+        "2025": 306
+      }
+    },
+    "portugal2": {
+      "accepted": 920,
+      "acceptedSha256": "ebfcf223c42aa7a294c277f198c0e9b7a5afdfa61006b393ee6590a9f1a0819f",
+      "ageDays": 211,
+      "appCode": null,
+      "archiveCode": null,
+      "country": "Portugal",
+      "excluded": {
+        "cross_division_fixture": 2
+      },
+      "files": [
+        "football_results.csv"
+      ],
+      "firstDate": "2023-08-12",
+      "lastDate": "2026-05-30",
+      "league": "portugal2",
+      "name": "Liga Portugal 2",
+      "raw": 922,
+      "replaySha256": "2e86869c8e56e787b5fa11318f2c2bc0e44e4c55af2b43742388b78fa19d3247",
+      "seasonCounts": {
+        "2023": 306,
+        "2024": 306,
+        "2025": 308
+      }
+    },
+    "premier": {
+      "accepted": 1140,
+      "acceptedSha256": "3d009613d4c0b40fe737783bf60482d1ccd5642a6e51167c69c57640311cf4e0",
+      "ageDays": 217,
+      "appCode": "PL",
+      "archiveCode": "E0",
+      "country": "England",
+      "excluded": {},
+      "files": [
+        "football_results.csv"
+      ],
+      "firstDate": "2023-08-11",
+      "lastDate": "2026-05-24",
+      "league": "premier",
+      "name": "Premier League",
+      "raw": 1140,
+      "replaySha256": "d87c4d9a9318123f6a562169d5ad85cdcdf73708f72fd0ccf89387007ce55d14",
+      "seasonCounts": {
+        "2023": 380,
+        "2024": 380,
+        "2025": 380
+      }
+    },
+    "primera1": {
+      "accepted": 1140,
+      "acceptedSha256": "bd5f5475a2b719deb971b49f24659fed2ad91512305e656604debb65cf4a5271",
+      "ageDays": 218,
+      "appCode": null,
+      "archiveCode": null,
+      "country": "Spain",
+      "excluded": {},
+      "files": [
+        "football_results.csv"
+      ],
+      "firstDate": "2023-08-26",
+      "lastDate": "2026-05-23",
+      "league": "primera1",
+      "name": "Primera RFEF - Group 1",
+      "raw": 1140,
+      "replaySha256": "fb1f71286674bab7ad7a5d42d2345fd2d067bbd4aea676964429ef63a9ed26d2",
+      "seasonCounts": {
+        "2023": 380,
+        "2024": 380,
+        "2025": 380
+      }
+    },
+    "primera2": {
+      "accepted": 1140,
+      "acceptedSha256": "6520e82cd0e568ea4031cc5f9c3d2d7e88172f5d643149c7fbde156ee21e10ba",
+      "ageDays": 217,
+      "appCode": null,
+      "archiveCode": null,
+      "country": "Spain",
+      "excluded": {},
+      "files": [
+        "football_results.csv"
+      ],
+      "firstDate": "2023-08-26",
+      "lastDate": "2026-05-24",
+      "league": "primera2",
+      "name": "Primera RFEF - Group 2",
+      "raw": 1140,
+      "replaySha256": "791184d96bb16881a1e594642b87e03f68395e8f2792937c1069aa4b94fb5a9a",
+      "seasonCounts": {
+        "2023": 380,
+        "2024": 380,
+        "2025": 380
+      }
+    },
+    "romania1": {
+      "accepted": 798,
+      "acceptedSha256": "0bbb97213fc1267a2de33a789ae2ef195fdff1ed3e90a9896bb9b5554b877ffe",
+      "ageDays": 209,
+      "appCode": null,
+      "archiveCode": "ROU",
+      "country": "Romania",
+      "excluded": {},
+      "files": [
+        "football_results.csv"
+      ],
+      "firstDate": "2023-07-14",
+      "lastDate": "2026-06-01",
+      "league": "romania1",
+      "name": "Liga 1",
+      "raw": 798,
+      "replaySha256": "7e4c468d31455c5bf3dba8dae287c4d0ff209aba5869acb34d2c0d8edd19bab7",
+      "seasonCounts": {
+        "2023": 240,
+        "2024": 240,
+        "2025": 318
+      }
+    },
+    "russia": {
+      "accepted": 724,
+      "acceptedSha256": "643b42d14621f708d59cebb7acefb684cd34c66544af01c3045e991f353ad570",
+      "ageDays": 218,
+      "appCode": null,
+      "archiveCode": "RUS",
+      "country": "Russia",
+      "excluded": {},
+      "files": [
+        "football_results.csv"
+      ],
+      "firstDate": "2023-07-21",
+      "lastDate": "2026-05-23",
+      "league": "russia",
+      "name": "Premier League",
+      "raw": 724,
+      "replaySha256": "e0753f45579c8c47b029b9686786cfc7a6ae49cded898f4eb8995ce7234da1d5",
+      "seasonCounts": {
+        "2023": 240,
+        "2024": 240,
+        "2025": 244
+      }
+    },
+    "saudi1": {
+      "accepted": 918,
+      "acceptedSha256": "24eaf70b99d23932d21c326363a822ca0c1d66830bffdf00b940f5433df47831",
+      "ageDays": 220,
+      "appCode": null,
+      "archiveCode": null,
+      "country": "Saudi Arabia",
+      "excluded": {},
+      "files": [
+        "football_results.csv"
+      ],
+      "firstDate": "2023-08-11",
+      "lastDate": "2026-05-21",
+      "league": "saudi1",
+      "name": "Saudi Professional League",
+      "raw": 918,
+      "replaySha256": "21df952686b6cbdb3e01516b120363702b72b67a6d7d22a400d1a214eb2d518b",
+      "seasonCounts": {
+        "2023": 306,
+        "2024": 306,
+        "2025": 306
+      }
+    },
+    "saudi2": {
+      "accepted": 919,
+      "acceptedSha256": "4aad37f962b5d0c7b9790829cf725105b2abf649a665079b4093be3a48e06b50",
+      "ageDays": 223,
+      "appCode": null,
+      "archiveCode": null,
+      "country": "Saudi Arabia",
+      "excluded": {},
+      "files": [
+        "football_results.csv"
+      ],
+      "firstDate": "2023-08-14",
+      "lastDate": "2026-05-18",
+      "league": "saudi2",
+      "name": "Division 1",
+      "raw": 919,
+      "replaySha256": "3da53432f6653cca68b0e29237e77d1cc5713d4f11f38c4b9195053e49c3e693",
+      "seasonCounts": {
+        "2023": 306,
+        "2024": 306,
+        "2025": 307
+      }
+    },
+    "scot-champ": {
+      "accepted": 541,
+      "acceptedSha256": "2d79193e489b0c79e21301071f5fae84cd9cb2a1fd6b08ff9470b95b01bba979",
+      "ageDays": 225,
+      "appCode": null,
+      "archiveCode": "SC1",
+      "country": "Scotland",
+      "excluded": {
+        "cross_division_fixture": 8
+      },
+      "files": [
+        "football_results.csv"
+      ],
+      "firstDate": "2023-08-04",
+      "lastDate": "2026-05-16",
+      "league": "scot-champ",
+      "name": "Championship",
+      "raw": 549,
+      "replaySha256": "f8fdb23a24c4ad5f981df6b90a99825b250e62e5bf810802bae07c9a369db434",
+      "seasonCounts": {
+        "2023": 180,
+        "2024": 180,
+        "2025": 181
+      }
+    },
+    "scot-premier": {
+      "accepted": 626,
+      "acceptedSha256": "81c0f0fbeb84462101686f3ae1412658dfc046a1d41e8a959881650a65410a98",
+      "ageDays": 216,
+      "appCode": null,
+      "archiveCode": "SC0",
+      "country": "Scotland",
+      "excluded": {
+        "cross_division_fixture": 4
+      },
+      "files": [
+        "football_results.csv"
+      ],
+      "firstDate": "2023-08-05",
+      "lastDate": "2026-05-25",
+      "league": "scot-premier",
+      "name": "Premiership",
+      "raw": 630,
+      "replaySha256": "caaccad09737639789686c62e9cae8f39a9175cbc8ee6098237204cd76438ec1",
+      "seasonCounts": {
+        "2023": 198,
+        "2024": 198,
+        "2025": 230
+      }
+    },
+    "scot1": {
+      "accepted": 540,
+      "acceptedSha256": "56a8b8e6022cb8da92ef5216bea7956ee959eb759b3cb75359d34977a3550b84",
+      "ageDays": 239,
+      "appCode": null,
+      "archiveCode": "SC2",
+      "country": "Scotland",
+      "excluded": {
+        "cross_division_fixture": 10
+      },
+      "files": [
+        "football_results.csv"
+      ],
+      "firstDate": "2023-08-05",
+      "lastDate": "2026-05-02",
+      "league": "scot1",
+      "name": "League One",
+      "raw": 550,
+      "replaySha256": "b10642a0f1b255b47202c06b68574a7d44cc81404cf332aa231b56f4422eaec8",
+      "seasonCounts": {
+        "2023": 180,
+        "2024": 180,
+        "2025": 180
+      }
+    },
+    "scot2": {
+      "accepted": 542,
+      "acceptedSha256": "549457896322142184808801daff86176faf806883fc0c449b29b6bd03052c93",
+      "ageDays": 225,
+      "appCode": null,
+      "archiveCode": "SC3",
+      "country": "Scotland",
+      "excluded": {
+        "cross_division_fixture": 6
+      },
+      "files": [
+        "football_results.csv"
+      ],
+      "firstDate": "2023-08-05",
+      "lastDate": "2026-05-16",
+      "league": "scot2",
+      "name": "League Two",
+      "raw": 548,
+      "replaySha256": "4f6383a05b32137a6a5cfeec6c73b79cfd49e54b276ceefa2eb76e00f11a3370",
+      "seasonCounts": {
+        "2023": 180,
+        "2024": 180,
+        "2025": 182
+      }
+    },
+    "segunda1": {
+      "accepted": 918,
+      "acceptedSha256": "b186466cfc4f0c291e8ff7b15250ba692b24fa6c67e35538a5355dd8d0ea4ba0",
+      "ageDays": 238,
+      "appCode": null,
+      "archiveCode": null,
+      "country": "Spain",
+      "excluded": {},
+      "files": [
+        "football_results.csv"
+      ],
+      "firstDate": "2023-09-02",
+      "lastDate": "2026-05-03",
+      "league": "segunda1",
+      "name": "Segunda Division B - Group 1",
+      "raw": 918,
+      "replaySha256": "6bbfc4777e4f2201f63865ed50398179f6f3436f1bd9c55f5b3bc7cf2a2e54d9",
+      "seasonCounts": {
+        "2023": 306,
+        "2024": 306,
+        "2025": 306
+      }
+    },
+    "segunda2": {
+      "accepted": 918,
+      "acceptedSha256": "aa2c7a0b0bc770545d882602ac19f0211ca0dad28379dde4b1d9778bba4ba86b",
+      "ageDays": 238,
+      "appCode": null,
+      "archiveCode": null,
+      "country": "Spain",
+      "excluded": {},
+      "files": [
+        "football_results.csv"
+      ],
+      "firstDate": "2023-09-03",
+      "lastDate": "2026-05-03",
+      "league": "segunda2",
+      "name": "Segunda Division B - Group 2",
+      "raw": 918,
+      "replaySha256": "162feb23b1ce09c851248ded126cd3085c3a14b92f3a86db9c663d94c444078c",
+      "seasonCounts": {
+        "2023": 306,
+        "2024": 306,
+        "2025": 306
+      }
+    },
+    "segunda3": {
+      "accepted": 918,
+      "acceptedSha256": "ce0449ac72c3a8226e23236db1a27790b3762975896ac3e489cdf1b02e5a0624",
+      "ageDays": 238,
+      "appCode": null,
+      "archiveCode": null,
+      "country": "Spain",
+      "excluded": {},
+      "files": [
+        "football_results.csv"
+      ],
+      "firstDate": "2023-09-02",
+      "lastDate": "2026-05-03",
+      "league": "segunda3",
+      "name": "Segunda Division B - Group 3",
+      "raw": 918,
+      "replaySha256": "e1052bb1b9a60d076cd84dd330531b750f12ec556511a78ff34e71137cfe1325",
+      "seasonCounts": {
+        "2023": 306,
+        "2024": 306,
+        "2025": 306
+      }
+    },
+    "segunda4": {
+      "accepted": 918,
+      "acceptedSha256": "0aafdcb7842f5054c9dbfb60ec2ab276f571741298e08dbbdd959f3cceb1fd40",
+      "ageDays": 238,
+      "appCode": null,
+      "archiveCode": null,
+      "country": "Spain",
+      "excluded": {},
+      "files": [
+        "football_results.csv"
+      ],
+      "firstDate": "2023-09-02",
+      "lastDate": "2026-05-03",
+      "league": "segunda4",
+      "name": "Segunda Division B - Group 4",
+      "raw": 918,
+      "replaySha256": "77821a74d7cb56cb070e7e420b2f1db28b8354e93d77a42515afc9f68a06cca5",
+      "seasonCounts": {
+        "2023": 306,
+        "2024": 306,
+        "2025": 306
+      }
+    },
+    "segunda5": {
+      "accepted": 918,
+      "acceptedSha256": "f821f4cba70ae1328da08ac0bcb1ee7357caf41ad52d8f1b92f9f3ea4ec5fe27",
+      "ageDays": 238,
+      "appCode": null,
+      "archiveCode": null,
+      "country": "Spain",
+      "excluded": {},
+      "files": [
+        "football_results.csv"
+      ],
+      "firstDate": "2023-09-02",
+      "lastDate": "2026-05-03",
+      "league": "segunda5",
+      "name": "Segunda Division B - Group 5",
+      "raw": 918,
+      "replaySha256": "106b476e7b8dda028f5094c874513e67465a16e8726cbb7755d1985b144f06a7",
+      "seasonCounts": {
+        "2023": 306,
+        "2024": 306,
+        "2025": 306
+      }
+    },
+    "serbia1": {
+      "accepted": 776,
+      "acceptedSha256": "70ad7ea7cd25713310ebc16d7a1b1ece22d7eb6599efc296e33516ded1656e52",
+      "ageDays": 217,
+      "appCode": null,
+      "archiveCode": null,
+      "country": "Serbia",
+      "excluded": {},
+      "files": [
+        "football_results.csv"
+      ],
+      "firstDate": "2023-07-29",
+      "lastDate": "2026-05-24",
+      "league": "serbia1",
+      "name": "Serbia",
+      "raw": 776,
+      "replaySha256": "a409881f4acc6b187ecba2308c9977ad0886079de063f65801ce45ad35f34f05",
+      "seasonCounts": {
+        "2023": 240,
+        "2024": 240,
+        "2025": 296
+      }
+    },
+    "slovenia1": {
+      "accepted": 524,
+      "acceptedSha256": "083b9b5f30e4a133d42985ea86bc56af3d06ba84acc6536e66a1d0785557c098",
+      "ageDays": 210,
+      "appCode": null,
+      "archiveCode": null,
+      "country": "Slovenia",
+      "excluded": {},
+      "files": [
+        "football_results.csv"
+      ],
+      "firstDate": "2023-07-22",
+      "lastDate": "2026-05-31",
+      "league": "slovenia1",
+      "name": "Prva liga",
+      "raw": 524,
+      "replaySha256": "0bd30c92518e84b63f17ed355b8d3ed5b2d18217b8e0ac4f006a97f7309e06c6",
+      "seasonCounts": {
+        "2023": 180,
+        "2024": 180,
+        "2025": 164
+      }
+    },
+    "south": {
+      "accepted": 1654,
+      "acceptedSha256": "901081da21b56be1586d4bf4467a09c23f430ab99ff3b5aad7fff2277908e4ab",
+      "ageDays": 239,
+      "appCode": null,
+      "archiveCode": null,
+      "country": "England",
+      "excluded": {},
+      "files": [
+        "football_results.csv"
+      ],
+      "firstDate": "2023-08-05",
+      "lastDate": "2026-05-02",
+      "league": "south",
+      "name": "National League South",
+      "raw": 1654,
+      "replaySha256": "2954055e3cd0b434164cf4abc3f29ad7ca4fb2d5b08bcaf1d5105b2e2e32c8fa",
+      "seasonCounts": {
+        "2023": 550,
+        "2024": 549,
+        "2025": 555
+      }
+    },
+    "spain1": {
+      "accepted": 1140,
+      "acceptedSha256": "0ac49251ef0e3d544689b1ae2d4d3f3a38a83331076d51e0f9c233bd031d4cfa",
+      "ageDays": 217,
+      "appCode": "PD",
+      "archiveCode": "SP1",
+      "country": "Spain",
+      "excluded": {},
+      "files": [
+        "football_results.csv"
+      ],
+      "firstDate": "2023-08-11",
+      "lastDate": "2026-05-24",
+      "league": "spain1",
+      "name": "La Liga",
+      "raw": 1140,
+      "replaySha256": "bb12fdccac245eafb9415dc4289f2c6b43070653adf22e5d987ed723fd40cf89",
+      "seasonCounts": {
+        "2023": 380,
+        "2024": 380,
+        "2025": 380
+      }
+    },
+    "spain2": {
+      "accepted": 1392,
+      "acceptedSha256": "962f6e8278e44018490aa2639b10f72a802377be3361eb1452b7d13b03ce7ff8",
+      "ageDays": 190,
+      "appCode": null,
+      "archiveCode": "SP2",
+      "country": "Spain",
+      "excluded": {},
+      "files": [
+        "football_results.csv"
+      ],
+      "firstDate": "2023-08-11",
+      "lastDate": "2026-06-20",
+      "league": "spain2",
+      "name": "La Liga2",
+      "raw": 1392,
+      "replaySha256": "654e7652324f35373540e03f84b6d4f17b07476ec1129538e80b9a1a384bf025",
+      "seasonCounts": {
+        "2023": 462,
+        "2024": 462,
+        "2025": 468
+      }
+    },
+    "sweden1": {
+      "accepted": 720,
+      "acceptedSha256": "15091400cabc36ad479b3d3e276f8d5ffe980815b215a95618784afaae8675fe",
+      "ageDays": 413,
+      "appCode": null,
+      "archiveCode": "SWE",
+      "country": "Sweden",
+      "excluded": {},
+      "files": [
+        "football_results.csv"
+      ],
+      "firstDate": "2023-04-01",
+      "lastDate": "2025-11-09",
+      "league": "sweden1",
+      "name": "Allsvenskan",
+      "raw": 720,
+      "replaySha256": "db4993ef0ba6d306bfbbc4583e16f15a8964303ada8cc9c4562fe629c6b22f90",
+      "seasonCounts": {
+        "2023": 240,
+        "2024": 240,
+        "2025": 240
+      }
+    },
+    "sweden2": {
+      "accepted": 720,
+      "acceptedSha256": "dee87f5ec0a52059859f6d47a766f11e764926bc8f4af4972756ce8221e5106e",
+      "ageDays": 414,
+      "appCode": null,
+      "archiveCode": null,
+      "country": "Sweden",
+      "excluded": {},
+      "files": [
+        "football_results.csv"
+      ],
+      "firstDate": "2023-04-01",
+      "lastDate": "2025-11-08",
+      "league": "sweden2",
+      "name": "Superettan",
+      "raw": 720,
+      "replaySha256": "665cc8b37888df7f33b580c37e30e457a248373fcc0fa89f33ba931a78bb3d79",
+      "seasonCounts": {
+        "2023": 240,
+        "2024": 240,
+        "2025": 240
+      }
+    },
+    "swiss1": {
+      "accepted": 625,
+      "acceptedSha256": "af486a97ddcafcb8a14726aa9325b2201c10a7f720ac9972213b2d78aa41f0d1",
+      "ageDays": 223,
+      "appCode": null,
+      "archiveCode": "SWZ",
+      "country": "Switzerland",
+      "excluded": {},
+      "files": [
+        "football_results.csv"
+      ],
+      "firstDate": "2023-07-22",
+      "lastDate": "2026-05-18",
+      "league": "swiss1",
+      "name": "Super League",
+      "raw": 625,
+      "replaySha256": "e68a95baf746430b920bafdb2c938edbebcf13da463e22eceb5f7ca4cf3eef37",
+      "seasonCounts": {
+        "2023": 198,
+        "2024": 198,
+        "2025": 229
+      }
+    },
+    "swiss2": {
+      "accepted": 540,
+      "acceptedSha256": "8afa9ad645779c6f1283c91a829d76c1a5eadaba5843ec342100f6c219133bd0",
+      "ageDays": 226,
+      "appCode": null,
+      "archiveCode": null,
+      "country": "Switzerland",
+      "excluded": {},
+      "files": [
+        "football_results.csv"
+      ],
+      "firstDate": "2023-07-21",
+      "lastDate": "2026-05-15",
+      "league": "swiss2",
+      "name": "Challenge League",
+      "raw": 540,
+      "replaySha256": "2ea0a81cec1025ad4fde5a80e490f7a1c80a5edc91ac1fda95507125b644bfbb",
+      "seasonCounts": {
+        "2023": 180,
+        "2024": 180,
+        "2025": 180
+      }
+    },
+    "thai1": {
+      "accepted": 720,
+      "acceptedSha256": "11567bf7935973ed1510e8f5e7d54e07eb98c34f9c12d1665ade11d288daec8c",
+      "ageDays": 231,
+      "appCode": null,
+      "archiveCode": null,
+      "country": "Thailand",
+      "excluded": {},
+      "files": [
+        "football_results.csv"
+      ],
+      "firstDate": "2023-08-11",
+      "lastDate": "2026-05-10",
+      "league": "thai1",
+      "name": "Thai League 1",
+      "raw": 720,
+      "replaySha256": "2e8b9062338b2d62f731b1fa4293bc32baf95fc190e3fb2bd4e4a0eb958bc5a1",
+      "seasonCounts": {
+        "2023": 240,
+        "2024": 240,
+        "2025": 240
+      }
+    },
+    "turkey1": {
+      "accepted": 1028,
+      "acceptedSha256": "597847866fddc6431f5d81272f51a3ba8889716d838b66c5917a8356cb6885c7",
+      "ageDays": 224,
+      "appCode": null,
+      "archiveCode": "T1",
+      "country": "Turkey",
+      "excluded": {},
+      "files": [
+        "football_results.csv"
+      ],
+      "firstDate": "2023-08-11",
+      "lastDate": "2026-05-17",
+      "league": "turkey1",
+      "name": "Super Lig",
+      "raw": 1028,
+      "replaySha256": "8eb22926914821359060fb111508837f01a1a5806c1a240baa480a8be03ee77d",
+      "seasonCounts": {
+        "2023": 380,
+        "2024": 342,
+        "2025": 306
+      }
+    },
+    "turkey2": {
+      "accepted": 1070,
+      "acceptedSha256": "c9aa68f829875d4a42e96d526f843b69878ad88a7dfb28b350c075681ec9aed3",
+      "ageDays": 217,
+      "appCode": null,
+      "archiveCode": null,
+      "country": "Turkey",
+      "excluded": {},
+      "files": [
+        "football_results.csv"
+      ],
+      "firstDate": "2023-08-11",
+      "lastDate": "2026-05-24",
+      "league": "turkey2",
+      "name": "1. Lig",
+      "raw": 1070,
+      "replaySha256": "e3c331e83fcf7a4b34ce6c0240ec984f99fce4e2b96ccca70124fa3cab0bc261",
+      "seasonCounts": {
+        "2023": 306,
+        "2024": 380,
+        "2025": 384
+      }
+    },
+    "wbelgium1": {
+      "accepted": 282,
+      "acceptedSha256": "3334617d212c9d04a293395138ce6cee4539d0c7286aecda371ee3617c3386f9",
+      "ageDays": 218,
+      "appCode": null,
+      "archiveCode": null,
+      "country": "Belgium",
+      "excluded": {},
+      "files": [
+        "football_results.csv"
+      ],
+      "firstDate": "2023-08-25",
+      "lastDate": "2026-05-23",
+      "league": "wbelgium1",
+      "name": "Super League Women",
+      "raw": 282,
+      "replaySha256": "061641f68e274235c7cc35968b282e886665ef9e5cf764b8c02c102361d5140b",
+      "seasonCounts": {
+        "2023": 90,
+        "2024": 84,
+        "2025": 108
+      }
+    },
+    "wfrance1": {
+      "accepted": 395,
+      "acceptedSha256": "01704451bedf3a057bc72f7bd66884499177091efa3543649906a7aa40197810",
+      "ageDays": 212,
+      "appCode": null,
+      "archiveCode": null,
+      "country": "France",
+      "excluded": {
+        "missing_or_inconsistent_utc": 4
+      },
+      "files": [
+        "football_results.csv"
+      ],
+      "firstDate": "2023-09-15",
+      "lastDate": "2026-05-29",
+      "league": "wfrance1",
+      "name": "Division 1 Women",
+      "raw": 399,
+      "replaySha256": "41c664bd0f11b74e9a213c0970b353bd1f8420ea90b77f35b742756f0f54ab6d",
+      "seasonCounts": {
+        "2023": 132,
+        "2024": 132,
+        "2025": 131
+      }
+    },
+    "wgermany1": {
+      "accepted": 446,
+      "acceptedSha256": "395b828772d31b23e067c93e248fec8c79e543b0806ec4b00733ab276ad67f4e",
+      "ageDays": 224,
+      "appCode": null,
+      "archiveCode": null,
+      "country": "Germany",
+      "excluded": {},
+      "files": [
+        "football_results.csv"
+      ],
+      "firstDate": "2023-09-15",
+      "lastDate": "2026-05-17",
+      "league": "wgermany1",
+      "name": "Frauen-Bundesliga",
+      "raw": 446,
+      "replaySha256": "8ec71f72ad81d8edf36919c3d508ac8f413982810e6b18b7ac6dc75ff217a76f",
+      "seasonCounts": {
+        "2023": 132,
+        "2024": 132,
+        "2025": 182
+      }
+    },
+    "wsweden": {
+      "accepted": 546,
+      "acceptedSha256": "bc33b3bb25a7b0633c7aa7ca092b36d3c768921e09a847166f9bb323d5eb46e2",
+      "ageDays": 406,
+      "appCode": null,
+      "archiveCode": null,
+      "country": "Sweden",
+      "excluded": {},
+      "files": [
+        "football_results.csv"
+      ],
+      "firstDate": "2023-03-24",
+      "lastDate": "2025-11-16",
+      "league": "wsweden",
+      "name": "Allsvenskan Women",
+      "raw": 546,
+      "replaySha256": "e6d335e815929a5ad1a000e6715f3a86bcd321f55d74a741e1d72f20fd376ac3",
+      "seasonCounts": {
+        "2023": 182,
+        "2024": 182,
+        "2025": 182
+      }
+    }
+  },
+  "planSha256": "7dc96791a116721b556ab9b55d7b285d2199656d12059f15fb2d4f4083bc0b5b",
+  "protocol": "league-calibration-1",
+  "source": "charts"
+}

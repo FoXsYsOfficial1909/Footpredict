@@ -1,0 +1,1468 @@
+{
+  "byLeague": {
+    "ar.1": {
+      "accepted": 240,
+      "embargo": 0,
+      "holdout": 0,
+      "later": 0,
+      "stability": 175,
+      "training": 0,
+      "unavailableV1": {
+        "away_under_2": 4,
+        "both_sides_under_2": 31,
+        "home_under_2": 4,
+        "league_under_15": 26
+      },
+      "v1": 175
+    },
+    "at.1": {
+      "accepted": 654,
+      "embargo": 0,
+      "holdout": 67,
+      "later": 0,
+      "stability": 98,
+      "training": 453,
+      "unavailableV1": {
+        "away_under_2": 6,
+        "both_sides_under_2": 6,
+        "home_under_2": 6,
+        "league_under_15": 18
+      },
+      "v1": 618
+    },
+    "at.2": {
+      "accepted": 336,
+      "embargo": 0,
+      "holdout": 82,
+      "later": 0,
+      "stability": 112,
+      "training": 96,
+      "unavailableV1": {
+        "away_under_2": 6,
+        "both_sides_under_2": 18,
+        "home_under_2": 6,
+        "league_under_15": 16
+      },
+      "v1": 290
+    },
+    "au.1": {
+      "accepted": 169,
+      "embargo": 2,
+      "holdout": 0,
+      "later": 0,
+      "stability": 109,
+      "training": 29,
+      "unavailableV1": {
+        "away_under_2": 3,
+        "both_sides_under_2": 6,
+        "home_under_2": 2,
+        "league_under_15": 18
+      },
+      "v1": 140
+    },
+    "be.1": {
+      "accepted": 417,
+      "embargo": 0,
+      "holdout": 96,
+      "later": 0,
+      "stability": 153,
+      "training": 128,
+      "unavailableV1": {
+        "away_under_2": 4,
+        "both_sides_under_2": 16,
+        "home_under_2": 4,
+        "league_under_15": 16
+      },
+      "v1": 377
+    },
+    "br.1": {
+      "accepted": 657,
+      "embargo": 0,
+      "holdout": 454,
+      "later": 72,
+      "stability": 75,
+      "training": 0,
+      "unavailableV1": {
+        "away_under_2": 7,
+        "both_sides_under_2": 21,
+        "home_under_2": 8,
+        "league_under_15": 20
+      },
+      "v1": 601
+    },
+    "br.2": {
+      "accepted": 57,
+      "embargo": 0,
+      "holdout": 0,
+      "later": 0,
+      "stability": 14,
+      "training": 0,
+      "unavailableV1": {
+        "away_under_2": 1,
+        "both_sides_under_2": 19,
+        "home_under_2": 2,
+        "league_under_15": 21
+      },
+      "v1": 14
+    },
+    "cn.1": {
+      "accepted": 79,
+      "embargo": 0,
+      "holdout": 0,
+      "later": 0,
+      "stability": 39,
+      "training": 0,
+      "unavailableV1": {
+        "away_under_2": 7,
+        "both_sides_under_2": 9,
+        "home_under_2": 8,
+        "league_under_15": 16
+      },
+      "v1": 39
+    },
+    "co.1": {
+      "accepted": 167,
+      "embargo": 0,
+      "holdout": 0,
+      "later": 0,
+      "stability": 120,
+      "training": 0,
+      "unavailableV1": {
+        "away_under_2": 7,
+        "both_sides_under_2": 14,
+        "home_under_2": 7,
+        "league_under_15": 19
+      },
+      "v1": 120
+    },
+    "de.1": {
+      "accepted": 1260,
+      "embargo": 0,
+      "holdout": 298,
+      "later": 25,
+      "stability": 171,
+      "training": 695,
+      "unavailableV1": {
+        "away_under_2": 17,
+        "both_sides_under_2": 19,
+        "home_under_2": 17,
+        "league_under_15": 18
+      },
+      "v1": 1189
+    },
+    "de.2": {
+      "accepted": 1017,
+      "embargo": 0,
+      "holdout": 85,
+      "later": 0,
+      "stability": 153,
+      "training": 689,
+      "unavailableV1": {
+        "away_under_2": 26,
+        "both_sides_under_2": 20,
+        "home_under_2": 26,
+        "league_under_15": 18
+      },
+      "v1": 927
+    },
+    "dz.1": {
+      "accepted": 160,
+      "embargo": 0,
+      "holdout": 0,
+      "later": 0,
+      "stability": 52,
+      "training": 72,
+      "unavailableV1": {
+        "away_under_2": 4,
+        "both_sides_under_2": 9,
+        "home_under_2": 4,
+        "league_under_15": 19
+      },
+      "v1": 124
+    },
+    "eg.1": {
+      "accepted": 183,
+      "embargo": 7,
+      "holdout": 0,
+      "later": 0,
+      "stability": 123,
+      "training": 17,
+      "unavailableV1": {
+        "both_sides_under_2": 18,
+        "league_under_15": 18
+      },
+      "v1": 147
+    },
+    "en.1": {
+      "accepted": 1570,
+      "embargo": 9,
+      "holdout": 369,
+      "later": 39,
+      "stability": 192,
+      "training": 870,
+      "unavailableV1": {
+        "away_under_2": 26,
+        "both_sides_under_2": 22,
+        "home_under_2": 23,
+        "league_under_15": 20
+      },
+      "v1": 1479
+    },
+    "en.2": {
+      "accepted": 2320,
+      "embargo": 12,
+      "holdout": 537,
+      "later": 72,
+      "stability": 272,
+      "training": 1287,
+      "unavailableV1": {
+        "away_under_2": 38,
+        "both_sides_under_2": 40,
+        "home_under_2": 39,
+        "league_under_15": 23
+      },
+      "v1": 2180
+    },
+    "en.3": {
+      "accepted": 823,
+      "embargo": 12,
+      "holdout": 247,
+      "later": 0,
+      "stability": 288,
+      "training": 204,
+      "unavailableV1": {
+        "away_under_2": 10,
+        "both_sides_under_2": 28,
+        "home_under_2": 10,
+        "league_under_15": 24
+      },
+      "v1": 751
+    },
+    "en.4": {
+      "accepted": 828,
+      "embargo": 12,
+      "holdout": 252,
+      "later": 0,
+      "stability": 286,
+      "training": 206,
+      "unavailableV1": {
+        "away_under_2": 12,
+        "both_sides_under_2": 25,
+        "home_under_2": 11,
+        "league_under_15": 24
+      },
+      "v1": 756
+    },
+    "es.1": {
+      "accepted": 1589,
+      "embargo": 0,
+      "holdout": 369,
+      "later": 58,
+      "stability": 199,
+      "training": 874,
+      "unavailableV1": {
+        "away_under_2": 25,
+        "both_sides_under_2": 19,
+        "home_under_2": 25,
+        "league_under_15": 20
+      },
+      "v1": 1500
+    },
+    "es.2": {
+      "accepted": 584,
+      "embargo": 0,
+      "holdout": 106,
+      "later": 0,
+      "stability": 224,
+      "training": 180,
+      "unavailableV1": {
+        "away_under_2": 16,
+        "both_sides_under_2": 20,
+        "home_under_2": 16,
+        "league_under_15": 22
+      },
+      "v1": 510
+    },
+    "fr.1": {
+      "accepted": 1342,
+      "embargo": 0,
+      "holdout": 294,
+      "later": 37,
+      "stability": 170,
+      "training": 743,
+      "unavailableV1": {
+        "away_under_2": 26,
+        "both_sides_under_2": 28,
+        "home_under_2": 25,
+        "league_under_15": 19
+      },
+      "v1": 1244
+    },
+    "fr.2": {
+      "accepted": 422,
+      "embargo": 0,
+      "holdout": 96,
+      "later": 0,
+      "stability": 162,
+      "training": 104,
+      "unavailableV1": {
+        "away_under_2": 12,
+        "both_sides_under_2": 18,
+        "home_under_2": 12,
+        "league_under_15": 18
+      },
+      "v1": 362
+    },
+    "gr.1": {
+      "accepted": 298,
+      "embargo": 0,
+      "holdout": 55,
+      "later": 0,
+      "stability": 124,
+      "training": 81,
+      "unavailableV1": {
+        "away_under_2": 6,
+        "both_sides_under_2": 5,
+        "home_under_2": 6,
+        "league_under_15": 21
+      },
+      "v1": 260
+    },
+    "it.1": {
+      "accepted": 1560,
+      "embargo": 6,
+      "holdout": 369,
+      "later": 39,
+      "stability": 192,
+      "training": 864,
+      "unavailableV1": {
+        "away_under_2": 26,
+        "both_sides_under_2": 18,
+        "home_under_2": 26,
+        "league_under_15": 20
+      },
+      "v1": 1470
+    },
+    "it.2": {
+      "accepted": 696,
+      "embargo": 10,
+      "holdout": 285,
+      "later": 0,
+      "stability": 187,
+      "training": 145,
+      "unavailableV1": {
+        "away_under_2": 15,
+        "both_sides_under_2": 13,
+        "home_under_2": 14,
+        "league_under_15": 27
+      },
+      "v1": 627
+    },
+    "jp.1": {
+      "accepted": 136,
+      "embargo": 0,
+      "holdout": 0,
+      "later": 0,
+      "stability": 89,
+      "training": 0,
+      "unavailableV1": {
+        "away_under_2": 4,
+        "both_sides_under_2": 17,
+        "home_under_2": 6,
+        "league_under_15": 20
+      },
+      "v1": 89
+    },
+    "ma.1": {
+      "accepted": 200,
+      "embargo": 4,
+      "holdout": 0,
+      "later": 0,
+      "stability": 72,
+      "training": 88,
+      "unavailableV1": {
+        "away_under_2": 4,
+        "both_sides_under_2": 11,
+        "home_under_2": 3,
+        "league_under_15": 18
+      },
+      "v1": 164
+    },
+    "mls": {
+      "accepted": 164,
+      "embargo": 0,
+      "holdout": 0,
+      "later": 0,
+      "stability": 95,
+      "training": 0,
+      "unavailableV1": {
+        "away_under_2": 9,
+        "both_sides_under_2": 36,
+        "home_under_2": 9,
+        "league_under_15": 15
+      },
+      "v1": 95
+    },
+    "mx.1": {
+      "accepted": 338,
+      "embargo": 0,
+      "holdout": 0,
+      "later": 0,
+      "stability": 169,
+      "training": 128,
+      "unavailableV1": {
+        "away_under_2": 3,
+        "both_sides_under_2": 13,
+        "home_under_2": 2,
+        "league_under_15": 23
+      },
+      "v1": 297
+    },
+    "nl.1": {
+      "accepted": 1286,
+      "embargo": 0,
+      "holdout": 294,
+      "later": 51,
+      "stability": 154,
+      "training": 678,
+      "unavailableV1": {
+        "away_under_2": 34,
+        "both_sides_under_2": 25,
+        "home_under_2": 32,
+        "league_under_15": 18
+      },
+      "v1": 1177
+    },
+    "pt.1": {
+      "accepted": 1286,
+      "embargo": 5,
+      "holdout": 298,
+      "later": 55,
+      "stability": 162,
+      "training": 675,
+      "unavailableV1": {
+        "away_under_2": 22,
+        "both_sides_under_2": 28,
+        "home_under_2": 23,
+        "league_under_15": 18
+      },
+      "v1": 1195
+    },
+    "sco.1": {
+      "accepted": 291,
+      "embargo": 6,
+      "holdout": 56,
+      "later": 0,
+      "stability": 112,
+      "training": 86,
+      "unavailableV1": {
+        "away_under_2": 3,
+        "both_sides_under_2": 7,
+        "home_under_2": 3,
+        "league_under_15": 18
+      },
+      "v1": 260
+    },
+    "tr.1": {
+      "accepted": 437,
+      "embargo": 0,
+      "holdout": 87,
+      "later": 0,
+      "stability": 185,
+      "training": 111,
+      "unavailableV1": {
+        "away_under_2": 9,
+        "both_sides_under_2": 18,
+        "home_under_2": 9,
+        "league_under_15": 18
+      },
+      "v1": 383
+    }
+  },
+  "exploratory": true,
+  "planSha256": "7dc96791a116721b556ab9b55d7b285d2199656d12059f15fb2d4f4083bc0b5b",
+  "sensitivity": {
+    "holdout": {
+      "eligible": {
+        "base": {
+          "eceMinusV1": {
+            "delta": 6.310902730378987e-05,
+            "interval95": [
+              -0.010789044261433301,
+              0.007060801242548901
+            ]
+          },
+          "fourWeekVsV1": {
+            "brier": [
+              0.020262951009758,
+              0.036810229239488394
+            ],
+            "logloss": [
+              0.028653649181495246,
+              0.05255299821581275
+            ]
+          },
+          "meanProbabilityMinusObserved": {
+            "away": {
+              "interval95": [
+                -0.011388956477708882,
+                0.013309632110210412
+              ],
+              "mean": 0.001251528342595228
+            },
+            "draw": {
+              "interval95": [
+                -0.0166560932029378,
+                0.01376164802732331
+              ],
+              "mean": -0.0007081197927950091
+            },
+            "home": {
+              "interval95": [
+                -0.015424028224094373,
+                0.014416395840894455
+              ],
+              "mean": -0.000543408549800218
+            }
+          }
+        },
+        "common": {
+          "eceMinusV1": {
+            "delta": -0.002256815039730121,
+            "interval95": [
+              -0.004723155898954227,
+              0.001986493190013463
+            ]
+          },
+          "fourWeekVsV1": {
+            "brier": [
+              -0.0004237738636505327,
+              0.0002116794983854485
+            ],
+            "logloss": [
+              -0.0009975063901409005,
+              0.00024075505371739197
+            ]
+          },
+          "meanProbabilityMinusObserved": {
+            "away": {
+              "interval95": [
+                -0.014039461609242574,
+                0.01288774049053924
+              ],
+              "mean": -0.00034528610894127846
+            },
+            "draw": {
+              "interval95": [
+                -0.018598922161471822,
+                0.00982397334592957
+              ],
+              "mean": -0.0036662633866151105
+            },
+            "home": {
+              "interval95": [
+                -0.011113759211227718,
+                0.018964494880378328
+              ],
+              "mean": 0.004011549495556389
+            }
+          }
+        },
+        "partial": {
+          "eceMinusV1": {
+            "delta": -0.004100055531748302,
+            "interval95": [
+              -0.007000275885757595,
+              0.003051312067463568
+            ]
+          },
+          "fourWeekVsV1": {
+            "brier": [
+              -0.0015490733554661764,
+              0.0016822942376411823
+            ],
+            "logloss": [
+              -0.0025492833655607304,
+              0.002718894370212186
+            ]
+          },
+          "meanProbabilityMinusObserved": {
+            "away": {
+              "interval95": [
+                -0.01531549536867668,
+                0.01150104156853999
+              ],
+              "mean": -0.0019218061687367367
+            },
+            "draw": {
+              "interval95": [
+                -0.0187133655401477,
+                0.010427140825607084
+              ],
+              "mean": -0.0035916556152366334
+            },
+            "home": {
+              "interval95": [
+                -0.009907397394608879,
+                0.02032575379124536
+              ],
+              "mean": 0.005513461783973369
+            }
+          }
+        },
+        "v1": {
+          "meanProbabilityMinusObserved": {
+            "away": {
+              "interval95": [
+                -0.00521105183906675,
+                0.021758316289838077
+              ],
+              "mean": 0.008505822722159755
+            },
+            "draw": {
+              "interval95": [
+                -0.027867654380490166,
+                0.0005024771613611345
+              ],
+              "mean": -0.01295541786611479
+            },
+            "home": {
+              "interval95": [
+                -0.010688396905898161,
+                0.019385094204458237
+              ],
+              "mean": 0.004449595143955036
+            }
+          }
+        }
+      },
+      "matched": {
+        "base": {
+          "eceMinusV1": {
+            "delta": -0.0003948988462218299,
+            "interval95": [
+              -0.012208661578201134,
+              0.0077096613052074405
+            ]
+          },
+          "fourWeekVsV1": {
+            "brier": [
+              0.020456630706410774,
+              0.03858625285156536
+            ],
+            "logloss": [
+              0.028761953232603926,
+              0.05481484835467478
+            ]
+          },
+          "meanProbabilityMinusObserved": {
+            "away": {
+              "interval95": [
+                -0.0133224175336765,
+                0.01367734831815818
+              ],
+              "mean": 0.00012945017389148365
+            },
+            "draw": {
+              "interval95": [
+                -0.015085689268963006,
+                0.01650979763015435
+              ],
+              "mean": 0.00037236685228720235
+            },
+            "home": {
+              "interval95": [
+                -0.017223279086123932,
+                0.014983331858279254
+              ],
+              "mean": -0.0005018170261786878
+            }
+          }
+        },
+        "common": {
+          "eceMinusV1": {
+            "delta": -0.002268528412625358,
+            "interval95": [
+              -0.00480236456822533,
+              0.0027998583280321922
+            ]
+          },
+          "fourWeekVsV1": {
+            "brier": [
+              -0.00044228912152844633,
+              0.00035555004679636956
+            ],
+            "logloss": [
+              -0.0009903954991547523,
+              0.0005427917454625124
+            ]
+          },
+          "meanProbabilityMinusObserved": {
+            "away": {
+              "interval95": [
+                -0.017781448658990888,
+                0.012100238297135444
+              ],
+              "mean": -0.002538299725164372
+            },
+            "draw": {
+              "interval95": [
+                -0.016989447009775574,
+                0.013646947078207516
+              ],
+              "mean": -0.001721375320836488
+            },
+            "home": {
+              "interval95": [
+                -0.01224053547882419,
+                0.019680364785418455
+              ],
+              "mean": 0.004259675046000859
+            }
+          }
+        },
+        "learned": {
+          "eceMinusV1": {
+            "delta": 0.0006303634665492767,
+            "interval95": [
+              -0.007459587738720328,
+              0.009721518904917542
+            ]
+          },
+          "fourWeekVsV1": {
+            "brier": [
+              -0.021703114582859864,
+              -0.011419180167626636
+            ],
+            "logloss": [
+              -0.03095162697515623,
+              -0.014944224855481683
+            ]
+          },
+          "meanProbabilityMinusObserved": {
+            "away": {
+              "interval95": [
+                -0.003652800341440241,
+                0.02560399634980519
+              ],
+              "mean": 0.011173464083020591
+            },
+            "draw": {
+              "interval95": [
+                -0.03182047615470587,
+                -0.0018264060099975141
+              ],
+              "mean": -0.016985134109637808
+            },
+            "home": {
+              "interval95": [
+                -0.0104368358081155,
+                0.0207348462736987
+              ],
+              "mean": 0.00581167002661723
+            }
+          }
+        },
+        "partial": {
+          "eceMinusV1": {
+            "delta": -0.0050226122692695625,
+            "interval95": [
+              -0.00813831387605239,
+              0.0036153852286282097
+            ]
+          },
+          "fourWeekVsV1": {
+            "brier": [
+              -0.0011003963919317243,
+              0.0012688058156417898
+            ],
+            "logloss": [
+              -0.001981831503033292,
+              0.0021631990124514385
+            ]
+          },
+          "meanProbabilityMinusObserved": {
+            "away": {
+              "interval95": [
+                -0.020390717848400734,
+                0.009701397265519286
+              ],
+              "mean": -0.005207933487646622
+            },
+            "draw": {
+              "interval95": [
+                -0.016284658765562756,
+                0.014312699822096821
+              ],
+              "mean": -0.0012370766446351941
+            },
+            "home": {
+              "interval95": [
+                -0.010031363162614297,
+                0.022624481954470754
+              ],
+              "mean": 0.006445010132281816
+            }
+          }
+        },
+        "specialist": {
+          "eceMinusV1": {
+            "delta": -0.003584012364604301,
+            "interval95": [
+              -0.01057524370776285,
+              0.007204227956978041
+            ]
+          },
+          "fourWeekVsV1": {
+            "brier": [
+              -0.0005262597577884601,
+              0.0032505404147874254
+            ],
+            "logloss": [
+              -0.0011089258695736771,
+              0.005217961367054747
+            ]
+          },
+          "meanProbabilityMinusObserved": {
+            "away": {
+              "interval95": [
+                -0.025069503051405956,
+                0.0054904438879867035
+              ],
+              "mean": -0.009492554000388207
+            },
+            "draw": {
+              "interval95": [
+                -0.013291576493705461,
+                0.01735199650637585
+              ],
+              "mean": 0.001809715680734368
+            },
+            "home": {
+              "interval95": [
+                -0.008723386791882759,
+                0.023830152250488765
+              ],
+              "mean": 0.007682838319653836
+            }
+          }
+        },
+        "v1": {
+          "meanProbabilityMinusObserved": {
+            "away": {
+              "interval95": [
+                -0.008882337548514786,
+                0.020950160749181594
+              ],
+              "mean": 0.006328702273654274
+            },
+            "draw": {
+              "interval95": [
+                -0.026265620708145122,
+                0.004318765222024528
+              ],
+              "mean": -0.011021658553628888
+            },
+            "home": {
+              "interval95": [
+                -0.01175628182146326,
+                0.020091631155205708
+              ],
+              "mean": 0.004692956279974622
+            }
+          }
+        }
+      }
+    },
+    "later": {
+      "eligible": {
+        "base": {
+          "eceMinusV1": {
+            "delta": 0.012156118109871172,
+            "interval95": null
+          },
+          "fourWeekVsV1": {
+            "brier": null,
+            "logloss": null
+          },
+          "meanProbabilityMinusObserved": {
+            "away": {
+              "interval95": null,
+              "mean": -0.013760960183230562
+            },
+            "draw": {
+              "interval95": null,
+              "mean": 0.01537174935703304
+            },
+            "home": {
+              "interval95": null,
+              "mean": -0.0016107891738024664
+            }
+          }
+        },
+        "common": {
+          "eceMinusV1": {
+            "delta": -0.0008558455404467265,
+            "interval95": null
+          },
+          "fourWeekVsV1": {
+            "brier": null,
+            "logloss": null
+          },
+          "meanProbabilityMinusObserved": {
+            "away": {
+              "interval95": null,
+              "mean": -0.009020818628578117
+            },
+            "draw": {
+              "interval95": null,
+              "mean": -0.0023758516960173215
+            },
+            "home": {
+              "interval95": null,
+              "mean": 0.011396670324595444
+            }
+          }
+        },
+        "partial": {
+          "eceMinusV1": {
+            "delta": -0.0006573573439743394,
+            "interval95": null
+          },
+          "fourWeekVsV1": {
+            "brier": null,
+            "logloss": null
+          },
+          "meanProbabilityMinusObserved": {
+            "away": {
+              "interval95": null,
+              "mean": -0.004098940253036204
+            },
+            "draw": {
+              "interval95": null,
+              "mean": -0.007738864153632315
+            },
+            "home": {
+              "interval95": null,
+              "mean": 0.011837804406668517
+            }
+          }
+        },
+        "v1": {
+          "meanProbabilityMinusObserved": {
+            "away": {
+              "interval95": null,
+              "mean": -0.00011149106750796873
+            },
+            "draw": {
+              "interval95": null,
+              "mean": -0.011518222866436474
+            },
+            "home": {
+              "interval95": null,
+              "mean": 0.011629713933944451
+            }
+          }
+        }
+      },
+      "matched": {
+        "base": {
+          "eceMinusV1": {
+            "delta": 0.01580611191947489,
+            "interval95": null
+          },
+          "fourWeekVsV1": {
+            "brier": null,
+            "logloss": null
+          },
+          "meanProbabilityMinusObserved": {
+            "away": {
+              "interval95": null,
+              "mean": -0.014190373194162977
+            },
+            "draw": {
+              "interval95": null,
+              "mean": 0.009901299013545686
+            },
+            "home": {
+              "interval95": null,
+              "mean": 0.004289074180617281
+            }
+          }
+        },
+        "common": {
+          "eceMinusV1": {
+            "delta": -0.005970892268032449,
+            "interval95": null
+          },
+          "fourWeekVsV1": {
+            "brier": null,
+            "logloss": null
+          },
+          "meanProbabilityMinusObserved": {
+            "away": {
+              "interval95": null,
+              "mean": -0.014687183632671998
+            },
+            "draw": {
+              "interval95": null,
+              "mean": -0.005098157457062077
+            },
+            "home": {
+              "interval95": null,
+              "mean": 0.019785341089734072
+            }
+          }
+        },
+        "learned": {
+          "eceMinusV1": {
+            "delta": 0.007643319492431848,
+            "interval95": null
+          },
+          "fourWeekVsV1": {
+            "brier": null,
+            "logloss": null
+          },
+          "meanProbabilityMinusObserved": {
+            "away": {
+              "interval95": null,
+              "mean": -0.004804080315073927
+            },
+            "draw": {
+              "interval95": null,
+              "mean": -0.020828080294842597
+            },
+            "home": {
+              "interval95": null,
+              "mean": 0.025632160609916528
+            }
+          }
+        },
+        "partial": {
+          "eceMinusV1": {
+            "delta": -0.0022060704038673537,
+            "interval95": null
+          },
+          "fourWeekVsV1": {
+            "brier": null,
+            "logloss": null
+          },
+          "meanProbabilityMinusObserved": {
+            "away": {
+              "interval95": null,
+              "mean": -0.008822817908622056
+            },
+            "draw": {
+              "interval95": null,
+              "mean": -0.011488129746986318
+            },
+            "home": {
+              "interval95": null,
+              "mean": 0.020310947655608366
+            }
+          }
+        },
+        "specialist": {
+          "eceMinusV1": {
+            "delta": -0.008348108115881488,
+            "interval95": null
+          },
+          "fourWeekVsV1": {
+            "brier": null,
+            "logloss": null
+          },
+          "meanProbabilityMinusObserved": {
+            "away": {
+              "interval95": null,
+              "mean": -0.007278437184180325
+            },
+            "draw": {
+              "interval95": null,
+              "mean": -0.010685332258430985
+            },
+            "home": {
+              "interval95": null,
+              "mean": 0.017963769442611303
+            }
+          }
+        },
+        "v1": {
+          "meanProbabilityMinusObserved": {
+            "away": {
+              "interval95": null,
+              "mean": -0.005748774982266277
+            },
+            "draw": {
+              "interval95": null,
+              "mean": -0.014222434986122582
+            },
+            "home": {
+              "interval95": null,
+              "mean": 0.019971209968388862
+            }
+          }
+        }
+      }
+    },
+    "stability": {
+      "eligible": {
+        "base": {
+          "eceMinusV1": {
+            "delta": 0.009361410991873712,
+            "interval95": [
+              -0.004188170809920221,
+              0.013418422693425011
+            ]
+          },
+          "fourWeekVsV1": {
+            "brier": null,
+            "logloss": null
+          },
+          "meanProbabilityMinusObserved": {
+            "away": {
+              "interval95": [
+                -0.0200659083463699,
+                0.0032714186982238927
+              ],
+              "mean": -0.007739553407258746
+            },
+            "draw": {
+              "interval95": [
+                0.0011789256256389009,
+                0.02650949613432649
+              ],
+              "mean": 0.014451595231659342
+            },
+            "home": {
+              "interval95": [
+                -0.020278784995957665,
+                0.008751684363650186
+              ],
+              "mean": -0.0067120418244006
+            }
+          }
+        },
+        "common": {
+          "eceMinusV1": {
+            "delta": 0.0007084617357100255,
+            "interval95": [
+              -0.004154033329324357,
+              0.006234881075079525
+            ]
+          },
+          "fourWeekVsV1": {
+            "brier": null,
+            "logloss": null
+          },
+          "meanProbabilityMinusObserved": {
+            "away": {
+              "interval95": [
+                -0.018162293189542985,
+                0.004378907909808896
+              ],
+              "mean": -0.006594492607205699
+            },
+            "draw": {
+              "interval95": [
+                -0.0041311289790226,
+                0.020508718314979444
+              ],
+              "mean": 0.008910478349709127
+            },
+            "home": {
+              "interval95": [
+                -0.015598991385478935,
+                0.012990889652152733
+              ],
+              "mean": -0.0023159857425034294
+            }
+          }
+        },
+        "partial": {
+          "eceMinusV1": {
+            "delta": 0.003062340558879782,
+            "interval95": [
+              -0.004189553138441277,
+              0.008528668401005014
+            ]
+          },
+          "fourWeekVsV1": {
+            "brier": null,
+            "logloss": null
+          },
+          "meanProbabilityMinusObserved": {
+            "away": {
+              "interval95": [
+                -0.0212931325711626,
+                0.0015475305510770612
+              ],
+              "mean": -0.00950880255947009
+            },
+            "draw": {
+              "interval95": [
+                -0.0030567670662539504,
+                0.021957407536522776
+              ],
+              "mean": 0.010143363623279333
+            },
+            "home": {
+              "interval95": [
+                -0.01411838677462458,
+                0.01499386705564703
+              ],
+              "mean": -0.0006345610638092444
+            }
+          }
+        },
+        "v1": {
+          "meanProbabilityMinusObserved": {
+            "away": {
+              "interval95": [
+                -0.009353687590468673,
+                0.013167196882136422
+              ],
+              "mean": 0.002194758868570905
+            },
+            "draw": {
+              "interval95": [
+                -0.013532782855712638,
+                0.011066074366562236
+              ],
+              "mean": -0.0005106337929635863
+            },
+            "home": {
+              "interval95": [
+                -0.014960902659621255,
+                0.01361392181296541
+              ],
+              "mean": -0.0016841250756073122
+            }
+          }
+        }
+      },
+      "matched": {
+        "base": {
+          "eceMinusV1": {
+            "delta": 0.004123008727867054,
+            "interval95": [
+              -0.01008327798860116,
+              0.009097974026682549
+            ]
+          },
+          "fourWeekVsV1": {
+            "brier": null,
+            "logloss": null
+          },
+          "meanProbabilityMinusObserved": {
+            "away": {
+              "interval95": [
+                -0.0279427934022574,
+                -0.0028629922914240637
+              ],
+              "mean": -0.015315494527417992
+            },
+            "draw": {
+              "interval95": [
+                -0.005313886508734311,
+                0.02479352271479964
+              ],
+              "mean": 0.010479486403619504
+            },
+            "home": {
+              "interval95": [
+                -0.014356668072989425,
+                0.026718189791819693
+              ],
+              "mean": 0.004836008123798492
+            }
+          }
+        },
+        "common": {
+          "eceMinusV1": {
+            "delta": -0.00036632352742583564,
+            "interval95": [
+              -0.00477823280480292,
+              0.004534472712251339
+            ]
+          },
+          "fourWeekVsV1": {
+            "brier": null,
+            "logloss": null
+          },
+          "meanProbabilityMinusObserved": {
+            "away": {
+              "interval95": [
+                -0.02174172892186616,
+                0.0006059934244350175
+              ],
+              "mean": -0.010258481335925313
+            },
+            "draw": {
+              "interval95": [
+                -0.0137270111074025,
+                0.01541401154589866
+              ],
+              "mean": 0.0013654782994492929
+            },
+            "home": {
+              "interval95": [
+                -0.009254198668844525,
+                0.02971443696486524
+              ],
+              "mean": 0.008893003036476018
+            }
+          }
+        },
+        "learned": {
+          "eceMinusV1": {
+            "delta": 0.011748036147268059,
+            "interval95": [
+              0.0012055658154620638,
+              0.01554866825799315
+            ]
+          },
+          "fourWeekVsV1": {
+            "brier": null,
+            "logloss": null
+          },
+          "meanProbabilityMinusObserved": {
+            "away": {
+              "interval95": [
+                -0.006732924270948845,
+                0.015371650558047215
+              ],
+              "mean": 0.004614803582881562
+            },
+            "draw": {
+              "interval95": [
+                -0.029349345152870705,
+                -0.00032098373997548345
+              ],
+              "mean": -0.014278796256293797
+            },
+            "home": {
+              "interval95": [
+                -0.008468663255402579,
+                0.03012338346663128
+              ],
+              "mean": 0.009663992673412244
+            }
+          }
+        },
+        "partial": {
+          "eceMinusV1": {
+            "delta": 0.00169902023841474,
+            "interval95": [
+              -0.004022321616943437,
+              0.008376534160964498
+            ]
+          },
+          "fourWeekVsV1": {
+            "brier": null,
+            "logloss": null
+          },
+          "meanProbabilityMinusObserved": {
+            "away": {
+              "interval95": [
+                -0.02754196822401445,
+                -0.005030569931317266
+              ],
+              "mean": -0.01598060246188035
+            },
+            "draw": {
+              "interval95": [
+                -0.012012411004666795,
+                0.01780578140564483
+              ],
+              "mean": 0.0034906643426660233
+            },
+            "home": {
+              "interval95": [
+                -0.0060327159694292636,
+                0.03375028617423342
+              ],
+              "mean": 0.012489938119214328
+            }
+          }
+        },
+        "specialist": {
+          "eceMinusV1": {
+            "delta": 0.0075923154449473,
+            "interval95": [
+              -0.0031309045008366073,
+              0.012044624709937387
+            ]
+          },
+          "fourWeekVsV1": {
+            "brier": null,
+            "logloss": null
+          },
+          "meanProbabilityMinusObserved": {
+            "away": {
+              "interval95": [
+                -0.03470956850767656,
+                -0.011622320206912338
+              ],
+              "mean": -0.022765185942374644
+            },
+            "draw": {
+              "interval95": [
+                -0.010547530379614598,
+                0.019898071621119204
+              ],
+              "mean": 0.005230303838451586
+            },
+            "home": {
+              "interval95": [
+                -0.0011137828945336978,
+                0.03873644270059637
+              ],
+              "mean": 0.017534882103923052
+            }
+          }
+        },
+        "v1": {
+          "meanProbabilityMinusObserved": {
+            "away": {
+              "interval95": [
+                -0.013012069646622302,
+                0.009357944055778968
+              ],
+              "mean": -0.001515866502373436
+            },
+            "draw": {
+              "interval95": [
+                -0.022916683973675023,
+                0.006248088741727434
+              ],
+              "mean": -0.00782282147825613
+            },
+            "home": {
+              "interval95": [
+                -0.008797302021241455,
+                0.030163425329979825
+              ],
+              "mean": 0.009338687980629572
+            }
+          }
+        }
+      }
+    }
+  },
+  "source": "openfootball",
+  "total": {
+    "accepted": 21566,
+    "embargo": 85,
+    "holdout": 4796,
+    "later": 448,
+    "stability": 4728,
+    "training": 9503,
+    "unavailableV1": {
+      "away_under_2": 392,
+      "both_sides_under_2": 597,
+      "home_under_2": 388,
+      "league_under_15": 629
+    },
+    "v1": 19560
+  }
+}
