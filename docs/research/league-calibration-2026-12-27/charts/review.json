@@ -1,0 +1,2144 @@
+{
+  "byLeague": {
+    "algir1": {
+      "accepted": 720,
+      "embargo": 0,
+      "holdout": 232,
+      "later": 0,
+      "stability": 132,
+      "training": 306,
+      "unavailableV1": {
+        "away_under_2": 10,
+        "both_sides_under_2": 10,
+        "home_under_2": 10,
+        "league_under_15": 20
+      },
+      "v1": 670
+    },
+    "australia": {
+      "accepted": 492,
+      "embargo": 2,
+      "holdout": 161,
+      "later": 0,
+      "stability": 109,
+      "training": 187,
+      "unavailableV1": {
+        "away_under_2": 7,
+        "both_sides_under_2": 2,
+        "home_under_2": 6,
+        "league_under_15": 18
+      },
+      "v1": 459
+    },
+    "austria1": {
+      "accepted": 459,
+      "embargo": 0,
+      "holdout": 191,
+      "later": 0,
+      "stability": 36,
+      "training": 200,
+      "unavailableV1": {
+        "away_under_2": 4,
+        "both_sides_under_2": 6,
+        "home_under_2": 4,
+        "league_under_15": 18
+      },
+      "v1": 427
+    },
+    "austria2": {
+      "accepted": 703,
+      "embargo": 0,
+      "holdout": 209,
+      "later": 0,
+      "stability": 112,
+      "training": 326,
+      "unavailableV1": {
+        "away_under_2": 10,
+        "both_sides_under_2": 21,
+        "home_under_2": 10,
+        "league_under_15": 15
+      },
+      "v1": 647
+    },
+    "azer": {
+      "accepted": 558,
+      "embargo": 0,
+      "holdout": 186,
+      "later": 0,
+      "stability": 90,
+      "training": 239,
+      "unavailableV1": {
+        "away_under_2": 13,
+        "both_sides_under_2": 1,
+        "home_under_2": 12,
+        "league_under_15": 17
+      },
+      "v1": 515
+    },
+    "belgium1": {
+      "accepted": 799,
+      "embargo": 0,
+      "holdout": 306,
+      "later": 0,
+      "stability": 80,
+      "training": 360,
+      "unavailableV1": {
+        "away_under_2": 9,
+        "both_sides_under_2": 18,
+        "home_under_2": 10,
+        "league_under_15": 16
+      },
+      "v1": 746
+    },
+    "brazil1": {
+      "accepted": 1135,
+      "embargo": 0,
+      "holdout": 264,
+      "later": 0,
+      "stability": 100,
+      "training": 700,
+      "unavailableV1": {
+        "away_under_2": 15,
+        "both_sides_under_2": 22,
+        "home_under_2": 15,
+        "league_under_15": 19
+      },
+      "v1": 1064
+    },
+    "brazil2": {
+      "accepted": 1133,
+      "embargo": 0,
+      "holdout": 241,
+      "later": 0,
+      "stability": 116,
+      "training": 682,
+      "unavailableV1": {
+        "away_under_2": 22,
+        "both_sides_under_2": 32,
+        "home_under_2": 22,
+        "league_under_15": 18
+      },
+      "v1": 1039
+    },
+    "bulgaria1": {
+      "accepted": 773,
+      "embargo": 0,
+      "holdout": 284,
+      "later": 0,
+      "stability": 88,
+      "training": 348,
+      "unavailableV1": {
+        "away_under_2": 13,
+        "both_sides_under_2": 12,
+        "home_under_2": 12,
+        "league_under_15": 16
+      },
+      "v1": 720
+    },
+    "cha": {
+      "accepted": 1660,
+      "embargo": 12,
+      "holdout": 537,
+      "later": 0,
+      "stability": 268,
+      "training": 752,
+      "unavailableV1": {
+        "away_under_2": 19,
+        "both_sides_under_2": 29,
+        "home_under_2": 19,
+        "league_under_15": 24
+      },
+      "v1": 1569
+    },
+    "china": {
+      "accepted": 720,
+      "embargo": 0,
+      "holdout": 112,
+      "later": 0,
+      "stability": 120,
+      "training": 436,
+      "unavailableV1": {
+        "away_under_2": 12,
+        "both_sides_under_2": 12,
+        "home_under_2": 12,
+        "league_under_15": 16
+      },
+      "v1": 668
+    },
+    "czech1": {
+      "accepted": 758,
+      "embargo": 0,
+      "holdout": 270,
+      "later": 0,
+      "stability": 88,
+      "training": 352,
+      "unavailableV1": {
+        "away_under_2": 10,
+        "both_sides_under_2": 12,
+        "home_under_2": 10,
+        "league_under_15": 16
+      },
+      "v1": 710
+    },
+    "czech2": {
+      "accepted": 720,
+      "embargo": 0,
+      "holdout": 225,
+      "later": 0,
+      "stability": 112,
+      "training": 322,
+      "unavailableV1": {
+        "away_under_2": 15,
+        "both_sides_under_2": 15,
+        "home_under_2": 15,
+        "league_under_15": 16
+      },
+      "v1": 659
+    },
+    "czech3a": {
+      "accepted": 752,
+      "embargo": 0,
+      "holdout": 255,
+      "later": 0,
+      "stability": 121,
+      "training": 310,
+      "unavailableV1": {
+        "away_under_2": 16,
+        "both_sides_under_2": 18,
+        "home_under_2": 16,
+        "league_under_15": 16
+      },
+      "v1": 686
+    },
+    "czech3b": {
+      "accepted": 784,
+      "embargo": 0,
+      "holdout": 256,
+      "later": 0,
+      "stability": 137,
+      "training": 326,
+      "unavailableV1": {
+        "away_under_2": 19,
+        "both_sides_under_2": 10,
+        "home_under_2": 19,
+        "league_under_15": 17
+      },
+      "v1": 719
+    },
+    "denmark1": {
+      "accepted": 456,
+      "embargo": 0,
+      "holdout": 184,
+      "later": 0,
+      "stability": 30,
+      "training": 200,
+      "unavailableV1": {
+        "away_under_2": 10,
+        "both_sides_under_2": 5,
+        "home_under_2": 10,
+        "league_under_15": 17
+      },
+      "v1": 414
+    },
+    "denmark2": {
+      "accepted": 456,
+      "embargo": 0,
+      "holdout": 177,
+      "later": 0,
+      "stability": 24,
+      "training": 201,
+      "unavailableV1": {
+        "away_under_2": 14,
+        "both_sides_under_2": 8,
+        "home_under_2": 14,
+        "league_under_15": 18
+      },
+      "v1": 402
+    },
+    "egypt": {
+      "accepted": 781,
+      "embargo": 7,
+      "holdout": 310,
+      "later": 0,
+      "stability": 93,
+      "training": 309,
+      "unavailableV1": {
+        "away_under_2": 14,
+        "both_sides_under_2": 17,
+        "home_under_2": 14,
+        "league_under_15": 17
+      },
+      "v1": 719
+    },
+    "eng1": {
+      "accepted": 1661,
+      "embargo": 12,
+      "holdout": 533,
+      "later": 0,
+      "stability": 288,
+      "training": 730,
+      "unavailableV1": {
+        "away_under_2": 22,
+        "both_sides_under_2": 30,
+        "home_under_2": 22,
+        "league_under_15": 24
+      },
+      "v1": 1563
+    },
+    "eng2": {
+      "accepted": 1660,
+      "embargo": 12,
+      "holdout": 533,
+      "later": 0,
+      "stability": 286,
+      "training": 733,
+      "unavailableV1": {
+        "away_under_2": 24,
+        "both_sides_under_2": 25,
+        "home_under_2": 24,
+        "league_under_15": 23
+      },
+      "v1": 1564
+    },
+    "estonia": {
+      "accepted": 540,
+      "embargo": 0,
+      "holdout": 88,
+      "later": 0,
+      "stability": 88,
+      "training": 332,
+      "unavailableV1": {
+        "away_under_2": 8,
+        "both_sides_under_2": 2,
+        "home_under_2": 7,
+        "league_under_15": 15
+      },
+      "v1": 508
+    },
+    "finland1": {
+      "accepted": 396,
+      "embargo": 0,
+      "holdout": 56,
+      "later": 0,
+      "stability": 69,
+      "training": 223,
+      "unavailableV1": {
+        "away_under_2": 13,
+        "both_sides_under_2": 3,
+        "home_under_2": 14,
+        "league_under_15": 18
+      },
+      "v1": 348
+    },
+    "finland2": {
+      "accepted": 402,
+      "embargo": 0,
+      "holdout": 75,
+      "later": 0,
+      "stability": 49,
+      "training": 228,
+      "unavailableV1": {
+        "away_under_2": 14,
+        "both_sides_under_2": 4,
+        "home_under_2": 14,
+        "league_under_15": 18
+      },
+      "v1": 352
+    },
+    "france1": {
+      "accepted": 921,
+      "embargo": 0,
+      "holdout": 297,
+      "later": 0,
+      "stability": 170,
+      "training": 390,
+      "unavailableV1": {
+        "away_under_2": 15,
+        "both_sides_under_2": 16,
+        "home_under_2": 15,
+        "league_under_15": 18
+      },
+      "v1": 857
+    },
+    "france2": {
+      "accepted": 995,
+      "embargo": 0,
+      "holdout": 287,
+      "later": 0,
+      "stability": 162,
+      "training": 463,
+      "unavailableV1": {
+        "away_under_2": 20,
+        "both_sides_under_2": 24,
+        "home_under_2": 20,
+        "league_under_15": 19
+      },
+      "v1": 912
+    },
+    "france3": {
+      "accepted": 850,
+      "embargo": 0,
+      "holdout": 258,
+      "later": 0,
+      "stability": 153,
+      "training": 360,
+      "unavailableV1": {
+        "away_under_2": 21,
+        "both_sides_under_2": 22,
+        "home_under_2": 21,
+        "league_under_15": 15
+      },
+      "v1": 771
+    },
+    "germany-north": {
+      "accepted": 918,
+      "embargo": 0,
+      "holdout": 291,
+      "later": 0,
+      "stability": 123,
+      "training": 435,
+      "unavailableV1": {
+        "away_under_2": 17,
+        "both_sides_under_2": 20,
+        "home_under_2": 17,
+        "league_under_15": 15
+      },
+      "v1": 849
+    },
+    "germany1": {
+      "accepted": 919,
+      "embargo": 0,
+      "holdout": 298,
+      "later": 0,
+      "stability": 171,
+      "training": 397,
+      "unavailableV1": {
+        "away_under_2": 9,
+        "both_sides_under_2": 18,
+        "home_under_2": 8,
+        "league_under_15": 18
+      },
+      "v1": 866
+    },
+    "germany2": {
+      "accepted": 921,
+      "embargo": 0,
+      "holdout": 292,
+      "later": 0,
+      "stability": 153,
+      "training": 402,
+      "unavailableV1": {
+        "away_under_2": 18,
+        "both_sides_under_2": 19,
+        "home_under_2": 19,
+        "league_under_15": 18
+      },
+      "v1": 847
+    },
+    "germany3": {
+      "accepted": 1140,
+      "embargo": 0,
+      "holdout": 360,
+      "later": 0,
+      "stability": 190,
+      "training": 507,
+      "unavailableV1": {
+        "away_under_2": 17,
+        "both_sides_under_2": 30,
+        "home_under_2": 17,
+        "league_under_15": 19
+      },
+      "v1": 1057
+    },
+    "greece1": {
+      "accepted": 600,
+      "embargo": 0,
+      "holdout": 229,
+      "later": 0,
+      "stability": 70,
+      "training": 256,
+      "unavailableV1": {
+        "away_under_2": 8,
+        "both_sides_under_2": 9,
+        "home_under_2": 9,
+        "league_under_15": 19
+      },
+      "v1": 555
+    },
+    "greece2": {
+      "accepted": 709,
+      "embargo": 0,
+      "holdout": 244,
+      "later": 0,
+      "stability": 41,
+      "training": 327,
+      "unavailableV1": {
+        "away_under_2": 23,
+        "both_sides_under_2": 33,
+        "home_under_2": 23,
+        "league_under_15": 18
+      },
+      "v1": 612
+    },
+    "holland1": {
+      "accepted": 930,
+      "embargo": 0,
+      "holdout": 302,
+      "later": 0,
+      "stability": 154,
+      "training": 407,
+      "unavailableV1": {
+        "away_under_2": 16,
+        "both_sides_under_2": 16,
+        "home_under_2": 17,
+        "league_under_15": 18
+      },
+      "v1": 863
+    },
+    "holland2": {
+      "accepted": 1150,
+      "embargo": 0,
+      "holdout": 380,
+      "later": 0,
+      "stability": 180,
+      "training": 524,
+      "unavailableV1": {
+        "away_under_2": 14,
+        "both_sides_under_2": 21,
+        "home_under_2": 14,
+        "league_under_15": 17
+      },
+      "v1": 1084
+    },
+    "holland3": {
+      "accepted": 932,
+      "embargo": 0,
+      "holdout": 298,
+      "later": 0,
+      "stability": 154,
+      "training": 413,
+      "unavailableV1": {
+        "away_under_2": 14,
+        "both_sides_under_2": 21,
+        "home_under_2": 15,
+        "league_under_15": 17
+      },
+      "v1": 865
+    },
+    "hungary1": {
+      "accepted": 594,
+      "embargo": 0,
+      "holdout": 190,
+      "later": 0,
+      "stability": 97,
+      "training": 260,
+      "unavailableV1": {
+        "away_under_2": 15,
+        "both_sides_under_2": 2,
+        "home_under_2": 14,
+        "league_under_15": 16
+      },
+      "v1": 547
+    },
+    "hungary2": {
+      "accepted": 786,
+      "embargo": 0,
+      "holdout": 225,
+      "later": 0,
+      "stability": 120,
+      "training": 369,
+      "unavailableV1": {
+        "away_under_2": 18,
+        "both_sides_under_2": 18,
+        "home_under_2": 18,
+        "league_under_15": 18
+      },
+      "v1": 714
+    },
+    "india1": {
+      "accepted": 379,
+      "embargo": 2,
+      "holdout": 83,
+      "later": 0,
+      "stability": 72,
+      "training": 180,
+      "unavailableV1": {
+        "away_under_2": 12,
+        "both_sides_under_2": 1,
+        "home_under_2": 12,
+        "league_under_15": 17
+      },
+      "v1": 337
+    },
+    "ireland1": {
+      "accepted": 540,
+      "embargo": 0,
+      "holdout": 66,
+      "later": 0,
+      "stability": 110,
+      "training": 332,
+      "unavailableV1": {
+        "away_under_2": 6,
+        "both_sides_under_2": 5,
+        "home_under_2": 6,
+        "league_under_15": 15
+      },
+      "v1": 508
+    },
+    "ireland2": {
+      "accepted": 539,
+      "embargo": 0,
+      "holdout": 75,
+      "later": 0,
+      "stability": 100,
+      "training": 331,
+      "unavailableV1": {
+        "away_under_2": 7,
+        "both_sides_under_2": 4,
+        "home_under_2": 7,
+        "league_under_15": 15
+      },
+      "v1": 506
+    },
+    "italy1": {
+      "accepted": 1140,
+      "embargo": 6,
+      "holdout": 369,
+      "later": 0,
+      "stability": 202,
+      "training": 495,
+      "unavailableV1": {
+        "away_under_2": 16,
+        "both_sides_under_2": 16,
+        "home_under_2": 16,
+        "league_under_15": 20
+      },
+      "v1": 1072
+    },
+    "italy19": {
+      "accepted": 1068,
+      "embargo": 0,
+      "holdout": 371,
+      "later": 0,
+      "stability": 210,
+      "training": 426,
+      "unavailableV1": {
+        "away_under_2": 13,
+        "both_sides_under_2": 17,
+        "home_under_2": 13,
+        "league_under_15": 18
+      },
+      "v1": 1007
+    },
+    "italy2": {
+      "accepted": 1150,
+      "embargo": 10,
+      "holdout": 366,
+      "later": 0,
+      "stability": 180,
+      "training": 499,
+      "unavailableV1": {
+        "away_under_2": 27,
+        "both_sides_under_2": 25,
+        "home_under_2": 27,
+        "league_under_15": 16
+      },
+      "v1": 1055
+    },
+    "italy3a": {
+      "accepted": 1140,
+      "embargo": 0,
+      "holdout": 360,
+      "later": 0,
+      "stability": 180,
+      "training": 519,
+      "unavailableV1": {
+        "away_under_2": 21,
+        "both_sides_under_2": 19,
+        "home_under_2": 21,
+        "league_under_15": 20
+      },
+      "v1": 1059
+    },
+    "italy3b": {
+      "accepted": 1117,
+      "embargo": 0,
+      "holdout": 336,
+      "later": 0,
+      "stability": 180,
+      "training": 515,
+      "unavailableV1": {
+        "away_under_2": 18,
+        "both_sides_under_2": 32,
+        "home_under_2": 18,
+        "league_under_15": 18
+      },
+      "v1": 1031
+    },
+    "japan1": {
+      "accepted": 873,
+      "embargo": 0,
+      "holdout": 263,
+      "later": 0,
+      "stability": 207,
+      "training": 336,
+      "unavailableV1": {
+        "away_under_2": 15,
+        "both_sides_under_2": 17,
+        "home_under_2": 15,
+        "league_under_15": 20
+      },
+      "v1": 806
+    },
+    "japan2": {
+      "accepted": 1222,
+      "embargo": 0,
+      "holdout": 170,
+      "later": 0,
+      "stability": 189,
+      "training": 780,
+      "unavailableV1": {
+        "away_under_2": 21,
+        "both_sides_under_2": 19,
+        "home_under_2": 21,
+        "league_under_15": 22
+      },
+      "v1": 1139
+    },
+    "korea1": {
+      "accepted": 594,
+      "embargo": 0,
+      "holdout": 74,
+      "later": 0,
+      "stability": 120,
+      "training": 368,
+      "unavailableV1": {
+        "away_under_2": 4,
+        "both_sides_under_2": 6,
+        "home_under_2": 4,
+        "league_under_15": 18
+      },
+      "v1": 562
+    },
+    "korea2": {
+      "accepted": 741,
+      "embargo": 0,
+      "holdout": 147,
+      "later": 0,
+      "stability": 118,
+      "training": 435,
+      "unavailableV1": {
+        "away_under_2": 9,
+        "both_sides_under_2": 5,
+        "home_under_2": 9,
+        "league_under_15": 18
+      },
+      "v1": 700
+    },
+    "kuwait": {
+      "accepted": 278,
+      "embargo": 0,
+      "holdout": 90,
+      "later": 0,
+      "stability": 46,
+      "training": 107,
+      "unavailableV1": {
+        "away_under_2": 7,
+        "both_sides_under_2": 6,
+        "home_under_2": 7,
+        "league_under_15": 15
+      },
+      "v1": 243
+    },
+    "latvia": {
+      "accepted": 546,
+      "embargo": 0,
+      "holdout": 78,
+      "later": 0,
+      "stability": 98,
+      "training": 332,
+      "unavailableV1": {
+        "away_under_2": 8,
+        "both_sides_under_2": 3,
+        "home_under_2": 9,
+        "league_under_15": 18
+      },
+      "v1": 508
+    },
+    "lithuania": {
+      "accepted": 540,
+      "embargo": 0,
+      "holdout": 90,
+      "later": 0,
+      "stability": 86,
+      "training": 331,
+      "unavailableV1": {
+        "away_under_2": 7,
+        "both_sides_under_2": 4,
+        "home_under_2": 7,
+        "league_under_15": 15
+      },
+      "v1": 507
+    },
+    "morocco": {
+      "accepted": 720,
+      "embargo": 4,
+      "holdout": 230,
+      "later": 0,
+      "stability": 112,
+      "training": 320,
+      "unavailableV1": {
+        "away_under_2": 12,
+        "both_sides_under_2": 14,
+        "home_under_2": 12,
+        "league_under_15": 16
+      },
+      "v1": 666
+    },
+    "national": {
+      "accepted": 1657,
+      "embargo": 1,
+      "holdout": 530,
+      "later": 0,
+      "stability": 269,
+      "training": 765,
+      "unavailableV1": {
+        "away_under_2": 20,
+        "both_sides_under_2": 28,
+        "home_under_2": 20,
+        "league_under_15": 24
+      },
+      "v1": 1565
+    },
+    "north": {
+      "accepted": 1661,
+      "embargo": 1,
+      "holdout": 535,
+      "later": 0,
+      "stability": 278,
+      "training": 756,
+      "unavailableV1": {
+        "away_under_2": 19,
+        "both_sides_under_2": 29,
+        "home_under_2": 19,
+        "league_under_15": 24
+      },
+      "v1": 1570
+    },
+    "norway": {
+      "accepted": 720,
+      "embargo": 0,
+      "holdout": 146,
+      "later": 0,
+      "stability": 86,
+      "training": 437,
+      "unavailableV1": {
+        "away_under_2": 9,
+        "both_sides_under_2": 18,
+        "home_under_2": 9,
+        "league_under_15": 15
+      },
+      "v1": 669
+    },
+    "poland1": {
+      "accepted": 918,
+      "embargo": 0,
+      "holdout": 294,
+      "later": 0,
+      "stability": 144,
+      "training": 416,
+      "unavailableV1": {
+        "away_under_2": 16,
+        "both_sides_under_2": 16,
+        "home_under_2": 16,
+        "league_under_15": 16
+      },
+      "v1": 854
+    },
+    "poland2": {
+      "accepted": 920,
+      "embargo": 0,
+      "holdout": 286,
+      "later": 0,
+      "stability": 135,
+      "training": 413,
+      "unavailableV1": {
+        "away_under_2": 26,
+        "both_sides_under_2": 17,
+        "home_under_2": 26,
+        "league_under_15": 17
+      },
+      "v1": 834
+    },
+    "portugal1": {
+      "accepted": 308,
+      "embargo": 0,
+      "holdout": 269,
+      "later": 0,
+      "stability": 0,
+      "training": 0,
+      "unavailableV1": {
+        "away_under_2": 2,
+        "both_sides_under_2": 18,
+        "home_under_2": 2,
+        "league_under_15": 17
+      },
+      "v1": 269
+    },
+    "portugal2": {
+      "accepted": 922,
+      "embargo": 3,
+      "holdout": 294,
+      "later": 0,
+      "stability": 168,
+      "training": 387,
+      "unavailableV1": {
+        "away_under_2": 16,
+        "both_sides_under_2": 22,
+        "home_under_2": 16,
+        "league_under_15": 16
+      },
+      "v1": 852
+    },
+    "premier": {
+      "accepted": 1140,
+      "embargo": 9,
+      "holdout": 369,
+      "later": 0,
+      "stability": 192,
+      "training": 498,
+      "unavailableV1": {
+        "away_under_2": 20,
+        "both_sides_under_2": 14,
+        "home_under_2": 20,
+        "league_under_15": 18
+      },
+      "v1": 1068
+    },
+    "primera1": {
+      "accepted": 1140,
+      "embargo": 0,
+      "holdout": 348,
+      "later": 0,
+      "stability": 200,
+      "training": 492,
+      "unavailableV1": {
+        "away_under_2": 26,
+        "both_sides_under_2": 28,
+        "home_under_2": 26,
+        "league_under_15": 20
+      },
+      "v1": 1040
+    },
+    "primera2": {
+      "accepted": 1140,
+      "embargo": 0,
+      "holdout": 354,
+      "later": 0,
+      "stability": 200,
+      "training": 491,
+      "unavailableV1": {
+        "away_under_2": 23,
+        "both_sides_under_2": 29,
+        "home_under_2": 23,
+        "league_under_15": 20
+      },
+      "v1": 1045
+    },
+    "romania1": {
+      "accepted": 798,
+      "embargo": 0,
+      "holdout": 304,
+      "later": 0,
+      "stability": 72,
+      "training": 366,
+      "unavailableV1": {
+        "away_under_2": 12,
+        "both_sides_under_2": 15,
+        "home_under_2": 13,
+        "league_under_15": 16
+      },
+      "v1": 742
+    },
+    "russia": {
+      "accepted": 724,
+      "embargo": 0,
+      "holdout": 232,
+      "later": 0,
+      "stability": 96,
+      "training": 338,
+      "unavailableV1": {
+        "away_under_2": 14,
+        "both_sides_under_2": 14,
+        "home_under_2": 14,
+        "league_under_15": 16
+      },
+      "v1": 666
+    },
+    "saudi1": {
+      "accepted": 918,
+      "embargo": 0,
+      "holdout": 294,
+      "later": 0,
+      "stability": 189,
+      "training": 369,
+      "unavailableV1": {
+        "away_under_2": 18,
+        "both_sides_under_2": 12,
+        "home_under_2": 18,
+        "league_under_15": 18
+      },
+      "v1": 852
+    },
+    "saudi2": {
+      "accepted": 919,
+      "embargo": 0,
+      "holdout": 285,
+      "later": 0,
+      "stability": 182,
+      "training": 370,
+      "unavailableV1": {
+        "away_under_2": 22,
+        "both_sides_under_2": 20,
+        "home_under_2": 22,
+        "league_under_15": 18
+      },
+      "v1": 837
+    },
+    "scot-champ": {
+      "accepted": 549,
+      "embargo": 1,
+      "holdout": 174,
+      "later": 0,
+      "stability": 86,
+      "training": 238,
+      "unavailableV1": {
+        "away_under_2": 14,
+        "both_sides_under_2": 7,
+        "home_under_2": 13,
+        "league_under_15": 16
+      },
+      "v1": 499
+    },
+    "scot-premier": {
+      "accepted": 630,
+      "embargo": 6,
+      "holdout": 221,
+      "later": 0,
+      "stability": 82,
+      "training": 280,
+      "unavailableV1": {
+        "away_under_2": 6,
+        "both_sides_under_2": 11,
+        "home_under_2": 6,
+        "league_under_15": 18
+      },
+      "v1": 589
+    },
+    "scot1": {
+      "accepted": 550,
+      "embargo": 0,
+      "holdout": 172,
+      "later": 0,
+      "stability": 86,
+      "training": 241,
+      "unavailableV1": {
+        "away_under_2": 12,
+        "both_sides_under_2": 12,
+        "home_under_2": 12,
+        "league_under_15": 15
+      },
+      "v1": 499
+    },
+    "scot2": {
+      "accepted": 548,
+      "embargo": 0,
+      "holdout": 171,
+      "later": 0,
+      "stability": 93,
+      "training": 240,
+      "unavailableV1": {
+        "away_under_2": 11,
+        "both_sides_under_2": 7,
+        "home_under_2": 11,
+        "league_under_15": 15
+      },
+      "v1": 504
+    },
+    "segunda1": {
+      "accepted": 918,
+      "embargo": 0,
+      "holdout": 281,
+      "later": 0,
+      "stability": 153,
+      "training": 399,
+      "unavailableV1": {
+        "away_under_2": 19,
+        "both_sides_under_2": 29,
+        "home_under_2": 19,
+        "league_under_15": 18
+      },
+      "v1": 833
+    },
+    "segunda2": {
+      "accepted": 918,
+      "embargo": 0,
+      "holdout": 281,
+      "later": 0,
+      "stability": 154,
+      "training": 400,
+      "unavailableV1": {
+        "away_under_2": 17,
+        "both_sides_under_2": 31,
+        "home_under_2": 17,
+        "league_under_15": 18
+      },
+      "v1": 835
+    },
+    "segunda3": {
+      "accepted": 918,
+      "embargo": 0,
+      "holdout": 277,
+      "later": 0,
+      "stability": 153,
+      "training": 397,
+      "unavailableV1": {
+        "away_under_2": 23,
+        "both_sides_under_2": 27,
+        "home_under_2": 23,
+        "league_under_15": 18
+      },
+      "v1": 827
+    },
+    "segunda4": {
+      "accepted": 918,
+      "embargo": 0,
+      "holdout": 282,
+      "later": 0,
+      "stability": 153,
+      "training": 388,
+      "unavailableV1": {
+        "away_under_2": 23,
+        "both_sides_under_2": 31,
+        "home_under_2": 23,
+        "league_under_15": 18
+      },
+      "v1": 823
+    },
+    "segunda5": {
+      "accepted": 918,
+      "embargo": 0,
+      "holdout": 279,
+      "later": 0,
+      "stability": 154,
+      "training": 394,
+      "unavailableV1": {
+        "away_under_2": 19,
+        "both_sides_under_2": 36,
+        "home_under_2": 19,
+        "league_under_15": 17
+      },
+      "v1": 827
+    },
+    "serbia1": {
+      "accepted": 776,
+      "embargo": 0,
+      "holdout": 288,
+      "later": 0,
+      "stability": 80,
+      "training": 353,
+      "unavailableV1": {
+        "away_under_2": 13,
+        "both_sides_under_2": 13,
+        "home_under_2": 13,
+        "league_under_15": 16
+      },
+      "v1": 721
+    },
+    "slovenia1": {
+      "accepted": 524,
+      "embargo": 0,
+      "holdout": 160,
+      "later": 0,
+      "stability": 90,
+      "training": 240,
+      "unavailableV1": {
+        "away_under_2": 7,
+        "both_sides_under_2": 5,
+        "home_under_2": 7,
+        "league_under_15": 15
+      },
+      "v1": 490
+    },
+    "south": {
+      "accepted": 1654,
+      "embargo": 0,
+      "holdout": 533,
+      "later": 0,
+      "stability": 278,
+      "training": 746,
+      "unavailableV1": {
+        "away_under_2": 25,
+        "both_sides_under_2": 23,
+        "home_under_2": 25,
+        "league_under_15": 24
+      },
+      "v1": 1557
+    },
+    "spain1": {
+      "accepted": 1140,
+      "embargo": 0,
+      "holdout": 369,
+      "later": 0,
+      "stability": 199,
+      "training": 505,
+      "unavailableV1": {
+        "away_under_2": 15,
+        "both_sides_under_2": 19,
+        "home_under_2": 15,
+        "league_under_15": 18
+      },
+      "v1": 1073
+    },
+    "spain2": {
+      "accepted": 1392,
+      "embargo": 0,
+      "holdout": 443,
+      "later": 0,
+      "stability": 233,
+      "training": 616,
+      "unavailableV1": {
+        "away_under_2": 28,
+        "both_sides_under_2": 24,
+        "home_under_2": 28,
+        "league_under_15": 20
+      },
+      "v1": 1292
+    },
+    "sweden1": {
+      "accepted": 720,
+      "embargo": 0,
+      "holdout": 134,
+      "later": 0,
+      "stability": 98,
+      "training": 440,
+      "unavailableV1": {
+        "away_under_2": 8,
+        "both_sides_under_2": 16,
+        "home_under_2": 8,
+        "league_under_15": 16
+      },
+      "v1": 672
+    },
+    "sweden2": {
+      "accepted": 720,
+      "embargo": 0,
+      "holdout": 128,
+      "later": 0,
+      "stability": 97,
+      "training": 430,
+      "unavailableV1": {
+        "away_under_2": 17,
+        "both_sides_under_2": 15,
+        "home_under_2": 17,
+        "league_under_15": 16
+      },
+      "v1": 655
+    },
+    "swiss1": {
+      "accepted": 625,
+      "embargo": 0,
+      "holdout": 224,
+      "later": 0,
+      "stability": 90,
+      "training": 276,
+      "unavailableV1": {
+        "away_under_2": 6,
+        "both_sides_under_2": 4,
+        "home_under_2": 7,
+        "league_under_15": 18
+      },
+      "v1": 590
+    },
+    "swiss2": {
+      "accepted": 540,
+      "embargo": 0,
+      "holdout": 171,
+      "later": 0,
+      "stability": 91,
+      "training": 242,
+      "unavailableV1": {
+        "away_under_2": 6,
+        "both_sides_under_2": 7,
+        "home_under_2": 8,
+        "league_under_15": 15
+      },
+      "v1": 504
+    },
+    "thai1": {
+      "accepted": 720,
+      "embargo": 1,
+      "holdout": 228,
+      "later": 0,
+      "stability": 122,
+      "training": 313,
+      "unavailableV1": {
+        "away_under_2": 12,
+        "both_sides_under_2": 16,
+        "home_under_2": 12,
+        "league_under_15": 16
+      },
+      "v1": 664
+    },
+    "turkey1": {
+      "accepted": 1028,
+      "embargo": 0,
+      "holdout": 294,
+      "later": 0,
+      "stability": 189,
+      "training": 479,
+      "unavailableV1": {
+        "away_under_2": 14,
+        "both_sides_under_2": 20,
+        "home_under_2": 14,
+        "league_under_15": 18
+      },
+      "v1": 962
+    },
+    "turkey2": {
+      "accepted": 1070,
+      "embargo": 0,
+      "holdout": 358,
+      "later": 0,
+      "stability": 210,
+      "training": 410,
+      "unavailableV1": {
+        "away_under_2": 26,
+        "both_sides_under_2": 23,
+        "home_under_2": 26,
+        "league_under_15": 17
+      },
+      "v1": 978
+    },
+    "wbelgium1": {
+      "accepted": 282,
+      "embargo": 0,
+      "holdout": 108,
+      "later": 0,
+      "stability": 36,
+      "training": 112,
+      "unavailableV1": {
+        "away_under_2": 4,
+        "both_sides_under_2": 3,
+        "home_under_2": 4,
+        "league_under_15": 15
+      },
+      "v1": 256
+    },
+    "wfrance1": {
+      "accepted": 395,
+      "embargo": 0,
+      "holdout": 123,
+      "later": 0,
+      "stability": 66,
+      "training": 162,
+      "unavailableV1": {
+        "away_under_2": 12,
+        "both_sides_under_2": 3,
+        "home_under_2": 12,
+        "league_under_15": 17
+      },
+      "v1": 351
+    },
+    "wgermany1": {
+      "accepted": 446,
+      "embargo": 0,
+      "holdout": 171,
+      "later": 0,
+      "stability": 62,
+      "training": 170,
+      "unavailableV1": {
+        "away_under_2": 9,
+        "both_sides_under_2": 9,
+        "home_under_2": 9,
+        "league_under_15": 16
+      },
+      "v1": 403
+    },
+    "wsweden": {
+      "accepted": 546,
+      "embargo": 0,
+      "holdout": 98,
+      "later": 0,
+      "stability": 76,
+      "training": 328,
+      "unavailableV1": {
+        "away_under_2": 8,
+        "both_sides_under_2": 12,
+        "home_under_2": 8,
+        "league_under_15": 16
+      },
+      "v1": 502
+    }
+  },
+  "exploratory": true,
+  "planSha256": "7dc96791a116721b556ab9b55d7b285d2199656d12059f15fb2d4f4083bc0b5b",
+  "sensitivity": {
+    "holdout": {
+      "eligible": {
+        "base": {
+          "eceMinusV1": {
+            "delta": 0.006293793364923044,
+            "interval95": [
+              0.000227639408342978,
+              0.01039782038664959
+            ]
+          },
+          "fourWeekVsV1": {
+            "brier": [
+              0.026258962474618255,
+              0.03104841748788205
+            ],
+            "logloss": [
+              0.036255600262290376,
+              0.04310099598489881
+            ]
+          },
+          "meanProbabilityMinusObserved": {
+            "away": {
+              "interval95": [
+                -0.004732847409690776,
+                0.006830423811155598
+              ],
+              "mean": 0.0010195956929164504
+            },
+            "draw": {
+              "interval95": [
+                -6.617522722603471e-05,
+                0.010108337440794393
+              ],
+              "mean": 0.005140946685532301
+            },
+            "home": {
+              "interval95": [
+                -0.01310786230034844,
+                0.0001253157491356347
+              ],
+              "mean": -0.006160542378448749
+            }
+          }
+        },
+        "common": {
+          "eceMinusV1": {
+            "delta": -0.003149782515200831,
+            "interval95": [
+              -0.005068033618387336,
+              0.0012741686933810117
+            ]
+          },
+          "fourWeekVsV1": {
+            "brier": [
+              -0.0002862644463341249,
+              0.00017875147013300538
+            ],
+            "logloss": [
+              -0.0004418419326292954,
+              0.00023282517517458204
+            ]
+          },
+          "meanProbabilityMinusObserved": {
+            "away": {
+              "interval95": [
+                -0.0036363828931792685,
+                0.009108971064141099
+              ],
+              "mean": 0.0026936509647896324
+            },
+            "draw": {
+              "interval95": [
+                -0.004262700641470944,
+                0.005915189136723313
+              ],
+              "mean": 0.0009657443481910389
+            },
+            "home": {
+              "interval95": [
+                -0.01047909110133902,
+                0.0026691248506482694
+              ],
+              "mean": -0.003659395312980671
+            }
+          }
+        },
+        "partial": {
+          "eceMinusV1": {
+            "delta": -0.0032496658377219843,
+            "interval95": [
+              -0.005823823044348667,
+              0.001234164039236918
+            ]
+          },
+          "fourWeekVsV1": {
+            "brier": [
+              -0.0009740665279787478,
+              0.0004256534981628328
+            ],
+            "logloss": [
+              -0.001571398614755202,
+              0.0004957145891132154
+            ]
+          },
+          "meanProbabilityMinusObserved": {
+            "away": {
+              "interval95": [
+                -0.003979011272482286,
+                0.008641717932083194
+              ],
+              "mean": 0.0022835007057947906
+            },
+            "draw": {
+              "interval95": [
+                -0.0027627585736093637,
+                0.007566801463911144
+              ],
+              "mean": 0.002531051309534861
+            },
+            "home": {
+              "interval95": [
+                -0.011685551187195262,
+                0.0016517348015417535
+              ],
+              "mean": -0.004814552015329651
+            }
+          }
+        },
+        "v1": {
+          "meanProbabilityMinusObserved": {
+            "away": {
+              "interval95": [
+                0.0030130542928682945,
+                0.015951207220686416
+              ],
+              "mean": 0.00946743115901249
+            },
+            "draw": {
+              "interval95": [
+                -0.01247954973911757,
+                -0.0023329315013825465
+              ],
+              "mean": -0.007268055200869252
+            },
+            "home": {
+              "interval95": [
+                -0.009006247933338134,
+                0.0041672772682632845
+              ],
+              "mean": -0.002199375958143232
+            }
+          }
+        }
+      },
+      "matched": {
+        "base": {
+          "eceMinusV1": {
+            "delta": 0.0062510284271392325,
+            "interval95": [
+              0.0002962729001405828,
+              0.010238349314839967
+            ]
+          },
+          "fourWeekVsV1": {
+            "brier": [
+              0.025796420483336843,
+              0.03064040743099175
+            ],
+            "logloss": [
+              0.0356264180344074,
+              0.04242232089101072
+            ]
+          },
+          "meanProbabilityMinusObserved": {
+            "away": {
+              "interval95": [
+                -0.005182780248622146,
+                0.00654213866938476
+              ],
+              "mean": 0.0006163621690728371
+            },
+            "draw": {
+              "interval95": [
+                6.638888013256014e-05,
+                0.010194231813579292
+              ],
+              "mean": 0.005235405421633775
+            },
+            "home": {
+              "interval95": [
+                -0.012987640841701755,
+                0.0005503777430232758
+              ],
+              "mean": -0.005851767590706613
+            }
+          }
+        },
+        "common": {
+          "eceMinusV1": {
+            "delta": -0.003284368912815006,
+            "interval95": [
+              -0.005119019229922079,
+              0.0014571230882239954
+            ]
+          },
+          "fourWeekVsV1": {
+            "brier": [
+              -0.0003198517572011664,
+              0.00019018956278021894
+            ],
+            "logloss": [
+              -0.0004912272049443366,
+              0.0002538850152767553
+            ]
+          },
+          "meanProbabilityMinusObserved": {
+            "away": {
+              "interval95": [
+                -0.0038058385092456606,
+                0.009062567851160153
+              ],
+              "mean": 0.002542830554738375
+            },
+            "draw": {
+              "interval95": [
+                -0.004064143273314986,
+                0.0060354825811456455
+              ],
+              "mean": 0.0011618595293845118
+            },
+            "home": {
+              "interval95": [
+                -0.010682407599751368,
+                0.002859354642878318
+              ],
+              "mean": -0.0037046900841228867
+            }
+          }
+        },
+        "learned": {
+          "eceMinusV1": {
+            "delta": 0.004797863071397084,
+            "interval95": [
+              0.0012676139236845847,
+              0.007292800910355874
+            ]
+          },
+          "fourWeekVsV1": {
+            "brier": [
+              -0.011930473640266457,
+              -0.008740527120590397
+            ],
+            "logloss": [
+              -0.0168157219155459,
+              -0.012005262970870147
+            ]
+          },
+          "meanProbabilityMinusObserved": {
+            "away": {
+              "interval95": [
+                0.003905455345925505,
+                0.01665564640836136
+              ],
+              "mean": 0.010210697200065856
+            },
+            "draw": {
+              "interval95": [
+                -0.017436625280317333,
+                -0.007462613264836951
+              ],
+              "mean": -0.012324797112623844
+            },
+            "home": {
+              "interval95": [
+                -0.004910883537065079,
+                0.008796020377437756
+              ],
+              "mean": 0.002114099912558002
+            }
+          }
+        },
+        "partial": {
+          "eceMinusV1": {
+            "delta": -0.003412188341521778,
+            "interval95": [
+              -0.005917691443014624,
+              0.0012676247051809182
+            ]
+          },
+          "fourWeekVsV1": {
+            "brier": [
+              -0.0009979739195163963,
+              0.00043330101655620067
+            ],
+            "logloss": [
+              -0.0016211168973244753,
+              0.0005185784760357311
+            ]
+          },
+          "meanProbabilityMinusObserved": {
+            "away": {
+              "interval95": [
+                -0.0041955352532078456,
+                0.00862936507366419
+              ],
+              "mean": 0.002127892272497012
+            },
+            "draw": {
+              "interval95": [
+                -0.002462594598780364,
+                0.007761276577293107
+              ],
+              "mean": 0.002745439613698499
+            },
+            "home": {
+              "interval95": [
+                -0.011888501284383882,
+                0.001903067363251314
+              ],
+              "mean": -0.00487333188619551
+            }
+          }
+        },
+        "specialist": {
+          "eceMinusV1": {
+            "delta": -0.003566871622289563,
+            "interval95": [
+              -0.005881150568720423,
+              0.0025391089585341097
+            ]
+          },
+          "fourWeekVsV1": {
+            "brier": [
+              -0.0004683248334508566,
+              0.0016560045674335444
+            ],
+            "logloss": [
+              -0.0008540342658839794,
+              0.0023299584225260446
+            ]
+          },
+          "meanProbabilityMinusObserved": {
+            "away": {
+              "interval95": [
+                -0.004934726457162693,
+                0.007792958494823655
+              ],
+              "mean": 0.0014118902820248283
+            },
+            "draw": {
+              "interval95": [
+                -0.0017358280096397818,
+                0.008648199069642233
+              ],
+              "mean": 0.003490843597936652
+            },
+            "home": {
+              "interval95": [
+                -0.011892529260637896,
+                0.0017784255660363499
+              ],
+              "mean": -0.0049027338799614816
+            }
+          }
+        },
+        "v1": {
+          "meanProbabilityMinusObserved": {
+            "away": {
+              "interval95": [
+                0.002844491763912122,
+                0.015897665990739884
+              ],
+              "mean": 0.00930040278784783
+            },
+            "draw": {
+              "interval95": [
+                -0.012283175370077252,
+                -0.0021994401406121933
+              ],
+              "mean": -0.007059335957223888
+            },
+            "home": {
+              "interval95": [
+                -0.009161443762230216,
+                0.004304311379341851
+              ],
+              "mean": -0.002241066830623937
+            }
+          }
+        }
+      }
+    },
+    "later": {
+      "eligible": {},
+      "matched": {}
+    },
+    "stability": {
+      "eligible": {
+        "base": {
+          "eceMinusV1": {
+            "delta": 0.01040565244742217,
+            "interval95": [
+              0.002585498989944601,
+              0.012888786994531345
+            ]
+          },
+          "fourWeekVsV1": {
+            "brier": null,
+            "logloss": null
+          },
+          "meanProbabilityMinusObserved": {
+            "away": {
+              "interval95": [
+                -0.009776037626057906,
+                0.004672560276884021
+              ],
+              "mean": -0.0021724788299963744
+            },
+            "draw": {
+              "interval95": [
+                0.0028808021294864606,
+                0.018752460813537986
+              ],
+              "mean": 0.01012162147587525
+            },
+            "home": {
+              "interval95": [
+                -0.01737644012928269,
+                0.0016864584826650443
+              ],
+              "mean": -0.007949142645878876
+            }
+          }
+        },
+        "common": {
+          "eceMinusV1": {
+            "delta": 0.0012375320374686432,
+            "interval95": [
+              -0.004219249798810193,
+              0.006423908575962363
+            ]
+          },
+          "fourWeekVsV1": {
+            "brier": null,
+            "logloss": null
+          },
+          "meanProbabilityMinusObserved": {
+            "away": {
+              "interval95": [
+                -0.010023433623269367,
+                0.0037369791805442845
+              ],
+              "mean": -0.0026284684614667066
+            },
+            "draw": {
+              "interval95": [
+                0.0011352470665083859,
+                0.017350389124346565
+              ],
+              "mean": 0.008635044928495707
+            },
+            "home": {
+              "interval95": [
+                -0.015470826387656858,
+                0.003568721350798715
+              ],
+              "mean": -0.006006576467029
+            }
+          }
+        },
+        "partial": {
+          "eceMinusV1": {
+            "delta": 0.002366012106654494,
+            "interval95": [
+              -0.004061417499992163,
+              0.006640836601252291
+            ]
+          },
+          "fourWeekVsV1": {
+            "brier": null,
+            "logloss": null
+          },
+          "meanProbabilityMinusObserved": {
+            "away": {
+              "interval95": [
+                -0.009886716059536439,
+                0.004161886511647761
+              ],
+              "mean": -0.002390144554692077
+            },
+            "draw": {
+              "interval95": [
+                0.0015835768488540569,
+                0.017531268043753014
+              ],
+              "mean": 0.008870423861774899
+            },
+            "home": {
+              "interval95": [
+                -0.015882579955056514,
+                0.003017206303764289
+              ],
+              "mean": -0.006480279307082822
+            }
+          }
+        },
+        "v1": {
+          "meanProbabilityMinusObserved": {
+            "away": {
+              "interval95": [
+                -0.0035410422974795235,
+                0.010151309871257693
+              ],
+              "mean": 0.0038001877990158995
+            },
+            "draw": {
+              "interval95": [
+                -0.007047674338017229,
+                0.009144970607607978
+              ],
+              "mean": 0.00044421503535342833
+            },
+            "home": {
+              "interval95": [
+                -0.013676154110875123,
+                0.005313869815705863
+              ],
+              "mean": -0.0042444028343693214
+            }
+          }
+        }
+      },
+      "matched": {
+        "base": {
+          "eceMinusV1": {
+            "delta": 0.01040565244742217,
+            "interval95": [
+              0.002585498989944601,
+              0.012888786994531345
+            ]
+          },
+          "fourWeekVsV1": {
+            "brier": null,
+            "logloss": null
+          },
+          "meanProbabilityMinusObserved": {
+            "away": {
+              "interval95": [
+                -0.009776037626057906,
+                0.004672560276884021
+              ],
+              "mean": -0.0021724788299963744
+            },
+            "draw": {
+              "interval95": [
+                0.0028808021294864606,
+                0.018752460813537986
+              ],
+              "mean": 0.01012162147587525
+            },
+            "home": {
+              "interval95": [
+                -0.01737644012928269,
+                0.0016864584826650443
+              ],
+              "mean": -0.007949142645878876
+            }
+          }
+        },
+        "common": {
+          "eceMinusV1": {
+            "delta": 0.0012375320374686432,
+            "interval95": [
+              -0.004219249798810193,
+              0.006423908575962363
+            ]
+          },
+          "fourWeekVsV1": {
+            "brier": null,
+            "logloss": null
+          },
+          "meanProbabilityMinusObserved": {
+            "away": {
+              "interval95": [
+                -0.010023433623269367,
+                0.0037369791805442845
+              ],
+              "mean": -0.0026284684614667066
+            },
+            "draw": {
+              "interval95": [
+                0.0011352470665083859,
+                0.017350389124346565
+              ],
+              "mean": 0.008635044928495707
+            },
+            "home": {
+              "interval95": [
+                -0.015470826387656858,
+                0.003568721350798715
+              ],
+              "mean": -0.006006576467029
+            }
+          }
+        },
+        "learned": {
+          "eceMinusV1": {
+            "delta": 0.005326911267219263,
+            "interval95": [
+              0.00046102786253797835,
+              0.007858523763817333
+            ]
+          },
+          "fourWeekVsV1": {
+            "brier": null,
+            "logloss": null
+          },
+          "meanProbabilityMinusObserved": {
+            "away": {
+              "interval95": [
+                0.000802130413505806,
+                0.014859729941626154
+              ],
+              "mean": 0.00827073452051117
+            },
+            "draw": {
+              "interval95": [
+                -0.01327009945316571,
+                0.002802177292155717
+              ],
+              "mean": -0.005854350502862456
+            },
+            "home": {
+              "interval95": [
+                -0.011720184136238912,
+                0.007115157652755129
+              ],
+              "mean": -0.0024163840176487034
+            }
+          }
+        },
+        "partial": {
+          "eceMinusV1": {
+            "delta": 0.002366012106654494,
+            "interval95": [
+              -0.004061417499992163,
+              0.006640836601252291
+            ]
+          },
+          "fourWeekVsV1": {
+            "brier": null,
+            "logloss": null
+          },
+          "meanProbabilityMinusObserved": {
+            "away": {
+              "interval95": [
+                -0.009886716059536439,
+                0.004161886511647761
+              ],
+              "mean": -0.002390144554692077
+            },
+            "draw": {
+              "interval95": [
+                0.0015835768488540569,
+                0.017531268043753014
+              ],
+              "mean": 0.008870423861774899
+            },
+            "home": {
+              "interval95": [
+                -0.015882579955056514,
+                0.003017206303764289
+              ],
+              "mean": -0.006480279307082822
+            }
+          }
+        },
+        "specialist": {
+          "eceMinusV1": {
+            "delta": 0.0024935325890672383,
+            "interval95": [
+              -0.003906681797268714,
+              0.007602581046243131
+            ]
+          },
+          "fourWeekVsV1": {
+            "brier": null,
+            "logloss": null
+          },
+          "meanProbabilityMinusObserved": {
+            "away": {
+              "interval95": [
+                -0.010329662957905867,
+                0.004004604791337956
+              ],
+              "mean": -0.002664141355913364
+            },
+            "draw": {
+              "interval95": [
+                0.0011185219228502506,
+                0.016940595984034003
+              ],
+              "mean": 0.008359194096822049
+            },
+            "home": {
+              "interval95": [
+                -0.01509459829607575,
+                0.0037238217086975503
+              ],
+              "mean": -0.005695052740908688
+            }
+          }
+        },
+        "v1": {
+          "meanProbabilityMinusObserved": {
+            "away": {
+              "interval95": [
+                -0.0035410422974795235,
+                0.010151309871257693
+              ],
+              "mean": 0.0038001877990158995
+            },
+            "draw": {
+              "interval95": [
+                -0.007047674338017229,
+                0.009144970607607978
+              ],
+              "mean": 0.00044421503535342833
+            },
+            "home": {
+              "interval95": [
+                -0.013676154110875123,
+                0.005313869815705863
+              ],
+              "mean": -0.0042444028343693214
+            }
+          }
+        }
+      }
+    }
+  },
+  "source": "charts",
+  "total": {
+    "accepted": 76800,
+    "embargo": 89,
+    "holdout": 23312,
+    "later": 0,
+    "stability": 12126,
+    "training": 35515,
+    "unavailableV1": {
+      "away_under_2": 1338,
+      "both_sides_under_2": 1459,
+      "home_under_2": 1342,
+      "league_under_15": 1619
+    },
+    "v1": 71042
+  }
+}
