@@ -1,0 +1,79 @@
+[
+  {
+    "repo": "openfootball/italy",
+    "commit": "a2397b0ffd9cbbb609c77950f9e496de28f4db99",
+    "path": "2026-27/1-seriea.txt",
+    "sha": "653fb813c3481d44e4b3adb47f04e09b8c30dc07",
+    "size": 21797
+  },
+  {
+    "repo": "openfootball/espana",
+    "commit": "2a585f770010c88d2bd9875f7ab9ecbcf8a9d5dd",
+    "path": "2026-27/1-liga.txt",
+    "sha": "6cf146e62dc3aed1ad202b98b864a5007394ee7c",
+    "size": 23838
+  },
+  {
+    "repo": "openfootball/austria",
+    "commit": "627ba1b3ebddc5a513420239356f490bef2453ec",
+    "path": "2026-27/1-bundesliga.txt",
+    "sha": "3d94e3020c2fbe38f298af9e5d63369fbc069c95",
+    "size": 10671
+  },
+  {
+    "repo": "openfootball/europe",
+    "commit": "ad0889ecbffdeee33bb2681cb9c7c4e72f1b76ab",
+    "path": "czech-republic/2026-27_cz1.txt",
+    "sha": "003dab1b459b8aa9f0468b9e1b3b36299c2f6ed3",
+    "size": 18968
+  },
+  {
+    "repo": "openfootball/europe",
+    "commit": "ad0889ecbffdeee33bb2681cb9c7c4e72f1b76ab",
+    "path": "france/2026-27_fr1.txt",
+    "sha": "18b31b29e627b76444a91ba2f064b4146b701345",
+    "size": 18294
+  },
+  {
+    "repo": "openfootball/europe",
+    "commit": "ad0889ecbffdeee33bb2681cb9c7c4e72f1b76ab",
+    "path": "greece/2026-27_gr1.txt",
+    "sha": "887c592e263406efc12eae97a5c808422957c09c",
+    "size": 11449
+  },
+  {
+    "repo": "openfootball/europe",
+    "commit": "ad0889ecbffdeee33bb2681cb9c7c4e72f1b76ab",
+    "path": "netherlands/2026-27_nl1.txt",
+    "sha": "3b2fb126cd4fce3dc3491dac973da4b58fda8840",
+    "size": 18414
+  },
+  {
+    "repo": "openfootball/europe",
+    "commit": "ad0889ecbffdeee33bb2681cb9c7c4e72f1b76ab",
+    "path": "portugal/2026-27_pt1.txt",
+    "sha": "a883c49b16303797f2a304aed9cb49320d56fa11",
+    "size": 19216
+  },
+  {
+    "repo": "openfootball/europe",
+    "commit": "ad0889ecbffdeee33bb2681cb9c7c4e72f1b76ab",
+    "path": "scotland/2026-27_sco1.txt",
+    "sha": "60b4918c6ee436fae3716ebe50dbcbc6b9cb84fb",
+    "size": 12952
+  },
+  {
+    "repo": "openfootball/europe",
+    "commit": "ad0889ecbffdeee33bb2681cb9c7c4e72f1b76ab",
+    "path": "switzerland/2026-27_ch1.txt",
+    "sha": "d0234e0d4356fa92adcf6b2fdc728014ce081136",
+    "size": 12444
+  },
+  {
+    "repo": "openfootball/europe",
+    "commit": "ad0889ecbffdeee33bb2681cb9c7c4e72f1b76ab",
+    "path": "turkey/2026-27_tr1.txt",
+    "sha": "8596a2f7d0b4d8830225d9a1c8f44abe26e2b5a5",
+    "size": 17420
+  }
+]

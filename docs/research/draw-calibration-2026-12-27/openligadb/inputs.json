@@ -1,0 +1,198 @@
+{
+  "catalogSha256": "1321dc862bac4fad81c37cf323325f07895f0fda0e4eb1767ee43156428e5362",
+  "csvSha256": "07f2d281bd80c888186b5939b85ce6f51bf443939377696350065be21d090d81",
+  "license": "ODbL-1.0",
+  "national": {
+    "austria-2026-27-1-bundesliga.txt": {
+      "last": "2026-09-20",
+      "later": 0,
+      "scored": 42
+    },
+    "espana-2026-27-1-liga.txt": {
+      "last": "2026-09-20",
+      "later": 0,
+      "scored": 69
+    },
+    "europe-czech-republic-2026-27_cz1.txt": {
+      "last": "2026-09-20",
+      "later": 0,
+      "scored": 71
+    },
+    "europe-france-2026-27_fr1.txt": {
+      "last": "2026-09-20",
+      "later": 0,
+      "scored": 45
+    },
+    "europe-greece-2026-27_gr1.txt": {
+      "last": "2026-09-20",
+      "later": 0,
+      "scored": 35
+    },
+    "europe-netherlands-2026-27_nl1.txt": {
+      "last": "2026-09-20",
+      "later": 0,
+      "scored": 63
+    },
+    "europe-portugal-2026-27_pt1.txt": {
+      "last": "2026-09-20",
+      "later": 0,
+      "scored": 62
+    },
+    "europe-scotland-2026-27_sco1.txt": {
+      "last": "2026-09-20",
+      "later": 0,
+      "scored": 42
+    },
+    "europe-switzerland-2026-27_ch1.txt": {
+      "last": "2026-09-20",
+      "later": 0,
+      "scored": 54
+    },
+    "europe-turkey-2026-27_tr1.txt": {
+      "last": "2026-09-07",
+      "later": 0,
+      "scored": 36
+    },
+    "italy-2026-27-1-seriea.txt": {
+      "last": "2026-09-20",
+      "later": 0,
+      "scored": 50
+    }
+  },
+  "schedules": {
+    "BLÖ": {
+      "asof": "Sun, 27 Dec 2026 22:53:02 GMT",
+      "contentType": "application/json; charset=utf-8",
+      "laterRecorded": 0,
+      "laterScheduled": 0,
+      "league": "austria1",
+      "leagueId": 5990,
+      "recorded": 0,
+      "rejected": {},
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "total": 0,
+      "url": "https://api.openligadb.de/getmatchdata/BL%C3%96/2026"
+    },
+    "bl1": {
+      "asof": "Sun, 27 Dec 2026 22:51:56 GMT",
+      "contentType": "application/json; charset=utf-8",
+      "laterRecorded": 90,
+      "laterScheduled": 90,
+      "league": "germany1",
+      "leagueId": 4937,
+      "recorded": 126,
+      "rejected": {
+        "outsideWindow": 180
+      },
+      "sha256": "d5a540cd08dedc7baea32afec4cc92c6cfd5e0dd6aff07e14a0252851f45a01c",
+      "total": 306,
+      "url": "https://api.openligadb.de/getmatchdata/bl1/2026"
+    },
+    "bl2": {
+      "asof": "Sun, 27 Dec 2026 22:52:13 GMT",
+      "contentType": "application/json; charset=utf-8",
+      "laterRecorded": 90,
+      "laterScheduled": 90,
+      "league": "germany2",
+      "leagueId": 4938,
+      "recorded": 144,
+      "rejected": {
+        "outsideWindow": 162
+      },
+      "sha256": "388cac8e345cb6806a3139b7faf644491945b610c85a3547e159e46ccb828b70",
+      "total": 306,
+      "url": "https://api.openligadb.de/getmatchdata/bl2/2026"
+    },
+    "bl2h": {
+      "asof": "Sun, 27 Dec 2026 22:53:11 GMT",
+      "contentType": "application/json; charset=utf-8",
+      "laterRecorded": 0,
+      "laterScheduled": 90,
+      "league": "germany2",
+      "leagueId": 5958,
+      "recorded": 0,
+      "rejected": {
+        "outsideWindow": 162,
+        "unfinished": 144
+      },
+      "sha256": "b5607280464dfec7e062c4edc56aee1e70bcbf1760c3c2d9a9af68a1e57dcbcb",
+      "total": 306,
+      "url": "https://api.openligadb.de/getmatchdata/bl2h/2026"
+    },
+    "bl3": {
+      "asof": "Sun, 27 Dec 2026 22:52:21 GMT",
+      "contentType": "application/json; charset=utf-8",
+      "laterRecorded": 111,
+      "laterScheduled": 111,
+      "league": "germany3",
+      "leagueId": 4939,
+      "recorded": 180,
+      "rejected": {
+        "outsideWindow": 200
+      },
+      "sha256": "8f451416f010b137a30f3acc2d5d548b56cd2b9ce1296a50ea8ed7c7c713f813",
+      "total": 380,
+      "url": "https://api.openligadb.de/getmatchdata/bl3/2026"
+    },
+    "ere": {
+      "asof": "Sun, 27 Dec 2026 22:52:53 GMT",
+      "contentType": "application/json; charset=utf-8",
+      "laterRecorded": 88,
+      "laterScheduled": 88,
+      "league": "holland1",
+      "leagueId": 6027,
+      "recorded": 151,
+      "rejected": {
+        "outsideWindow": 155
+      },
+      "sha256": "95c3bf6afacdc22eb9d166e363e6cb2dfd4df491ce42ac56d47d7799d7ce61ba",
+      "total": 306,
+      "url": "https://api.openligadb.de/getmatchdata/ere/2026"
+    },
+    "ffb1": {
+      "asof": "Sun, 27 Dec 2026 22:52:40 GMT",
+      "contentType": "application/json; charset=utf-8",
+      "laterRecorded": 56,
+      "laterScheduled": 56,
+      "league": "wgermany1",
+      "leagueId": 5972,
+      "recorded": 91,
+      "rejected": {
+        "outsideWindow": 91
+      },
+      "sha256": "c1d62348469c9a8f254b5359ea94d807d12a9d72e24380c718443baaf62dc26d",
+      "total": 182,
+      "url": "https://api.openligadb.de/getmatchdata/ffb1/2026"
+    },
+    "rln": {
+      "asof": "Sun, 27 Dec 2026 22:52:45 GMT",
+      "contentType": "application/json; charset=utf-8",
+      "laterRecorded": 85,
+      "laterScheduled": 99,
+      "league": "germany-north",
+      "leagueId": 5998,
+      "recorded": 175,
+      "rejected": {
+        "outsideWindow": 117,
+        "unfinished": 14
+      },
+      "sha256": "3936dac06f780084746a1e86024bc5c1a4f4872e5ff92f15dd748053b4e985f0",
+      "total": 306,
+      "url": "https://api.openligadb.de/getmatchdata/rln/2026"
+    },
+    "öbl": {
+      "asof": "Sun, 27 Dec 2026 22:53:18 GMT",
+      "contentType": "application/json; charset=utf-8",
+      "laterRecorded": 0,
+      "laterScheduled": 0,
+      "league": "austria1",
+      "leagueId": 6032,
+      "recorded": 0,
+      "rejected": {},
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "total": 0,
+      "url": "https://api.openligadb.de/getmatchdata/%C3%B6bl/2026"
+    }
+  },
+  "source": "https://www.openligadb.de"
+}

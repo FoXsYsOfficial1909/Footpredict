@@ -116,7 +116,7 @@
       "8989": "Telstar",
       "8990": "Twente",
       "8991": "Utrecht",
-      "8992": "Willem II"
+      "8992": null
     }
   },
   "otherArchive": {
@@ -132,7 +132,8 @@
       "league": "holland1",
       "extra": {
         "ADO Den Haag": 8979,
-        "SC Cambuur-Leeuwarden": 1279
+        "SC Cambuur-Leeuwarden": 1279,
+        "Willem II Tilburg": 8992
       }
     }
   }
