@@ -6,10 +6,23 @@ export function scoreQuality(probabilities,score){
     top:leaders.length===1?leaders[0]:null,topProbability:max,correct:leaders.length===1?leaders[0]===actual:null};
 }
 
+// The only eligibility rule for a hit is a unique, unrounded 1X2 maximum.
+// Probability losses still include every verified outcome, including ties.
+export function summarizeOutcomes(scored){
+  let numerator=0,denominator=0;
+  for(const {metrics} of scored){
+    if(typeof metrics.correct!=='boolean')continue;
+    denominator++;
+    numerator+=Number(metrics.correct);
+  }
+  return {verified:scored.length,numerator,denominator,ties:scored.length-denominator,
+    accuracy:denominator?numerator/denominator:null};
+}
+
 export function summarizeQuality(records){
-  const scored=records.filter(record=>record.metrics),eligible=scored.filter(record=>record.metrics.correct!==null);
+  const scored=records.filter(record=>record.metrics);
+  const {verified,numerator,denominator,ties,accuracy}=summarizeOutcomes(scored);
   const average=key=>scored.length?scored.reduce((sum,row)=>sum+row.metrics[key],0)/scored.length:null;
-  return {n:scored.length,brier:average('brier'),logLoss:average('logLoss'),
-    correct:eligible.filter(row=>row.metrics.correct).length,topEligible:eligible.length,ties:scored.length-eligible.length,
-    accuracy:eligible.length?eligible.filter(row=>row.metrics.correct).length/eligible.length:null};
+  return {n:verified,brier:average('brier'),logLoss:average('logLoss'),
+    correct:numerator,topEligible:denominator,ties,accuracy};
 }

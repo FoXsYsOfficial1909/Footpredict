@@ -1,4 +1,4 @@
-import {API,loadQuality} from './quality-data-v2.js';
+import {API,loadQuality} from './quality-data-v2.js?v=2.2';
 import {rounded,validProbabilities} from './forecast-display.js';
 const $=id=>document.getElementById(id);
 const percent=value=>typeof value==='number'?(value*100).toFixed(1).replace('.',',')+'%':'—';

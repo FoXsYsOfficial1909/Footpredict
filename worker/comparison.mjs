@@ -172,10 +172,14 @@ export async function settleComparisons(db,services,protocol=COMPARISON_PROTOCOL
   return {selected:rows.results.length,checked:fixtureIds.length};
 }
 
-export async function comparisonReport(db,now=Date.now(),protocol=COMPARISON_PROTOCOL,{paused=false,includeRelease=false}={}){
+export async function comparisonReport(db,now=Date.now(),protocol=COMPARISON_PROTOCOL,{paused=false,includeRelease=false,onV1}={}){
   const config=series(protocol);
   const exists=await db.prepare("SELECT name FROM sqlite_master WHERE type='table' AND name=?1").bind(config.predictions).first();
   const records=exists?(await db.prepare(`SELECT fixture_id,kickoff_at,saved_at,protocol,
+    ${onV1?`CASE WHEN json_extract(payload,'$.schemaVersion')=1 AND json_extract(payload,'$.protocol')=p.protocol
+      AND json_extract(payload,'$.fixtureId')=p.fixture_id AND json_extract(payload,'$.market')='1X2_REGULATION'
+      AND json_extract(payload,'$.kickoff')=p.kickoff_at AND json_extract(payload,'$.savedAt')=p.saved_at
+      THEN 1 ELSE 0 END AS snapshot_verified,`:''}
     json_extract(payload,'$.home') AS home,json_extract(payload,'$.away') AS away,
     json_extract(payload,'$.stats') AS stats,json_extract(payload,'$.year') AS year,json_extract(payload,'$.models') AS models,json_extract(payload,'$.league') AS league,
     ${config.nightly&&includeRelease?"json_extract(payload,'$.goalMarkets') AS goal_markets,":""}
@@ -186,6 +190,10 @@ export async function comparisonReport(db,now=Date.now(),protocol=COMPARISON_PRO
   const fixtures=[],windowRows=[],releaseRows=[],goalRows=[];
   for(const row of records){
     const models=parse(row.models),latest=parse(row.latest)||{status:'pending'};
+    // Stream only the v1 projection into the public audit before any paired
+    // model checks or response limits. No second D1 scan or extra API payload.
+    if(onV1 && row.snapshot_verified===1 && row.league==='PL' && models?.v1?.modelVersion===V1)
+      onV1(row,models.v1,latest);
     let state=latest.status==='settled'?'settled':latest.status==='pending'?'pending':'review';
     if(!config.keys.every(key=>valid(models?.[key]?.probabilities))||models.v1.modelVersion!==V1||models.v2.modelVersion!==V2||
       (config.nightly&&!validNightlySnapshot(models.candidate,row.saved_at))||
