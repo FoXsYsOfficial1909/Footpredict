@@ -1,0 +1,47 @@
+{
+  "planSha256": "442bce100106221a140e84dc850f4528cbbf25300de963392775a664c87c56ac",
+  "sources": {
+    "charts": {
+      "conflicts": {
+        "egypt": 1,
+        "eng1": 87,
+        "eng2": 96
+      },
+      "firstDate": "2023-02-17",
+      "fixtureSha256": "e199743ddde88a7a2ec819a9845f2cff09b5168b32060ed7af86cedec0a44448",
+      "forecasts": 70834,
+      "lastDate": "2026-07-05",
+      "leagues": 92,
+      "manifestSha256": "e75d03ec6b1a334b86a52e2edd17e114c900dc24ea5b40f5e7ac309e8f19c219",
+      "results": 76560,
+      "rowsSha256": "abd968a405e4ca57d6f37fe4b48b663d78852b8723169b3945923b76c4e67ee9",
+      "unavailable": {
+        "away_under_2": 1327,
+        "both_sides_under_2": 1450,
+        "home_under_2": 1330,
+        "league_under_15": 1619
+      }
+    },
+    "openfootball": {
+      "conflicts": {
+        "eg.1": 1,
+        "en.3": 87,
+        "en.4": 96
+      },
+      "firstDate": "2022-07-15",
+      "fixtureSha256": "370424b7b255762ad0513bde5b76fc9b90d7452b610cb7fc78beb48d6214ac23",
+      "forecasts": 19376,
+      "lastDate": "2026-09-20",
+      "leagues": 32,
+      "manifestSha256": "edaca2f77fb71fcc31cd87d36393abb8fcacfee4becce12d512c9c0bfa19682c",
+      "results": 21382,
+      "rowsSha256": "f581d9bb7adf14e774285bb3e9d347c4670cff3611675c1a91573a68793027a2",
+      "unavailable": {
+        "away_under_2": 392,
+        "both_sides_under_2": 597,
+        "home_under_2": 388,
+        "league_under_15": 629
+      }
+    }
+  }
+}
