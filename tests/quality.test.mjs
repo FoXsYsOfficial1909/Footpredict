@@ -88,7 +88,8 @@ function ledger(){
     CREATE TABLE observations(seq INTEGER PRIMARY KEY,prediction_id TEXT,payload TEXT);
     CREATE TABLE automation_predictions(fixture_id INTEGER PRIMARY KEY,model_version TEXT,kickoff_at TEXT,saved_at TEXT,probabilities TEXT,metadata TEXT);
     CREATE TABLE automation_results(seq INTEGER PRIMARY KEY,fixture_id INTEGER,payload TEXT);`);
-  const a=row('v1'),b=row('v2'),snapshot={provider:a.provider,trust:a.trust,market:a.market,league:a.league,homeId:61,awayId:66,homeName:a.home_name,awayName:a.away_name,
+  const a=row('v1'),b=row('v2'),snapshot={schemaVersion:1,modelVersion:a.model_version,predictionId:a.prediction_id,fixtureId:a.fixture_id,kickoffAt:kickoff,
+    provider:a.provider,trust:a.trust,market:a.market,league:a.league,homeId:61,awayId:66,homeName:a.home_name,awayName:a.away_name,
     probabilities:JSON.parse(a.probabilities),stats:{baseCounts:[4,3,3]},inputs:[{marker:'large-private-inputs-not-exported'}]};
   db.sqlite.prepare('INSERT INTO predictions VALUES (?,?,?,?,?,?)').run(a.prediction_id,a.fixture_id,a.model_version,kickoff,a.saved_at,JSON.stringify(snapshot));
   db.sqlite.prepare('INSERT INTO observations VALUES (?,?,?)').run(1,a.prediction_id,a.latest);

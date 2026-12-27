@@ -1,9 +1,41 @@
-import {scoreQuality, summarizeQuality} from './metrics.mjs';
+import {scoreQuality, summarizeQuality, summarizeOutcomes} from './metrics.mjs';
 
 const DAY = 86400000;
 const validVector = p => Array.isArray(p) && p.length === 3 &&
   p.every(v => Number.isFinite(v) && v >= 0 && v <= 1) &&
   Math.abs(p.reduce((a, b) => a + b, 0) - 1) < 1e-8;
+
+// Use full validated records, never the paired subset or the paged response.
+// Multiple ledgers can register the same fixture at different times. Take its
+// first verified pre-match forecast without inspecting which choice won.
+export function publicAccuracy(records, modelVersion, now) {
+  const groups = new Map();
+  for (const r of records) {
+    if (r.key !== 'v1' || r.modelVersion !== modelVersion || r.state !== 'settled' ||
+        !r.metrics || !(Date.parse(r.kickoff) <= now)) continue;
+    if (!groups.has(r.fixtureId)) groups.set(r.fixtureId, []);
+    groups.get(r.fixtureId).push(r);
+  }
+  const verified = [];
+  let conflictingFixtures = 0;
+  for (const group of groups.values()) {
+    const first = group.reduce((a, b) => Date.parse(a.savedAt) <= Date.parse(b.savedAt) ? a : b);
+    if (group.some(r => r.homeId !== first.homeId || r.awayId !== first.awayId ||
+        r.league !== first.league || Date.parse(r.kickoff) !== Date.parse(first.kickoff) ||
+        r.score.home !== first.score.home || r.score.away !== first.score.away ||
+        (Date.parse(r.savedAt) === Date.parse(first.savedAt) &&
+          r.probabilities.some((p, i) => p !== first.probabilities[i])))) {
+      conflictingFixtures++;
+      continue;
+    }
+    verified.push(first);
+  }
+  const start = now - 30 * DAY;
+  return {schemaVersion: 1, modelVersion, asOf: new Date(now).toISOString(),
+    from30Days: new Date(start).toISOString(), conflictingFixtures,
+    last30Days: summarizeOutcomes(verified.filter(r => Date.parse(r.kickoff) >= start)),
+    lifetime: summarizeOutcomes(verified)};
+}
 
 function calibration(rows, key) {
   const bins = Array.from({length: 3}, () => Array.from({length: 5}, () => ({n: 0, sum: 0, hits: 0})));
