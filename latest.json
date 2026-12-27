@@ -159,23 +159,23 @@
   "latestCheck": {
     "schemaVersion": 1,
     "protocol": "continuous-training-1",
-    "checkedAt": "2026-12-26T22:25:54.099404+00:00",
-    "asOf": "2026-12-26",
+    "checkedAt": "2026-12-27T06:34:18.779801+00:00",
+    "asOf": "2026-12-27",
     "league": "ELC",
     "division": "E1",
     "method": "shots_on_target",
     "promotedToDefault": false,
-    "trainingFingerprint": "8dc4f1f0250230f6459eec3aea6194873956568bd8f0c4617f08ff7e6f3a0887",
+    "trainingFingerprint": "e94010be731f4018d9828596559856334d9fb17a7ae71ac78abef06536ee47e3",
     "inputMatches": 6336,
-    "trainingCutoffExclusive": "2026-12-25",
+    "trainingCutoffExclusive": "2026-12-26",
     "latestInputMatch": "2026-12-19",
-    "status": "unchanged",
-    "modelSha256": "b174d444e3787f84ac190a84b30a9a6e984a85b324f8745b0dc5804248cec8cf",
-    "reason": "inputs_and_daily_cutoff_unchanged",
+    "status": "failed",
+    "reason": "input_check_or_training_failed",
+    "errorType": "HTTPError",
     "repository": "FoXsYsOfficial1909/Footpredict",
-    "runId": "52017826654",
+    "runId": "52069519203",
     "runAttempt": "1",
     "sourceCommit": "e4469d0994817436814f68781d2d789b0b6326c1",
-    "runUrl": "https://github.com/FoXsYsOfficial1909/Footpredict/actions/runs/52017826654"
+    "runUrl": "https://github.com/FoXsYsOfficial1909/Footpredict/actions/runs/52069519203"
   }
 }
