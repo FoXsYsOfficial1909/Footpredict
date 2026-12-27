@@ -1,0 +1,59 @@
+{
+  "protocol": "league-calibration-1",
+  "asOfExclusive": "2026-12-27",
+  "baseCommit": "e755a8be740a8cf17e4ba98fa1c74b9be549877e",
+  "retrospective": true,
+  "automaticPromotion": false,
+  "sources": {
+    "charts": {
+      "repository": "https://github.com/ddevetak/football-results-dataset",
+      "commit": "6c393d702874b64aaac22fd5927b10806cd5c84a",
+      "attribution": "Damir Devetak, Football Charts, Football Match Results and Goal Timing, 92 Leagues (2023–2026), 2026.12. Filtered, replayed and aggregated.",
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "sha256": {
+        "football_results.csv": "2717d7504cf263d69756365daea615bc11e4378026819e24bb4acbd28de18e9c",
+        "leagues.csv": "a527ab1d12cf1e46aba9def599aea7fd1a0c5bb58c4b858827b520519486896f"
+      },
+      "rawRows": 76805,
+      "leagues": 92
+    },
+    "openfootball": {
+      "repository": "https://github.com/openfootball/football.json",
+      "commit": "d2e7f3a19cc33c927bc094a6206e6251475cfa20",
+      "attribution": "OpenFootball contributors. League results, season starts from 2022. Filtered, replayed and aggregated independently.",
+      "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "files": 81,
+      "manifestSha256": "29133f1af7b108a84cf39eb3ff10d9e10e41f6de5e23b5410598f7bea48ede5c"
+    }
+  },
+  "trainBefore": "2024-12-29",
+  "stability": ["2025-01-01", "2025-07-01"],
+  "holdout": ["2025-07-01", "2026-08-01"],
+  "later": ["2026-08-01", "2026-12-27"],
+  "hoursBeforeKickoff": 24,
+  "finishSafetyHours": 4,
+  "dateOnlyMinimumGapDays": 4,
+  "modelVersion": "poisson-1.0.0",
+  "primary": "partial",
+  "comparators": ["v1", "base"],
+  "descriptiveModels": ["common", "specialist", "learned"],
+  "calibration": {
+    "slopeBounds": [0.6, 1.8],
+    "biasBounds": [-0.5, 0.5],
+    "commonPrecision": 1,
+    "partialPrecision": 30,
+    "specialistPrecision": 1,
+    "minimumTrainingRowsPerSpecialist": 100,
+    "minimumTrainingRowsCommon": 300
+  },
+  "learned": {"half_life": 365, "ridge": 0.03, "window_days": 1095},
+  "metrics": ["brier", "logloss"],
+  "probabilityFloor": 1e-12,
+  "tieTolerance": 1e-12,
+  "bins": 10,
+  "bootstrap": {"block": "monday-week", "samples": 2000, "seed": 20261227},
+  "minLeagueMatches": 100,
+  "minLeagueDays": 20,
+  "minWeeksForInterval": 8,
+  "prospectiveValidationRequired": true
+}
