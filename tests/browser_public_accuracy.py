@@ -8,6 +8,7 @@ import sys
 from urllib.parse import urlsplit
 
 from playwright.sync_api import sync_playwright
+from helpers.local_d1 import check_local, local_worker
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT))
@@ -17,6 +18,10 @@ OUTPUT = Path(os.getenv('FOOTPREDICT_TEST_OUTPUT', ROOT / 'artifacts/home-accura
 OUTPUT.mkdir(parents=True, exist_ok=True)
 CAPTURE = os.getenv('FOOTPREDICT_QUALITY_FIXTURE')
 CALENDAR = os.getenv('FOOTPREDICT_CALENDAR_DIR')
+TOOLS = os.getenv('FOOTPREDICT_MINIFLARE_DIR')
+EVIDENCE = os.getenv('FOOTPREDICT_EVIDENCE_DIR')
+if EVIDENCE and not TOOLS:
+    raise ValueError('FOOTPREDICT_EVIDENCE_DIR requires FOOTPREDICT_MINIFLARE_DIR')
 ORIGIN = 'https://footpredict-api.wzjp5747md.workers.dev'
 cmd = ['node', 'tests/helpers/home-quality.mjs'] + ([CAPTURE] if CAPTURE else [])
 bundle = json.loads(subprocess.check_output(cmd, cwd=ROOT, text=True,
@@ -60,12 +65,16 @@ if CAPTURE:
     independent_check(cases['projection'])
 
 
-def check(browser, case, width):
+def check(browser, case, width, local=None):
     opts = dict(viewport={'width': width, 'height': 844}, is_mobile=width < 700, has_touch=width < 700)
-    page = browser.new_page(**opts)
+    page = browser.new_page(service_workers='block', **opts)
     if case in ('projection', 'original'):
         page.clock.set_fixed_time(datetime.fromisoformat(cases[case]['generatedAt']))
+    if local and EVIDENCE:
+        captured = json.loads((Path(EVIDENCE) / 'guest-quality.json').read_text())
+        page.clock.set_fixed_time(datetime.fromisoformat(captured['generatedAt']))
     errors, requests, unexpected = [], [], []
+    direct = []
     page.on('pageerror', lambda e: errors.append(str(e)))
     response_case = [case]
 
@@ -77,6 +86,15 @@ def check(browser, case, width):
             return route.abort()
         if not r.url.startswith(ORIGIN + '/'):
             return route.abort()
+        # Only the loopback Worker sees these GETs. No HTTP redirect, no
+        # replacement of the bundled JS or the public response body.
+        if local and (url.path in bundle['assets'] or url.path == '/v1/quality'):
+            response = page.request.get(local + url.path, max_redirects=0)
+            assert response.status == 200
+            if url.path == '/v1/quality':
+                requests.append(url.path)
+                direct.append(response.json())
+            return route.fulfill(response=response)
         if url.path in bundle['assets']:
             entry = bundle['assets'][url.path]
             return route.fulfill(content_type=entry['contentType'], body=entry['body'])
@@ -86,7 +104,7 @@ def check(browser, case, width):
                 return route.fulfill(status=503, json={'error': 'unavailable'})
             return route.fulfill(json=cases[response_case[0]])
         if url.path == '/fd/competitions/PL/matches':
-            if CALENDAR and case in ('projection', 'original'):
+            if CALENDAR and (case in ('projection', 'original') or local and EVIDENCE):
                 stem = Path(CALENDAR)/('PL-' + url.query.split('=')[-1])
                 metadata = json.loads(stem.with_suffix('.meta.json').read_text())
                 headers = {k: v for k, v in metadata.items() if k.startswith('X-') and v}
@@ -109,6 +127,10 @@ def check(browser, case, width):
     if width <= 700:
         assert not page.locator('#v2Overview').evaluate('e=>e.open')
     rates = cases.get(case, {}).get('publicAccuracy') if case not in ('altered', 'legacy', 'outage') else None
+    if local:
+        assert len(direct) == 1
+        check_local(direct[0], EVIDENCE)
+        rates = direct[0]['publicAccuracy']
     if not rates:
         assert root.get_attribute('data-state') == 'unavailable'
         assert '%' not in root.inner_text() and root.locator('[data-period]').count() == 0
@@ -127,11 +149,11 @@ def check(browser, case, width):
             else:
                 assert '%' not in text
                 assert ('Нет явного лидера' if m['verified'] else 'Нет результатов') in text
-    if case == 'projection' and CALENDAR:
+    if (case == 'projection' or local and EVIDENCE) and CALENDAR:
         assert page.locator('.v2-match').count() > 0
     assert requests.count('/v1/quality') == 1, requests
     page.screenshot(path=str(OUTPUT / f'{case}-{width}.png'))
-    if case == 'projection' or case == 'standard':
+    if case in ('projection', 'standard') or local:
         page.click('#v2Theme')
         assert page.evaluate("document.documentElement.dataset.theme === 'light'")
         assert page.evaluate('document.documentElement.scrollWidth <= innerWidth')
@@ -153,6 +175,9 @@ def check(browser, case, width):
         assert root.locator('strong').count() == 2
     assert not errors, errors
     assert not unexpected, unexpected
+    if local:
+        print('D1_BROWSER_PASS', width, 'captured subset' if EVIDENCE else 'synthetic',
+              'verified', rates['lifetime']['verified'], 'cards', page.locator('.v2-match').count())
     page.close()
 
 
@@ -162,6 +187,10 @@ with sync_playwright() as playwright:
         for case in [*cases, 'outage']:
             for width in ([320, 390, 1280] if case in ('standard', 'projection') else [390]):
                 check(browser, case, width)
+        if TOOLS:
+            with local_worker(ROOT, TOOLS, EVIDENCE) as local:
+                for width in (320, 390, 1280):
+                    check(browser, 'd1-subset' if EVIDENCE else 'd1-synthetic', width, local)
     finally:
         browser.close()
 print('HOME_ACCURACY_PASS', json.dumps({'cases': [*cases, 'outage'], 'widths': [320, 390, 1280],
