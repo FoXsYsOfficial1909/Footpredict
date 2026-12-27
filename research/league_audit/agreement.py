@@ -9,9 +9,11 @@ from pathlib import Path
 
 from . import PLAN, PLAN_FILE, PLAN_SHA, digest
 from .crosscheck import check_league
+from .draws import draw_report
 from .outcomes import evaluate
 from .replay import SOURCES, read_league, read_manifest, replay_league
 from .report import write_json
+from .review import artifacts
 from .secondary import summarize
 
 NAMES_FILE = PLAN_FILE.parent/'source-names.json'
@@ -86,7 +88,7 @@ def filtered(source, original, excluded, directory):
     return rows,manifest['eventIds']
 
 
-def audit(charts_root, openfootball_root, replay, compare_only=False):
+def audit(charts_root, openfootball_root, replay, compare_only=False, draw_output=None, reports=None):
     raw = NAMES_FILE.read_bytes()
     if sha256(raw).hexdigest() != NAMES_SHA:
         raise ValueError('Unexpected team mapping version')
@@ -100,11 +102,21 @@ def audit(charts_root, openfootball_root, replay, compare_only=False):
     result = dict(exploratory=True, planSha256=PLAN_SHA, mappingSha256=NAMES_SHA, totals=overall, divisions=matches)
     if compare_only:
         return result
+    draws = dict(exploratory=True, planSha256=PLAN_SHA, mappingSha256=NAMES_SHA)
     for source in SOURCES:
+        if draw_output:
+            manifest, original_models, reference, _ = artifacts(reports/source,source)
+            if manifest != read_manifest(source,replay/source):
+                raise ValueError('Primary report and replay differ')
+            full = {c: read_league(replay/source,c,m) for c,m in manifest['leagues'].items()}
+            draws[source] = {'primary': draw_report(full,original_models,reference)}
+            del full, reference, _
         groups,ids = filtered(source,data[source],removed[source],replay/source)
         # Always refit the common and local corrections, even if only one
         # division's historic labels were affected by a disagreement.
         models,periods,screen = evaluate(groups,source)
+        if draw_output:
+            draws[source]['sensitivity'] = draw_report(groups,models,periods)
         by_period = {}
         for name,period in periods.items():
             total = period['total']
@@ -127,6 +139,8 @@ def audit(charts_root, openfootball_root, replay, compare_only=False):
                               trainingRows=models['common']['trainingRows'],
                               replayed=sum('v1' in r for rows in groups.values() for r in rows),
                               accepted=sum(len(g) for g in groups.values()))
+    if draw_output:
+        write_json(draw_output,draws)
     return result
 
 
@@ -137,6 +151,10 @@ if __name__ == '__main__':
     parser.add_argument('--replay', type=Path, required=True)
     parser.add_argument('--output', type=Path, required=True)
     parser.add_argument('--compare-only', action='store_true')
+    parser.add_argument('--draw-output', type=Path)
+    parser.add_argument('--reports', type=Path, default=PLAN_FILE.parent)
     args = parser.parse_args()
-    report = audit(args.charts,args.openfootball,args.replay,args.compare_only)
+    if args.draw_output and args.compare_only:
+        parser.error('Draw scores require full sensitivity evaluation')
+    report = audit(args.charts,args.openfootball,args.replay,args.compare_only,args.draw_output,args.reports)
     write_json(args.output,report)
