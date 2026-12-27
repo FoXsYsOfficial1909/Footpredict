@@ -1,0 +1,72 @@
+{
+  "artifacts": {
+    "calibrators.json": "c51f1c566e63c93cb26be61c30f89cabcc674d30feb54440d3ea3e2009c82504",
+    "coverage.json": "3d5a545b0636e19ae2859cbfa781c0bb17357f9e4a761abd9402915e3671cfb9",
+    "outcomes.json.gz": "a7af1bfe547809f4342c75f4a7807de5c937bca1958cc530b8f75eff65b7887e",
+    "secondary.json.gz": "8e0a8c746921d384131c8712ff99e682db00bb358a492a6a3727885144ccd654"
+  },
+  "attribution": {
+    "attribution": "Damir Devetak, Football Charts, Football Match Results and Goal Timing, 92 Leagues (2023–2026), 2026.12. Filtered, replayed and aggregated.",
+    "commit": "6c393d702874b64aaac22fd5927b10806cd5c84a",
+    "leagues": 92,
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "rawRows": 76805,
+    "repository": "https://github.com/ddevetak/football-results-dataset",
+    "sha256": {
+      "football_results.csv": "2717d7504cf263d69756365daea615bc11e4378026819e24bb4acbd28de18e9c",
+      "leagues.csv": "a527ab1d12cf1e46aba9def599aea7fd1a0c5bb58c4b858827b520519486896f"
+    }
+  },
+  "planSha256": "7dc96791a116721b556ab9b55d7b285d2199656d12059f15fb2d4f4083bc0b5b",
+  "protocol": "league-calibration-1",
+  "replayManifestSha256": "8870f9807f42e1b8416f56dd29fd1950db12e475ced14377ae2d1085121cc586",
+  "retrospective": true,
+  "screen": {
+    "automaticPromotion": false,
+    "checks": {
+      "holdout.partial-base.brier": {
+        "macroBelowZero": true,
+        "matchedBelowZero": true,
+        "upperBelowZero": true
+      },
+      "holdout.partial-base.logloss": {
+        "macroBelowZero": true,
+        "matchedBelowZero": true,
+        "upperBelowZero": true
+      },
+      "holdout.partial-v1.brier": {
+        "macroBelowZero": true,
+        "matchedBelowZero": true,
+        "upperBelowZero": false
+      },
+      "holdout.partial-v1.logloss": {
+        "macroBelowZero": true,
+        "matchedBelowZero": true,
+        "upperBelowZero": false
+      },
+      "stability.partial-base.brier": {
+        "macroBelowZero": true,
+        "matchedBelowZero": true,
+        "upperBelowZero": true
+      },
+      "stability.partial-base.logloss": {
+        "macroBelowZero": true,
+        "matchedBelowZero": true,
+        "upperBelowZero": true
+      },
+      "stability.partial-v1.brier": {
+        "macroBelowZero": true,
+        "matchedBelowZero": true,
+        "upperBelowZero": false
+      },
+      "stability.partial-v1.logloss": {
+        "macroBelowZero": true,
+        "matchedBelowZero": true,
+        "upperBelowZero": false
+      }
+    },
+    "passed": false,
+    "prospectiveValidationRequired": true
+  },
+  "source": "charts"
+}

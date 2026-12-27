@@ -1,0 +1,68 @@
+{
+  "artifacts": {
+    "calibrators.json": "5f0a9f418a5c4ae2556f7a6e46e5f1044e69a3a5f877c8af2af9e3b586a231f4",
+    "coverage.json": "f1b55a4e4d4f9a9683d661ad3f4b018f975d8cbab88164a3c92343a08eba2475",
+    "outcomes.json.gz": "d77feaf3957e18aff23ae6ffce256d4c09b2544945a59bff21868e2d5b22e214",
+    "secondary.json.gz": "37250a31b39a039799efa76f22b886e7fbede875f418358f4785d2c8827ccf76"
+  },
+  "attribution": {
+    "attribution": "OpenFootball contributors. League results, season starts from 2022. Filtered, replayed and aggregated independently.",
+    "commit": "d2e7f3a19cc33c927bc094a6206e6251475cfa20",
+    "files": 81,
+    "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "manifestSha256": "29133f1af7b108a84cf39eb3ff10d9e10e41f6de5e23b5410598f7bea48ede5c",
+    "repository": "https://github.com/openfootball/football.json"
+  },
+  "planSha256": "7dc96791a116721b556ab9b55d7b285d2199656d12059f15fb2d4f4083bc0b5b",
+  "protocol": "league-calibration-1",
+  "replayManifestSha256": "544caa9f25d7768897d7282cac25e19d7f04e7864a2b970de45d3a903a21dae6",
+  "retrospective": true,
+  "screen": {
+    "automaticPromotion": false,
+    "checks": {
+      "holdout.partial-base.brier": {
+        "macroBelowZero": true,
+        "matchedBelowZero": true,
+        "upperBelowZero": true
+      },
+      "holdout.partial-base.logloss": {
+        "macroBelowZero": true,
+        "matchedBelowZero": true,
+        "upperBelowZero": true
+      },
+      "holdout.partial-v1.brier": {
+        "macroBelowZero": false,
+        "matchedBelowZero": false,
+        "upperBelowZero": false
+      },
+      "holdout.partial-v1.logloss": {
+        "macroBelowZero": false,
+        "matchedBelowZero": false,
+        "upperBelowZero": false
+      },
+      "stability.partial-base.brier": {
+        "macroBelowZero": true,
+        "matchedBelowZero": true,
+        "upperBelowZero": true
+      },
+      "stability.partial-base.logloss": {
+        "macroBelowZero": true,
+        "matchedBelowZero": true,
+        "upperBelowZero": true
+      },
+      "stability.partial-v1.brier": {
+        "macroBelowZero": false,
+        "matchedBelowZero": true,
+        "upperBelowZero": false
+      },
+      "stability.partial-v1.logloss": {
+        "macroBelowZero": false,
+        "matchedBelowZero": true,
+        "upperBelowZero": false
+      }
+    },
+    "passed": false,
+    "prospectiveValidationRequired": true
+  },
+  "source": "openfootball"
+}
