@@ -10,6 +10,7 @@ from scipy.optimize import check_grad
 
 from research.league_audit import PLAN, PLAN_SHA
 from research.league_audit.calibrators import IDENTITY, apply_frozen, fit, fit_all, objective
+from research.league_audit.crosscheck import check_league
 from research.league_audit.outcomes import ALL, check_gate, coverage, evaluate_period
 from research.league_audit.replay import cutoff_for, read_league, replay_league, write_gzip
 from research.league_audit.scoring import binary_losses, outcome_scores, paired, reliability
@@ -89,7 +90,14 @@ class SourceTests(unittest.TestCase):
             for i, day in enumerate(['2024-12-31','2025-01-01','2025-01-02','2025-02-01']):
                 add_game(league,day+'T12:00:00Z',score=[0,4] if changed else [3,0])
             league.validate()
-            return replay_league(league,False)
+            ids, rows = replay_league(league,False)
+            checked = check_league(league.results,rows,ids,False)
+            self.assertEqual(checked['secondary'],3)
+            changed_event = dict(rows[-1]['secondary'], binary=[0.]*len(ids))
+            corrupted = rows[:-1]+[dict(rows[-1], secondary=changed_event)]
+            with self.assertRaisesRegex(ValueError, 'Card probabilities'):
+                check_league(league.results,corrupted,ids,False)
+            return ids,rows
         ids, first = simulate(False)
         _, second = simulate(True)
         self.assertEqual(first[:100],second[:100])
