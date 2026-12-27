@@ -1,6 +1,6 @@
 import {rounded, topOutcome} from './forecast-display.js';
 import {MODEL, getRecord, assessConfidence} from './v2-evidence.js';
-import {API,peekQuality} from './quality-data-v2.js';
+import {API,peekQuality} from './quality-data-v2.js?v=2.2';
 import {forecastMarkets,marketGroups,marketQuote} from './forecast-markets.js';
 export {rounded} from './forecast-display.js';
 

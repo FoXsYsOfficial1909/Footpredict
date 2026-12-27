@@ -61,6 +61,37 @@ html[data-theme=light] .app-tabs a:hover { background:#deece3; }
   #v2Analytics .v2-series-table th { padding-inline:3px;overflow-wrap:normal; }
 }
 
+.v2-accuracy {
+  padding: 14px 18px;
+  margin-top: 12px;
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  background: var(--panel);
+  font-size: 13px;
+  font-variant-numeric: tabular-nums;
+  overflow-wrap: anywhere;
+}
+.v2-accuracy h2 { margin: 0; font-size: 16px; }
+.v2-accuracy h3 { margin: 0; color: var(--muted); font-size: 13px; font-weight: 500; }
+#v2AccuracyPeriods:not([hidden]) {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+  margin-top: 10px;
+}
+#v2AccuracyPeriods > div + div { padding-left: 16px; border-left: 1px solid var(--line); }
+.v2-accuracy-value { display: flex; align-items: baseline; flex-wrap: wrap; gap: 2px 10px; margin: 4px 0; }
+.v2-accuracy-value strong { font-size: 24px; line-height: 1.2; }
+.v2-accuracy-sample { display: flex; flex-wrap: wrap; gap: 0 14px; }
+#v2AccuracyNote { margin: 10px 0 0; font-size: 12px; }
+@media (max-width: 700px) {
+  .v2-accuracy { padding: 12px; font-size: 12px; }
+  .v2-accuracy h3 { font-size: 12px; }
+  .v2-accuracy-value { gap: 2px 6px; }
+  .v2-accuracy-value strong { font-size: 21px; }
+  #v2AccuracyPeriods:not([hidden]) { gap: 8px; }
+  #v2AccuracyPeriods > div + div { padding-left: 8px; }
+}
 .v2-overview-panel {
   margin: 0 0 16px;
 }
@@ -72,6 +103,7 @@ html[data-theme=light] .app-tabs a:hover { background:#deece3; }
   cursor: pointer;
 }
 .v2-overview-panel .v2-overview {
+  grid-template-columns: repeat(2,minmax(0,1fr));
   margin: 0 0 12px;
 }
 #content {

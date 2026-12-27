@@ -204,3 +204,42 @@ test('public GET /v1/quality returns accurate full counts without writes or raw 
   assert.equal(db.sqlite.prepare('SELECT total_changes() AS n').get().n, before);
   assert.ok(!JSON.stringify(q).includes('private sentinel'));
 });
+
+test('client accepts only consistent server counters for this model and exact UTC periods', async () => {
+  const {publicAccuracyView} = await import('../quality-data-v2.js');
+  const packet = buildQuality(standard(), [], NOW);
+  const before = structuredClone(packet);
+  assert.deepEqual(publicAccuracyView(packet), packet.publicAccuracy);
+  assert.deepEqual(packet, before);
+  for (const change of [
+    q => {delete q.publicAccuracy;}, q => q.publicAccuracy.schemaVersion++,
+    q => q.cohorts.v1.modelVersion = 'poisson-other', q => q.publicAccuracy.modelVersion = 'other',
+    q => q.publicAccuracy.asOf = iso(NOW - 1), q => q.publicAccuracy.from30Days = iso(NOW - 7 * DAY),
+    q => q.publicAccuracy.last30Days.verified++, q => q.publicAccuracy.lifetime.ties = -1,
+    q => q.publicAccuracy.last30Days.accuracy = 1, q => q.publicAccuracy.last30Days.numerator = '1',
+    q => q.publicAccuracy.last30Days = expected(3, 3), q => q.publicAccuracy.last30Days = expected(0, 2),
+    q => q.publicAccuracy.lifetime = {...expected(0, 0), accuracy: 0},
+    q => q.publicAccuracy.conflictingFixtures = 1.1, q => q.publicAccuracy.lifetime = null
+  ]) {
+    const corrupted = structuredClone(packet);
+    change(corrupted);
+    assert.equal(publicAccuracyView(corrupted), null, String(change));
+  }
+  assert.equal(publicAccuracyView(null), null);
+  const zero = buildQuality([], [], NOW);
+  assert.deepEqual(publicAccuracyView(zero), zero.publicAccuracy);
+  const allTies = buildQuality([row(1, NOW - DAY, tie)], [], NOW);
+  assert.deepEqual(publicAccuracyView(allTies), allTies.publicAccuracy);
+});
+
+test('client renders neither capped fixtures nor unlabelled or unrelated comparison values as public hits', async () => {
+  const {publicAccuracyView} = await import('../quality-data-v2.js');
+  const q = buildQuality(standard(), [], NOW);
+  q.fixtures = [];
+  q.nightly = {models: {v1: {accuracy: 1}}};
+  q.cohorts.v1.metrics.accuracy = 0;
+  q.windows.groups.all[30].models.v1.accuracy = .9;
+  assert.deepEqual(publicAccuracyView(q).last30Days, expected(1, 2, 1));
+  delete q.publicAccuracy;
+  assert.equal(publicAccuracyView(q), null);
+});

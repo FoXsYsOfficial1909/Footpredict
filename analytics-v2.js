@@ -1,4 +1,4 @@
-import {loadQuality, peekQuality} from './quality-data-v2.js';
+import {loadQuality, peekQuality, publicAccuracyView} from './quality-data-v2.js?v=2.2';
 import {rounded, topOutcome, validProbabilities} from './forecast-display.js';
 
 const $ = id => document.getElementById(id);
@@ -153,6 +153,39 @@ function renderGoalQuality(target, report) {
   audit.target = '_blank'; audit.rel = 'noopener noreferrer'; target.append(audit);
 }
 
+function renderPublicAccuracy(packet) {
+  const report = publicAccuracyView(packet);
+  const root = $('v2PublicAccuracy');
+  const grid = $('v2AccuracyPeriods');
+  grid.replaceChildren();
+  grid.hidden = !report;
+  const note = $('v2AccuracyNote');
+  if (!report) {
+    root.dataset.state = 'unavailable';
+    note.textContent = packet ? 'Нет подтверждённой сводки за оба периода.' :
+      'Не удалось загрузить статистику. Обнови результаты в разделе «Аналитика ИИ».';
+    return;
+  }
+  for (const [key, title] of [['last30Days', 'Последние 30 дней'], ['lifetime', 'За всё время']]) {
+    const m = report[key];
+    const period = el('div');
+    period.dataset.period = key;
+    period.append(el('h3', title));
+    const value = el('div', undefined, 'v2-accuracy-value');
+    if (m.denominator) {
+      value.append(el('strong', pct(m.accuracy)), el('span', m.numerator + ' из ' + m.denominator));
+    } else {
+      value.append(el('span', m.verified ? 'Нет явного лидера' : 'Нет результатов'));
+    }
+    const sample = el('div', undefined, 'v2-accuracy-sample muted');
+    sample.append(el('span', 'Проверено ' + m.verified), el('span', 'Без лидера ' + m.ties));
+    period.append(value, sample);
+    grid.append(period);
+  }
+  note.textContent = 'Матчи с равными максимумами в долю не входят. Данные на ' + date(report.asOf) + '.';
+  root.dataset.state = 'ready';
+}
+
 if (typeof document !== 'undefined') {
   const section = el('section', undefined, 'quality-panel'); section.id = 'v2Analytics';
   section.append(el('h3','Качество по периоду и лиге'));
@@ -253,8 +286,8 @@ if (typeof document !== 'undefined') {
   };
 
   function updateOverview(packet) {
+    renderPublicAccuracy(packet);
     renderGoalQuality(goalBody, packet.nightly?.goalMarkets);
-    const m=packet.nightly?.models?.v1;
     const release=packet.nightly?.release;
     if(release){
       const reasons={
@@ -269,12 +302,12 @@ if (typeof document !== 'undefined') {
         (release.paused?' Для новых прогнозов включён Пуассон.':'');
       $('v2Model').textContent=release.useCandidateForNewForecasts?'Ансамбль в АПЛ · Пуассон в остальных лигах':'Пуассон';
     }else releaseInfo.lastElementChild.textContent='Журнал решения пока недоступен.';
-    $('v2Checked').textContent=m?.n ?? '—'; $('v2Accuracy').textContent=pct(m?.accuracy);
     if ($('tab-quality').getAttribute('aria-selected') === 'true') selectLeagues();
     if ($('tab-history').getAttribute('aria-selected') === 'true') renderSaved(packet);
   }
   source.element.onchange=selectLeagues; league.element.onchange=render; period.element.onchange=render;
   window.addEventListener('footpredict:quality-loaded', e=>updateOverview(e.detail));
+  window.addEventListener('footpredict:quality-failed', ()=>renderPublicAccuracy(null));
   window.addEventListener('footpredict:tab-selected', e=>{
     const packet=peekQuality();
     if(e.detail.tab==='quality'&&packet)selectLeagues();

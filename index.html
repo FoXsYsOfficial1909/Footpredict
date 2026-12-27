@@ -374,7 +374,7 @@ body:not(.owner-mode) .record-meta { white-space:normal; }
 #qualityOverview .overview-value { font-variant-numeric:tabular-nums; }
 #qualityOverview > .research-note { grid-column:1/-1; }
 </style>
-<link rel="stylesheet" href="./design-system-v2.css?v=2.1">
+<link rel="stylesheet" href="./design-system-v2.css?v=2.2">
 </head>
 <body>
 <a class="v2-skip" href="#matches">К содержимому</a>
@@ -385,9 +385,14 @@ body:not(.owner-mode) .record-meta { white-space:normal; }
 </header>
 <nav class="app-tabs" role="tablist" aria-label="Разделы приложения"><a id="tab-matches" href="#matches" role="tab" aria-controls="matches" aria-selected="true" tabindex="0" data-app-tab="matches">Матчи</a><a id="tab-history" href="#history" role="tab" aria-controls="history" aria-selected="false" tabindex="-1" data-app-tab="history">История</a><a id="tab-quality" href="#quality" role="tab" aria-controls="quality" aria-selected="false" tabindex="-1" data-app-tab="quality">Аналитика ИИ</a><a id="tab-data" href="#data" role="tab" aria-controls="data" aria-selected="false" tabindex="-1" data-app-tab="data" class="owner-only">Инструменты</a></nav>
 <div id="matches" class="app-panel" role="tabpanel" aria-labelledby="tab-matches" data-app-panel>
+<section id="v2PublicAccuracy" class="v2-accuracy" aria-labelledby="v2AccuracyTitle" aria-live="polite" aria-atomic="true" data-state="loading">
+<h2 id="v2AccuracyTitle">Верные исходы · Пуассон v1</h2>
+<div id="v2AccuracyPeriods" hidden></div>
+<p id="v2AccuracyNote" class="muted">Загружаю результаты предматчевых прогнозов…</p>
+</section>
 <details id="v2Overview" class="v2-overview-panel" open>
 <summary>Сводка и актуальность</summary>
-<div class="v2-overview"><div class="v2-stat"><span>Матчей в загруженном окне</span><strong id="v2Available">—</strong></div><div class="v2-stat"><span>Матчей с прогнозом сегодня</span><strong id="v2Today">—</strong></div><div class="v2-stat"><span>Проверено в совместной серии АПЛ</span><strong id="v2Checked">—</strong></div><div class="v2-stat"><span>Попадания основной модели · серия АПЛ</span><strong id="v2Accuracy">—</strong></div></div>
+<div class="v2-overview"><div class="v2-stat"><span>Матчей в загруженном окне</span><strong id="v2Available">—</strong></div><div class="v2-stat"><span>Матчей с прогнозом сегодня</span><strong id="v2Today">—</strong></div></div>
 <p id="v2Freshness" class="muted small">Актуальность данных проверяется…</p><p class="muted small">Модель для новых матчей · <strong id="v2Model">Пуассон</strong></p>
 </details>
 <div class="workbench">
@@ -672,7 +677,7 @@ body:not(.owner-mode) .record-meta { white-space:normal; }
 <p class="credit"><a href="#data" id="ownerToolsLink">Инструменты владельца</a> · FootPredict 2.0 · Данные: <a href="https://www.football-data.org/">football-data.org</a>, <a href="https://fantasy.premierleague.com/">Fantasy Premier League</a>, ESPN и BBC Sport</p>
 </main>
 <script type="module">
-import {renderExplorer,clearExplorer} from './product-v2.js?v=2.1';
+import {renderExplorer,clearExplorer} from './product-v2.js?v=2.2';
 import {predictScore as predict} from './forecast-markets.js';
 import {rounded,topOutcome,validProbabilities} from './forecast-display.js';
 (() => {
@@ -1664,10 +1669,10 @@ openPremierLeague();
 <script type="module" src="./navigation.js?v=1.8"></script>
 <script type="module" src="./research-ui.js?v=1.9.1"></script>
 <script type="module" src="./automation-ui.js?v=1.8"></script>
-<script type="module" src="./quality-ui.js?v=1.11"></script>
+<script type="module" src="./quality-ui.js?v=1.12"></script>
 <script type="module" src="./trainer-agents-ui.js?v=1.13"></script>
-<script type="module" src="./product-v2.js?v=2.1"></script>
-<script type="module" src="./analytics-v2.js?v=2.1.2"></script>
+<script type="module" src="./product-v2.js?v=2.2"></script>
+<script type="module" src="./analytics-v2.js?v=2.2"></script>
 <script type="module" src="./xg-data-ui.js?v=1.0"></script>
 <script type="module" src="./corners-ui.js?v=1.0"></script>
 <script type="module" src="./training-ui.js"></script>
