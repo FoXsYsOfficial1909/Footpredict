@@ -1,5 +1,6 @@
 """Render the separate, per-source Russian tables from frozen aggregate files."""
 import argparse
+from collections import Counter
 import csv
 from datetime import date, timedelta
 import io
@@ -188,26 +189,39 @@ def coverage_tables(source, meta, review, reports):
     lines = header(source,'Доступность истории и прогнозов по лигам')
     counts = review['total']
     raw = sum(l['raw'] for l in meta['leagues'].values())
+    rejected = sum((Counter(l['excluded']) for l in meta['leagues'].values()),Counter())
+    reasons = {
+        'cross_division_fixture':'Обе копии переходного матча в разных лигах',
+        'missing_or_inconsistent_utc':'Нет надёжного времени начала UTC',
+        'future':'Дата в будущем относительно среза',
+        'outside_season':'Дата за пределами указанного сезона',
+        'unscored':'Нет счёта основного времени',
+        'invalid_teams':'Не определены разные участники',
+        'extra_time_or_penalties':'Дополнительное время или пенальти'}
     lines += [f"В архиве {raw} записей. После проверки сохранено {counts['accepted']} результатов, "
               f"прогнозы v1 воспроизведены для {counts['v1']}. Для обучения поправок доступны "
               f"{counts['training']} прогнозов. В трёхдневный промежуток между обучением и проверкой "
               f"попали ещё {counts['embargo']} прогнозов. Они исключены из настройки и оценки.",
-              'В первой таблице показан весь архив. Нехватка истории подсчитана единожды для каждой '
+              table(['Почему строка исключена до расчёта','Строк'],
+                    [[reasons[k],v] for k,v in sorted(rejected.items())]),
+              'В разбивке по лигам показан весь архив. Нехватка истории подсчитана единожды для каждой '
               'игры. Сначала проверяется минимум 15 игр лиги, затем минимум две домашние игры хозяев '
               'и две гостевые игры гостей. Дата отражает последнюю пригодную игру в архиве. '
               'Ни один архив не удостоверяет свежесть данных для текущего матча.',
               'Идентификаторы PR #3 и приложения служат для сопоставления дивизионов. Совпадение кода '
               'не означает совпадения охвата сезонов или команд. В столбце «Принято» оставлены только '
-              'валидные результаты. Причины исключений сырого источника перечислены в [реестре](coverage.json).']
+              'валидные результаты. Столбец «Повторы» входит в исключения до расчёта. '
+              'См. [правило идентичности](../identity-correction.md) и [реестр](coverage.json).']
     values = []
     for code,league in meta['leagues'].items():
         inv = review['byLeague'][code]
         skipped = inv['unavailableV1']
         values.append([code, (league['country']+' · ' if league['country'] else '')+league['name'],
                        league['archiveCode'] or '—',league['appCode'] or '—',league['lastDate'] or '—',
-                       league['raw'],inv['accepted'],inv['v1'],inv['training'],inv['embargo'],
+                       league['raw'],league['excluded'].get('cross_division_fixture',0),
+                       inv['accepted'],inv['v1'],inv['training'],inv['embargo'],
                        *[skipped.get(k,0) for k in ('league_under_15','home_under_2','away_under_2','both_sides_under_2')]])
-    lines.append(table(['Код','Соревнование','PR #3','Приложение','До','Вход','Принято','v1','Обучение',
+    lines.append(table(['Код','Соревнование','PR #3','Приложение','До','Вход','Повторы','Принято','v1','Обучение',
                         'Зазор','Лига <15','Дом <2','Выезд <2','Обе <2'],values))
     lines.extend(['## По периодам',
                   '«Игры» обозначают принятые результаты периода. Brier, log loss и ECE v1 рассчитаны '

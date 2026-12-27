@@ -7,7 +7,7 @@
     "manifestSha256": "29133f1af7b108a84cf39eb3ff10d9e10e41f6de5e23b5410598f7bea48ede5c",
     "repository": "https://github.com/openfootball/football.json"
   },
-  "dependenciesSha256": "7de95962ebbc50ae01609c90ea170910a2b72d461a03901b781699b2e27826df",
+  "dependenciesSha256": "10901c162a77d467bffebe99c8fc3f108454d4b7e3f7f2d9047688841ddafbf4",
   "eventIds": [
     "home",
     "draw",

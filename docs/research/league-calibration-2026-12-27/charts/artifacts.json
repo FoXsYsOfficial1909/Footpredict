@@ -1,9 +1,9 @@
 {
   "artifacts": {
     "calibrators.json": "c51f1c566e63c93cb26be61c30f89cabcc674d30feb54440d3ea3e2009c82504",
-    "coverage.json": "3d5a545b0636e19ae2859cbfa781c0bb17357f9e4a761abd9402915e3671cfb9",
-    "outcomes.json.gz": "a7af1bfe547809f4342c75f4a7807de5c937bca1958cc530b8f75eff65b7887e",
-    "secondary.json.gz": "8e0a8c746921d384131c8712ff99e682db00bb358a492a6a3727885144ccd654"
+    "coverage.json": "d26f78f985b5c6ea032f8383065a50b8927e2258a6d3f58bcab70932208ef193",
+    "outcomes.json.gz": "6f2845f14f592f169693c882ab694ecc1b6a1183ccf7e733ca9666a3b8d60e33",
+    "secondary.json.gz": "c299ffe5611949e2a22b2e60819e743785b7e9fcc41c6267c4d42cd26bc45658"
   },
   "attribution": {
     "attribution": "Damir Devetak, Football Charts, Football Match Results and Goal Timing, 92 Leagues (2023–2026), 2026.12. Filtered, replayed and aggregated.",
@@ -19,7 +19,7 @@
   },
   "planSha256": "7dc96791a116721b556ab9b55d7b285d2199656d12059f15fb2d4f4083bc0b5b",
   "protocol": "league-calibration-1",
-  "replayManifestSha256": "8870f9807f42e1b8416f56dd29fd1950db12e475ced14377ae2d1085121cc586",
+  "replayManifestSha256": "e75d03ec6b1a334b86a52e2edd17e114c900dc24ea5b40f5e7ac309e8f19c219",
   "retrospective": true,
   "screen": {
     "automaticPromotion": false,

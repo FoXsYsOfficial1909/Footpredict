@@ -12,8 +12,8 @@ from research.league_audit.review import artifacts, estimates, population_counts
 from research.league_audit.tables import EVENTS, render
 
 EXPECTED = {
-    'charts': dict(leagues=92, raw=76805, accepted=76800, v1=71042, training=35515, embargo=89,
-                   stability=(12294,12126,12126,91), holdout=(24473,23312,23043,91), later=(0,0,0,0)),
+    'charts': dict(leagues=92, raw=76805, accepted=76744, v1=71018, training=35515, embargo=89,
+                   stability=(12294,12126,12126,91), holdout=(24417,23288,23019,91), later=(0,0,0,0)),
     'openfootball': dict(leagues=32, raw=27557, accepted=21566, v1=19560, training=9503, embargo=85,
                          stability=(5080,4728,3417,18), holdout=(5084,4796,4149,17), later=(542,448,376,8))
 }

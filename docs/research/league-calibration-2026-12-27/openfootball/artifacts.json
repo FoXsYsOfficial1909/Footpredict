@@ -1,9 +1,9 @@
 {
   "artifacts": {
     "calibrators.json": "5f0a9f418a5c4ae2556f7a6e46e5f1044e69a3a5f877c8af2af9e3b586a231f4",
-    "coverage.json": "f1b55a4e4d4f9a9683d661ad3f4b018f975d8cbab88164a3c92343a08eba2475",
-    "outcomes.json.gz": "d77feaf3957e18aff23ae6ffce256d4c09b2544945a59bff21868e2d5b22e214",
-    "secondary.json.gz": "37250a31b39a039799efa76f22b886e7fbede875f418358f4785d2c8827ccf76"
+    "coverage.json": "dd114c5e1a58ea49b5ccef691596520cb6da51fd7d0b8749ec51e2d1ddf1ad4b",
+    "outcomes.json.gz": "94dd0a2791a1b895039d3f66cc9f56a863d5254dd2ccb4cce3890a4fb3658a77",
+    "secondary.json.gz": "f3acac165d5907d6bc813b7ba97722943fedb931e08b7a919b0f4ee59dbd514a"
   },
   "attribution": {
     "attribution": "OpenFootball contributors. League results, season starts from 2022. Filtered, replayed and aggregated independently.",
@@ -15,7 +15,7 @@
   },
   "planSha256": "7dc96791a116721b556ab9b55d7b285d2199656d12059f15fb2d4f4083bc0b5b",
   "protocol": "league-calibration-1",
-  "replayManifestSha256": "544caa9f25d7768897d7282cac25e19d7f04e7864a2b970de45d3a903a21dae6",
+  "replayManifestSha256": "edaca2f77fb71fcc31cd87d36393abb8fcacfee4becce12d512c9c0bfa19682c",
   "retrospective": true,
   "screen": {
     "automaticPromotion": false,
