@@ -9602,6 +9602,33 @@
         "away": 2
       },
       "actual": 2
+    },
+    "560706": {
+      "status": "settled",
+      "checkedAt": "2026-12-28T13:07:35.684Z",
+      "score": {
+        "home": 1,
+        "away": 3
+      },
+      "actual": 2
+    },
+    "560703": {
+      "status": "settled",
+      "checkedAt": "2026-12-28T13:07:35.684Z",
+      "score": {
+        "home": 2,
+        "away": 0
+      },
+      "actual": 0
+    },
+    "560704": {
+      "status": "settled",
+      "checkedAt": "2026-12-28T13:07:35.684Z",
+      "score": {
+        "home": 1,
+        "away": 1
+      },
+      "actual": 1
     }
   },
   "training": {
