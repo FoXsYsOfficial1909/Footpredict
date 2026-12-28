@@ -12,7 +12,7 @@ from research.draw_calibration.metrics import BROAD, LOSSES, screen
 from research.draw_calibration.overlap import audit_overlap
 from research.draw_calibration.tables import build
 from research.draw_calibration.verify import (
-    REPORT_HASHES, calendars, check_transfer, read_reports, replay_current, validate_cohort,
+    REPORT_HASHES, calendars, check_transfer, read_reports, replay_current, scheduled, validate_cohort,
 )
 
 
@@ -102,6 +102,33 @@ class CommittedReports(TestCase):
 
     def test_offline_worker_reconstructs_late_results_and_uncertainty(self):
         replay_current(self.saved['openligadb'])
+
+    def test_headline_losses_intervals_and_coverage_match_the_machine_readable_report(self):
+        document = (REPORT/'README.md').read_text(encoding='utf-8')
+        def two_sided(pair):
+            def signed(v):
+                return f'{v:+.6f}'.replace('.',',').replace('-','−')
+            text = signed(pair['delta'])
+            if pair['interval95']:
+                text += ' ['+' … '.join(map(signed,pair['interval95']))+']'
+            return text
+        for source,key in [('charts','stability'),('charts','oldHoldout'),
+                           ('openfootball','oldHoldout'),('openfootball','oldTail'),
+                           ('openligadb','withPrior')]:
+            group = self.saved[source]['periods'][key]['total']['broad']
+            counts = f"{group['draws']:,} / {group['n']:,}".replace(',',' ')
+            changes = [two_sided(group['paired']['partial'][k]) for k in ('drawBrier','drawLogLoss')]
+            ece = ' → '.join(f"{group['models'][k]['drawECE']:.6f}".replace('.',',') for k in ('v1','partial'))
+            self.assertIn('| '+' | '.join([counts,*changes,ece])+' |',document)
+        periods = self.saved['openligadb']['periods']
+        measures = ('drawBrier','drawLogLoss','drawECE','brier','logLoss')
+        for model in periods['withPrior']['total']['matched']['models'].values():
+            self.assertIn('| '+' | '.join(f'{model[k]:.6f}'.replace('.',',') for k in measures)+' |',document)
+        calendar = scheduled()
+        for code,g in periods['withPrior']['byLeague'].items():
+            counts = [calendar[code]['scheduled'],g['results'],g['broad']['n'],g['broad']['draws'],
+                      g['matched']['n'],periods['currentOnly']['byLeague'][code]['broad']['n']]
+            self.assertIn('| '+' | '.join(map(str,counts))+' |',document)
 
     def test_unchanged_bins_and_insufficient_periods(self):
         groups = checked_groups(self.saved)
