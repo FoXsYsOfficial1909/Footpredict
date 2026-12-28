@@ -82,7 +82,7 @@ class Match:
             issues.add('changed_kickoff')
         if self.seen_score is not None and game['score'] is not None and self.seen_score!=game['score']:
             issues.add('conflicting_result')
-        if self.result is not None and game['status']!='FINISHED':
+        if self.result is not None and (game['status']!='FINISHED' or game['score'] is None):
             issues.add('withdrawn_result')
         return issues
 

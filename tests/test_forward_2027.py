@@ -161,6 +161,11 @@ class InputTests(unittest.TestCase):
             bad['sources'][0]['fetchedAt'] = utc(when)
             with self.assertRaises(ValueError):
                 server_record(bad,game(),'PL',2026,AT)
+        bad = deepcopy(p)
+        for item in bad['fixtureChecks']:
+            item['fetchedAt'] = utc(AT-HOUR)
+        with self.assertRaisesRegex(ValueError,'future_input_source'):
+            server_record(bad,game(),'PL',2026,AT)
 
     def test_local_worker_is_exact_and_skips_unconfirmed_inputs(self):
         rows = [opened(g,i+1) for i,g in enumerate(inputs())]+[opened(fd())]
@@ -180,6 +185,9 @@ class InputTests(unittest.TestCase):
         self.assertEqual(result,dict(reason='insufficient_history'))
 
     def test_bad_winner_half_or_embedded_score_is_excluded(self):
+        early = {**fd(score=(1,0)),'lastUpdated':utc(KICK-HOUR)}
+        g = calendar(season([early]),'PL',2026,KICK+5*HOUR)['games'][0]
+        self.assertIn('result_updated_before_kickoff',g['issues'])
         for patch_score in (dict(winner='HOME_TEAM'),dict(halfTime=dict(home=3,away=0)),
                             dict(regularTime=dict(home=1,away=1)),dict(duration='EXTRA_TIME')):
             row = fd(score=(1,2))
@@ -396,6 +404,25 @@ class JournalTests(OfflineStore):
         self.assertEqual(study.get('PL',500).review,{'conflicting_result'})
         self.assertEqual(study.get('PL',500).result,[1,1])
         self.assertEqual(report(study)['paired']['total']['broad']['n'],0)
+
+    def test_delayed_blank_final_can_mature_but_a_withdrawal_remains_vetoed(self):
+        self.add()
+        blank = {**fd(),'status':'FINISHED'}
+        pending = self.add(KICK+4*HOUR,[blank])
+        self.assertEqual(report(pending)['coverage']['reasons'],{'missing_regulation_score':1})
+        self.assertIsNone(pending.get('PL',500).result)
+        later = self.add(KICK+5*HOUR,[fd(score=(0,0))])
+        self.assertEqual(report(later)['coverage']['states']['scored'],1)
+        self.add(KICK+6*HOUR,[blank])
+        self.add(KICK+7*HOUR,[fd(score=(0,0))])
+        self.assertIn('withdrawn_result',self.read().get('PL',500).review)
+
+    def test_open_blank_results_never_become_zero_goals(self):
+        row = opened(fd(score=(1,0)))
+        row['matchResults'] = []
+        g = calendar(encode([row]),'bl2',2026,KICK+5*HOUR)['games'][0]
+        self.assertEqual(verification(g,KICK+5*HOUR),'missing_regulation_score')
+        self.assertIsNone(g['score'])
 
     def test_server_observation_is_a_veto_never_a_label(self):
         self.add()

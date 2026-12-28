@@ -91,7 +91,7 @@ def server_record(p, game, code, year, now):
         path = source.get('path')
         check(source.get('provider')==FD and path in paths and paths[path] not in dates,'wrong_input_source')
         at = timestamp(source['fetchedAt'])
-        check(at<=created,'future_input_source')
+        check(at<=timestamp(checks[1]['fetchedAt']),'future_input_source')
         check(created-at<=age,'stale_input_source')
         dates[paths[path]] = at
     check(year in dates,'missing_current_source')

@@ -61,7 +61,13 @@ def football_data(row, code, year, observed):
     data = row.get('score') or {}
     result = None
     if status=='FINISHED':
-        result = regulation(data)
+        # The final flag and the final score may arrive in separate updates.
+        # A blank score makes no claim. A malformed or contradictory one does.
+        full = data.get('fullTime') or {}
+        if any(full.get(k) is not None for k in ('home','away')) or data.get('winner') is not None:
+            result = regulation(data)
+        else:
+            check(data.get('duration') in (None,'REGULAR'),'unverified_regulation_score')
     elif status in UPCOMING:
         check(data.get('winner') is None and not row.get('goals') and
               all((data.get(field) or {}).get(k) is None for k in ('home','away')
@@ -69,7 +75,10 @@ def football_data(row, code, year, observed):
     elif status not in (*INCOMPLETE,*EXCLUDED):
         raise ValueError('unverified_status')
     if row.get('lastUpdated') is not None:
-        check(timestamp(row['lastUpdated'])<=observed,'future_source_update')
+        updated = timestamp(row['lastUpdated'])
+        check(updated<=observed,'future_source_update')
+        if status=='FINISHED':
+            check(updated>=timestamp(row['utcDate']),'result_updated_before_kickoff')
     return status,result,None
 
 
@@ -88,9 +97,11 @@ def open_league(row, code, year, observed):
     except ValueError as error:
         raise ValueError('invalid_update') from error
     if row['matchIsFinished']:
+        check(changed>=timestamp(row['matchDateTimeUTC']),'invalid_update')
+        if row.get('matchResults') in (None,[]):
+            return 'FINISHED',None,utc(changed)
         result = end_score(row)
         check(result is not None,'unverified_regulation_score')
-        check(changed>=timestamp(row['matchDateTimeUTC']),'invalid_update')
         return 'FINISHED',list(result),utc(changed)
     if row.get('matchResults') or row.get('goals'):
         # Partial scores after kickoff are ordinary pending observations. They
@@ -185,6 +196,8 @@ def verification(game,observed):
         return 'update_not_yet_confirmed'
     if game['status']!='FINISHED':
         return 'no_finished_result'
+    if game['score'] is None:
+        return 'missing_regulation_score'
     if observed<start+FINISH:
         return 'too_early_to_verify'
     return None
