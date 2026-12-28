@@ -1,5 +1,6 @@
 """Project locally supplied season calendars, not the truncated quality endpoint."""
 from collections import defaultdict
+from email.utils import parsedate_to_datetime
 import re
 
 from research.draw_calibration.archive import SCHEDULES, end_score
@@ -9,6 +10,40 @@ from . import FINISH, SERVER, check, checksum, identifier, score_pair, seasons, 
 UPCOMING = ('TIMED','SCHEDULED')
 INCOMPLETE = ('IN_PLAY','PAUSED','EXTRA_TIME','PENALTY_SHOOTOUT')
 EXCLUDED = ('CANCELLED','POSTPONED','SUSPENDED','AWARDED')
+
+
+def source_time(code,year,raw,meta):
+    """Use provider fetch time, never the later cache response or filesystem mtime."""
+    data = strict_load(meta)
+    check(isinstance(data,dict),'invalid_source_metadata')
+    if 'sha256' in data:
+        check(data['sha256']==checksum(raw),'calendar_digest_mismatch')
+    if code in SERVER:
+        return timestamp(data.get('X-FootPredict-Fetched-At'))
+    check(data.get('url')==f'https://api.openligadb.de/getmatchdata/{code}/{year}' and
+          'sha256' in data and isinstance(data.get('asof'),str) and data['asof'].endswith(' GMT'),
+          'invalid_source_metadata')
+    try:
+        at = parsedate_to_datetime(data['asof'])
+        check(at.utcoffset() is not None and at.utcoffset().total_seconds()==0,'invalid_source_metadata')
+        return timestamp(utc(at))
+    except (ValueError,TypeError,OverflowError) as exc:
+        raise ValueError('invalid_source_metadata') from exc
+
+
+def regulation(data):
+    check(data.get('duration')=='REGULAR','unverified_regulation_score')
+    score = data.get('fullTime') or {}
+    h,a = score_pair(score.get('home'),score.get('away'))
+    expected = 'HOME_TEAM' if h>a else 'AWAY_TEAM' if a>h else 'DRAW'
+    check(data.get('winner') in (None,expected),'contradictory_winner')
+    for key in ('halfTime','regularTime'):
+        pair = data.get(key) or {}
+        if any(pair.get(side) is not None for side in ('home','away')):
+            left,right = score_pair(pair.get('home'),pair.get('away'))
+            valid = (left<=h and right<=a) if key=='halfTime' else (left,right)==(h,a)
+            check(valid,'contradictory_score')
+    return [h,a]
 
 
 def team(row,name):
@@ -24,13 +59,13 @@ def football_data(row, code, year, observed):
         raise ValueError('not_regular_season')
     status = row.get('status')
     data = row.get('score') or {}
-    score = data.get('fullTime') or {}
     result = None
     if status=='FINISHED':
-        check(data.get('duration')=='REGULAR','unverified_regulation_score')
-        result = score_pair(score.get('home'),score.get('away'))
+        result = regulation(data)
     elif status in UPCOMING:
-        check(all(score.get(k) is None for k in ('home','away')),'upcoming_with_result')
+        check(data.get('winner') is None and not row.get('goals') and
+              all((data.get(field) or {}).get(k) is None for k in ('home','away')
+                  for field in ('halfTime','fullTime','regularTime')),'upcoming_with_result')
     elif status not in (*INCOMPLETE,*EXCLUDED):
         raise ValueError('unverified_status')
     if row.get('lastUpdated') is not None:
@@ -46,7 +81,8 @@ def open_league(row, code, year, observed):
     check(type(row.get('matchIsFinished')) is bool,'unverified_status')
     update = row.get('lastUpdateDateTime')
     check(isinstance(update,str) and re.fullmatch(
-          r'\d{4}-\d\d-\d\dT\d\d:\d\d:\d\d(?:\.\d{1,6})?(?:Z|[+-]\d\d:\d\d)?',update),'invalid_update')
+          r'\d{4}-\d\d-\d\dT\d\d:\d\d:\d\d(?:\.\d{1,6})?(?:Z|[+-](?:(?:0\d|1[0-3]):[0-5]\d|14:00))?',update),
+          'invalid_update')
     try:
         changed = upper_time(update)
     except ValueError as error:

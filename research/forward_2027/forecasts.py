@@ -9,7 +9,7 @@ import subprocess
 from research.hundred import reproduce
 from . import (FD, FINISH, PARAMS, PLAN, ROOT, check, digest, identifier, in_window,
                probabilities, score_pair, strict_load, timestamp, utc, vectors)
-from .sources import UPCOMING, verification
+from .sources import UPCOMING, regulation, verification
 
 
 def history_pages(pages):
@@ -107,7 +107,7 @@ def server_record(p, game, code, year, now):
         check(when.year in ([season] if code=='BSA' else [season,season+1]) and
               not when.microsecond%1000 and (season,h,a) not in legs,'ambiguous_input')
         legs.add((season,h,a))
-        score_pair(event['score']['fullTime']['home'],event['score']['fullTime']['away'])
+        regulation(event['score'])
         check(all((t,when.date()) not in teams for t in (h,a)),'ambiguous_input')
         teams.update((t,when.date()) for t in (h,a))
     info = reference(game,year,p['inputs'],created,p)

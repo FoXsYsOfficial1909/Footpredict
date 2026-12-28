@@ -93,7 +93,8 @@ def rerun(study,event,archive):
         return raw
     return study.prepare(event['league'],event['season'],timestamp(event['observedAt']),
                          original(event['calendarSha256']),[original(s) for s in event['historySha256s']],
-                         timestamp(event['preparedAt']))
+                         timestamp(event['preparedAt']),
+                         original(event['metadataSha256']) if event.get('metadataSha256') else None)
 
 
 def restore(root,archive=None):

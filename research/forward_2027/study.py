@@ -6,7 +6,7 @@ from datetime import datetime
 from . import (DAY, DIVISIONS, PLAN, PLAN_HASH, FINISH, SERVER, check, checksum, digest, in_window, provider, seasons,
                target, timestamp, utc, vectors)
 from .forecasts import history_check, history_pages, open_records, server_record
-from .sources import UPCOMING, calendar, verification
+from .sources import UPCOMING, calendar, source_time, verification
 
 ERRORS = ('no_calendar','source_unavailable','invalid_file','invalid_time','incomplete_export',
           'no_authorized_access','history_unavailable','local_error')
@@ -43,6 +43,7 @@ class Season:
     ever: set = field(default_factory=set)
     unmatched: set = field(default_factory=set)
     errors: Counter = field(default_factory=Counter)
+    with_metadata: int = 0
     competition: str|int|None = None
     observed: datetime|None = None
     last_fresh: datetime|None = None
@@ -148,8 +149,10 @@ class Study:
                   g['homeTeam']['id'],g['awayTeam']['id'],utc(timestamp(g['utcDate'])),
                   [score['home'],score['away']]),'conflicting_server_input')
 
-    def prepare(self,code,year,observed,raw,pages,at):
+    def prepare(self,code,year,observed,raw,pages,at,meta=None):
         """Derive a deterministic change set, including negative evidence, without mutating state."""
+        if meta is not None:
+            check(source_time(code,year,raw,meta)==observed,'metadata_time_mismatch')
         check(observed<=at,'future_calendar')
         data = calendar(raw,code,year,observed)
         cal = self.catalog[code,year]
@@ -215,6 +218,7 @@ class Study:
         changed = [g for i,g in rows.items() if cal.reconfirm or g!=cal.rows.get(i)]
         return dict(kind='calendar',league=code,season=year,provider=provider(code),preparedAt=utc(at),
                     observedAt=utc(observed),calendarSha256=data['calendarSha256'],
+                    metadataSha256=checksum(meta) if meta is not None else None,
                     historySha256s=[checksum(raw_page) for raw_page in pages],competition=data['competition'],
                     rowsRead=len(data['games']),unique=len(rows),changes=changed,
                     removed=sorted(set(cal.rows)-set(rows)),unmatched=sorted(unmatched),
@@ -274,6 +278,7 @@ class Study:
         cal.competition = cal.competition or event['competition']
         cal.observed = observed
         cal.imports += 1
+        cal.with_metadata += int(event.get('metadataSha256') is not None)
         fresh = at-observed<=DAY
         cal.reconfirm = not fresh
         cal.unmatched.update(event['unmatched'])

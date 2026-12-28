@@ -19,9 +19,8 @@ from research.forward_2027 import (DIVISIONS, FD, OL, PARAMS, PLAN, ROOT, checks
 from research.forward_2027 import journal
 from research.forward_2027.__main__ import main
 from research.forward_2027.forecasts import history_check, history_pages, open_records, server_record
-from research.forward_2027.report import report
-from research.forward_2027.sources import calendar, verification
-from research.forward_2027.study import failure
+from research.forward_2027.report import report, scores
+from research.forward_2027.sources import calendar, source_time, verification
 
 AT = timestamp('2027-01-02T15:00:00Z')
 HOUR = timedelta(hours=1)
@@ -178,6 +177,31 @@ class InputTests(unittest.TestCase):
         self.assertTrue(games[2]['issues'])
         result = open_records(games[-1:],games,'bl2',2026,AT,AT,{103})[500]
         self.assertEqual(result,dict(reason='insufficient_history'))
+
+    def test_bad_winner_half_or_embedded_score_is_excluded(self):
+        for patch_score in (dict(winner='HOME_TEAM'),dict(halfTime=dict(home=3,away=0)),
+                            dict(regularTime=dict(home=1,away=1)),dict(duration='EXTRA_TIME')):
+            row = fd(score=(1,2))
+            row['score'].update(patch_score)
+            g = calendar(season([row]),'PL',2026,KICK+5*HOUR)['games'][0]
+            self.assertTrue(g['issues'])
+            self.assertIsNone(g['score'])
+        g = fd()
+        g['score']['halfTime'] = dict(home=1,away=0)
+        self.assertIn('upcoming_with_result',calendar(season([g]),'PL',2026,AT)['games'][0]['issues'])
+        for payload in (dict(checkedAt=utc(AT+HOUR)),dict(kickoffAt=utc(KICK+HOUR)),
+                        dict(result=dict(home=0,away=0)),dict(providerStatus='FINISHED')):
+            items = history_pages(history(status='pending',**payload))[500]
+            self.assertEqual(history_check(items,game(),AT)['review'],'invalid_server_result')
+
+    def test_open_metadata_binds_hash_season_source_and_timestamp(self):
+        raw = encode([opened(fd())])
+        meta = dict(url='https://api.openligadb.de/getmatchdata/bl2/2026',
+                    asof='Sat, 02 Jan 2027 15:00:00 GMT',sha256=checksum(raw))
+        self.assertEqual(source_time('bl2',2026,raw,encode(meta)),AT)
+        for changes in (dict(sha256='bad'),dict(asof='tomorrow'),dict(url='wrong')):
+            with self.assertRaises(ValueError):
+                source_time('bl2',2026,raw,encode({**meta,**changes}))
 
 
 class OfflineStore(unittest.TestCase):
@@ -397,3 +421,182 @@ class JournalTests(OfflineStore):
             self.assertIn('repeated_leg',study.get('PL',i).review)
         self.assertIn('duplicate_fixture',study.get('PL',502).review)
         self.assertEqual(report(study)['coverage']['states']['excluded'],3)
+
+
+class EntryPointTests(OfflineStore):
+    def test_server_metadata_uses_original_fetch_time_not_cache_delivery(self):
+        store = ['--store',str(self.store)]
+        raw = season(inputs()+[fd()])
+        meta = {'X-FootPredict-Fetched-At':utc(AT-25*HOUR),'Date':'Sat, 02 Jan 2027 15:00:00 GMT'}
+        self.cli('ingest',*store,'--league','PL','--season','2026',
+                 '--calendar',self.save(raw),'--metadata',self.save(encode(meta)),
+                 '--history',self.save(history()[0]))
+        r = report(self.read())
+        self.assertEqual(r['calendars']['PL/2026']['metadataTimes'],1)
+        self.assertEqual(r['coverage']['registered'],0)
+        self.assertEqual(r['coverage']['reasons'],{'stale_calendar':1})
+
+    def test_all_unforecasted_calendar_rows_remain_visible_over_two_hundred(self):
+        rows = [fd(500+i,home=3000+2*i,away=3001+2*i) for i in range(241)]
+        self.add(raw=season(rows),pages=[])
+        self.clock.return_value = KICK
+        r = report(self.read())
+        self.assertEqual(r['coverage']['observed'],241)
+        self.assertEqual(r['coverage']['states']['missed'],241)
+        self.assertEqual(r['coverage']['reasons'],{'history_unavailable':241})
+        self.assertEqual(r['calendars']['PL/2026']['state'],'needs_review')
+        self.assertFalse(r['gates']['allCalendarsConsistent'])
+
+    def test_module_entrypoint_rejects_injected_clock_and_stays_local(self):
+        root = self.root/'subprocess-store'
+        cmd = [sys.executable,'-m','research.forward_2027']
+        result = subprocess.run(cmd+['init','--store',str(root)],cwd=ROOT,capture_output=True,check=True)
+        init = json.loads(result.stdout)
+        self.assertEqual(init['observations'],0)
+        result = subprocess.run(cmd+['report','--store',str(root),'--expect-head',init['head']],
+                                cwd=ROOT,capture_output=True,check=True)
+        data = json.loads(result.stdout)
+        self.assertEqual(data['coverage']['observed'],0)
+        self.assertEqual(data['paired']['total']['broad']['models'],{})
+        self.assertIsNone(data['coverage']['registeredFraction'])
+        self.assertEqual(len(data['coverageByLeague']),13)
+        self.assertEqual(len(data['calendars']),25)
+        self.assertEqual(data['consistentSeasonCalendars'],0)
+        self.assertFalse(data['confirmed'])
+        result = subprocess.run(cmd+['verify','--store',str(root),'--now',utc(AT)],cwd=ROOT,capture_output=True)
+        self.assertNotEqual(result.returncode,0)
+
+    def test_cli_server_chain_from_initial_inspection_to_original_replay(self):
+        store = ['--store',str(self.store)]
+        source = ['--league','PL','--season','2026']
+        p = self.save(history()[0])
+        initial = [*source,'--calendar',self.save(season(inputs()+[fd()])),
+                   '--observed-at',utc(AT),'--history',p]
+        checked = self.cli('inspect',*initial)
+        self.assertEqual(checked['historyByRecord'],{'schema_and_replay_ok':1})
+        self.assertEqual(checked['registrations'],0)
+        self.assertEqual(self.cli('verify',*store)['head'],self.genesis)
+        forecast = self.cli('ingest',*store,*initial,'--expect-head',self.genesis)
+        self.clock.return_value = KICK+5*HOUR
+        final = self.cli('ingest',*store,*source,'--observed-at',utc(KICK+5*HOUR),
+                         '--calendar',self.save(season(inputs()+[fd(score=(1,1))])),
+                         '--expect-head',forecast['head'])
+        audit = [*store,'--expect-head',final['head']]
+        for raw in self.originals.values():
+            audit.extend(['--original',str(raw)])
+        self.assertTrue(self.cli('verify',*audit)['originalsReplayed'])
+        r = self.cli('report',*audit)
+        self.assertEqual(r['coverage']['states']['scored'],1)
+        self.assertEqual(r['coverageByLeague']['PL']['registered'],1)
+        self.assertEqual(r['byProvider'][OL]['total']['broad']['n'],0)
+        self.assertEqual(r['byProvider'][FD]['total']['broad']['n'],1)
+        total = r['paired']['total']
+        self.assertEqual(total['broad']['fixtureSha256'],total['matched']['fixtureSha256'])
+        self.assertEqual(total['broad']['evidenceSha256'],total['matched']['evidenceSha256'])
+        self.assertEqual(total['broad']['draws'],1)
+        before = self.read().get('PL',500).prediction
+        for model,metrics in total['matched']['models'].items():
+            h,d,a = before['models'][model]
+            self.assertAlmostEqual(metrics['brier'],h*h+(d-1)**2+a*a)
+            self.assertAlmostEqual(metrics['drawBrier'],2*(1-d)**2)
+            self.assertAlmostEqual(metrics['logLoss'],-math.log(d))
+            self.assertAlmostEqual(metrics['drawLogLoss'],-math.log(d))
+            self.assertAlmostEqual(metrics['drawBias'],d-1)
+            self.assertAlmostEqual(metrics['drawECE'],1-d)
+            self.assertAlmostEqual(metrics['ece'],(h+1-d+a)/3)
+            self.assertEqual(sum(b['n'] for b in metrics['calibration']['draw']['bins']),1)
+            self.assertIsNone(metrics['drawBiasInterval95'])
+        self.assertFalse(r['gates']['sampleSufficient'])
+        self.assertFalse(r['confirmed'])
+        self.assertFalse(r['automaticPromotion'])
+
+    def test_local_worker_uses_same_id_namespace_only_within_source(self):
+        self.add()
+        prior = [opened(g,i+1) for i,g in enumerate(inputs())]
+        def read_local(at,row):
+            self.clock.return_value = at
+            return self.cli('ingest','--store',str(self.store),'--league','bl2','--season','2026',
+                            '--observed-at',utc(at),'--calendar',self.save(encode(prior+[row])))
+        read_local(AT,opened(fd()))
+        self.assertEqual(self.read().get('bl2',500).prediction['origin'],'local-worker')
+        partial = opened(fd())
+        partial.update(matchResults=[dict(resultTypeID=1)],lastUpdateDateTime=utc(KICK+HOUR))
+        read_local(KICK+HOUR,partial)
+        self.assertFalse(self.read().get('bl2',500).review)
+        self.assertIsNone(self.read().get('bl2',500).result)
+        read_local(KICK+5*HOUR,opened(fd(score=(0,1))))
+        self.add(KICK+5*HOUR,[fd(score=(2,0))])
+        r = report(self.read())
+        self.assertEqual(r['coverage']['observed'],2)
+        self.assertEqual(r['coverage']['registered'],2)
+        self.assertEqual(r['paired']['total']['broad']['n'],2)
+        for key in (FD,OL):
+            self.assertEqual(r['byProvider'][key]['total']['broad']['n'],1)
+            self.assertEqual(r['byProvider'][key]['total']['broad']['draws'],0)
+
+    def test_missing_and_unusable_sources_are_distinct(self):
+        source = ['--store',str(self.store),'--league','bl2','--season','2026']
+        bad = self.cli('ingest',*source,'--observed-at','bad','--calendar',self.save(b'[]'),ok=False)
+        self.assertEqual(bad['error'],'invalid_utc_time')
+        self.assertEqual(self.read().seq,0)
+        self.cli('unavailable',*source,'--reason','invalid_time')
+        empty = self.cli('report','--store',str(self.store))
+        self.assertEqual(empty['calendars']['bl2/2026']['technicalErrors'],{'invalid_time':1})
+        self.assertEqual(empty['calendars']['bl2/2026']['state'],'no_calendar')
+        self.cli('ingest',*source,'--observed-at',utc(AT),'--calendar',self.save(encode([opened(fd())])))
+        r = report(self.read())
+        self.assertEqual(r['coverage']['reasons'],{'insufficient_history':1})
+        self.assertEqual(r['calendars']['bl2/2026']['technicalErrors'],{'invalid_time':1})
+        self.assertEqual(r['paired']['total']['broad']['n'],0)
+
+    def test_fallback_is_counted_and_never_imputes_a_specialist(self):
+        p = history(packet(code='PPL'))
+        self.add(code='PPL',pages=p)
+        self.add(KICK+4*HOUR,[fd(score=(0,1))],code='PPL',pages=p)
+        total = report(self.read())['paired']['total']
+        self.assertEqual(total['broad']['n'],1)
+        self.assertEqual(total['broad']['fallback'],1)
+        self.assertEqual(total['broad']['models']['partial'],total['broad']['models']['common'])
+        self.assertEqual(total['matched']['n'],0)
+        self.assertEqual(total['noSpecialist'],1)
+
+
+class MetricTests(unittest.TestCase):
+    def rows(self,code,n,weeks):
+        values = vectors(code,[.4,.4,.2])
+        output = []
+        for i in range(n):
+            day = (AT+timedelta(weeks=i%weeks)).date().isoformat()
+            output.append(dict(id=i+1,league=DIVISIONS[code],date=day,kickoff=day+'T15:00:00Z',
+                               actual=1 if i%5==0 else 0 if i%2 else 2,
+                               v1=values['v1'],stored=values,receipt='test-only'))
+        return output
+
+    def test_weekly_pair_intervals_and_scores_include_tied_maxima(self):
+        for weeks in (7,8):
+            groups = dict(premier=self.rows('PL',40,weeks))
+            total = scores(groups)['total']
+            for name in ('broad','matched'):
+                cohort = total[name]
+                self.assertEqual(cohort['n'],40)
+                self.assertEqual(cohort['draws'],8)
+                self.assertAlmostEqual(cohort['models']['v1']['drawBias'],.2)
+                for delta in cohort['paired']['partial'].values():
+                    self.assertEqual(delta['interval95'] is None,weeks<8)
+        wrong = self.rows('PL',10,8)
+        wrong[0]['stored'] = {**wrong[0]['stored'],'partial':[.1,.8,.1]}
+        with self.assertRaisesRegex(ValueError,'stored_vector_score_mismatch'):
+            scores(dict(premier=wrong))
+
+    def test_numeric_threshold_never_enables_independence_or_promotion(self):
+        groups = {DIVISIONS[c]:self.rows(c,200,20) for c in list(DIVISIONS)[:10]}
+        result = scores(groups)
+        broad = result['total']['broad']
+        self.assertEqual((broad['n'],broad['draws'],broad['weeks']),(2000,400,20))
+        self.assertEqual(broad['macro']['supportedLeagues'],10)
+        self.assertTrue(result['screen']['checks']['sample'])
+        self.assertFalse(result['screen']['checks']['independent'])
+        self.assertFalse(result['screen']['passed'])
+        self.assertFalse(result['screen']['automaticPromotion'])
+        groups['premier'].pop()
+        self.assertFalse(scores(groups)['screen']['checks']['sample'])

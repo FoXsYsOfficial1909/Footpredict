@@ -72,6 +72,7 @@ def calendar_summary(cal):
     else:
         state = 'structurally_consistent'
     return dict(state=state,imports=cal.imports,fresh=cal.fresh,stale=cal.stale,
+                metadataTimes=cal.with_metadata,declaredTimes=cal.imports-cal.with_metadata,
                 lastSeen=utc(cal.observed) if cal.observed else None,
                 lastFresh=utc(cal.last_fresh) if cal.last_fresh else None,
                 currentRows=len(cal.rows),currentTargets=sum(in_scope(g) for g in cal.rows.values()),

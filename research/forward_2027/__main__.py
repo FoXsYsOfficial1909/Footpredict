@@ -10,7 +10,7 @@ from . import DIVISIONS, SERVER, check, checksum, timestamp, utc
 from . import journal
 from .forecasts import history_pages, server_record
 from .report import report, summary
-from .sources import calendar
+from .sources import calendar, source_time
 from .study import ERRORS, failure, in_scope, unique_games
 
 
@@ -59,7 +59,9 @@ def parser():
             p.add_argument('--season',type=int,required=True)
         if name in ('ingest','inspect'):
             p.add_argument('--calendar',type=Path,required=True)
-            p.add_argument('--observed-at',required=True,help='Original calendar fetch time in UTC')
+            stamp = p.add_mutually_exclusive_group(required=True)
+            stamp.add_argument('--observed-at',help='Original calendar fetch time in UTC')
+            stamp.add_argument('--metadata',type=Path,help='Local provider fetch metadata JSON')
             p.add_argument('--history',action='append',type=Path,default=[],help='Repeat in server cursor order')
         if name=='unavailable':
             p.add_argument('--reason',required=True,choices=ERRORS)
@@ -73,12 +75,15 @@ def execute(args):
         return summary(journal.initialize(args.store))
     change,archive = None,None
     if args.command in ('inspect','ingest'):
-        values = (args.league,args.season,timestamp(args.observed_at),args.calendar.read_bytes(),
+        raw = args.calendar.read_bytes()
+        meta = args.metadata.read_bytes() if args.metadata else None
+        observed = source_time(args.league,args.season,raw,meta) if meta is not None else timestamp(args.observed_at)
+        values = (args.league,args.season,observed,raw,
                   [path.read_bytes() for path in args.history])
         if args.command=='inspect':
-            return inspect(*values)
+            return dict(**inspect(*values),timeSource='metadata' if meta is not None else 'declared')
         def change(study,now):
-            return study.prepare(*values,now)
+            return study.prepare(*values,now,meta)
     elif args.command=='unavailable':
         def change(study,now):
             return failure(args.league,args.season,args.reason,now)
