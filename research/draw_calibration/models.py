@@ -9,7 +9,7 @@ from scipy.optimize import brentq
 
 from research.league_audit.calibrators import validate_probabilities
 from research.league_audit.report import write_json
-from . import PLAN, PLAN_SHA, between, digest, fixture_hash
+from . import PLAN, PLAN_SHA, between, check_dates, digest, fixture_hash
 from .prepare import read_groups
 
 FIT = PLAN['fit']
@@ -29,6 +29,7 @@ def sample(rows):
 
 
 def inputs(rows):
+    check_dates(rows)
     if not rows or len({(r['league'], r['id']) for r in rows}) != len(rows):
         raise ValueError('Empty or duplicated population')
     if any(type(r['actual']) is not int or r['actual'] not in (0,1,2) for r in rows):

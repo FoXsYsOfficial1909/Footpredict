@@ -47,6 +47,26 @@ test('24 hours before kickoff plus four hours before using a previous match, inc
   assert.ok(Math.abs(row.v1.reduce((x,y)=>x+y,0)-1)<1e-12);
 });
 
+test('a late correction cannot round down into the cutoff, even by one microsecond',()=>{
+  const games=group();
+  games.current[0].updated='2026-09-30T00:00:00.000001+00:00';
+  assert.ok(!replayLater(games,window)[0].inputIds.includes(1));
+  games.current[0].updated='2026-09-30T00:00:00.000000+00:00';
+  assert.ok(replayLater(games,window)[0].inputIds.includes(1));
+});
+
+test('reject local dates, calendar rollover and wrong season assignments before replay',()=>{
+  for (const change of [{kickoff:'2026-09-14'},{updated:'2026-09-25T12:13:14'},
+                         {updated:'2026-09-31T11:00:00Z'},{season:2025}]) {
+    const games=group();
+    Object.assign(games.current[0],change);
+    assert.throws(()=>replayLater(games,window),/Unverified event/);
+  }
+  const games=group();
+  games.prior[0].kickoff=games.current[0].kickoff;
+  assert.throws(()=>replayLater(games,window),/season overlap/);
+});
+
 test('removing prior season cannot silently replace missing histories',()=>{
   const games=group();
   for (const r of games.current.slice(0,16)) r.updated=iso(anchor+day);

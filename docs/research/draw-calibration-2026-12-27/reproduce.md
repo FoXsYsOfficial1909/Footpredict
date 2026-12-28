@@ -1,6 +1,6 @@
 # Воспроизведение проверки ничьих
 
-Исследовательская ветка `research/draw-calibration` продолжает [PR #5](https://github.com/FoXsYsOfficial1909/Footpredict/pull/5) с [7b770b2](https://github.com/FoXsYsOfficial1909/Footpredict/commit/7b770b27b200de61edbd5e6795df3b5ed2c2c3c5). [PR #4](https://github.com/FoXsYsOfficial1909/Footpredict/pull/4) с отдельной логикой публичных долей не требуется. Результаты не попадают в сайт или Worker.
+Исследовательская ветка `research/draw-calibration` в [PR #6](https://github.com/FoXsYsOfficial1909/Footpredict/pull/6) продолжает [PR #5](https://github.com/FoXsYsOfficial1909/Footpredict/pull/5) с [7b770b2](https://github.com/FoXsYsOfficial1909/Footpredict/commit/7b770b27b200de61edbd5e6795df3b5ed2c2c3c5). [PR #4](https://github.com/FoXsYsOfficial1909/Footpredict/pull/4) с отдельной логикой публичных долей не требуется. Результаты не попадают в сайт или Worker.
 
 | Шаг | Сохранённая версия |
 | --- | --- |
@@ -49,6 +49,8 @@ if [ ! -f "$REPLAY/openfootball/manifest.json" ]; then
   python3 -m research.league_audit.replay --source openfootball --root "$OPENFOOTBALL" --output "$REPLAY"
 fi
 
+python3 -m research.league_audit.crosscheck --source charts --root "$CHARTS" --replay "$REPLAY"
+python3 -m research.league_audit.crosscheck --source openfootball --root "$OPENFOOTBALL" --replay "$REPLAY"
 python3 -m research.draw_calibration.prepare --charts "$CHARTS" --openfootball "$OPENFOOTBALL" \
   --replay "$REPLAY" --output "$WORK/clean"
 cmp "$WORK/clean/inventory.json" "$REPORT/inventory.json"
@@ -91,6 +93,8 @@ done
 
 ## Общие тесты и гостевой экран
 
+28 декабря прошли 394 теста Python и 202 теста Node.js. Из них 32 и 6 соответственно относятся к проверке ничьих. Включены границы периода, расхождение даты с началом встречи, разделение сезонов, одновременные матчи, повторные записи, конфликт счёта, недостаточная история, границы групп и интервалы. Время исправления в долях миллисекунды округляется вверх, чтобы запись на одну микросекунду позже отсечения не становилась доступной преждевременно. Повторная проверка после добавления этого условия не изменила ни один агрегат.
+
 ```bash
 python3 -m unittest discover -s tests
 node --test tests/*.test.mjs
@@ -101,7 +105,7 @@ git diff --exit-code 7b770b27b200de61edbd5e6795df3b5ed2c2c3c5 -- worker .github 
 git diff --check
 ```
 
-Отдельная команда `python3 tests/browser_draw_isolation.py "$GUEST"` требует Playwright, Chromium и сохранённых ранее ответов `guest-quality.json`, `PL-2025.json`, `PL-2026.json` и `PL-2025.meta.json`, `PL-2026.meta.json`. Проверены 320, 390 и 1280 пикселей. На каждой ширине у 20 карточек проверены три подписи вероятностей v1, у открытой карточки — вероятность ничьей. Страница `/app/` получена из локального Worker, все запросы перехватывались в браузере. Это проверка неизменности гостевого режима по реальным сохранённым данным. Текущая удалённая D1, развёртывание и новая публичная проекция PR #4 здесь не проверялись.
+Отдельная команда `python3 tests/browser_draw_isolation.py "$GUEST"` требует Playwright, Chromium и сохранённых ранее ответов `guest-quality.json`, `PL-2025.json`, `PL-2026.json` и `PL-2025.meta.json`, `PL-2026.meta.json`. Проверены 320, 390 и 1280 пикселей. На каждой ширине проверены три подписи вероятностей v1 у всех 20 карточек, открытие и закрытие каждой, вероятность ничьей внутри и отсутствие горизонтальной прокрутки. Страница `/app/` получена из локального Worker, все запросы перехватывались в браузере. Это проверка неизменности гостевого режима по реальным сохранённым данным. Текущая удалённая D1, развёртывание и новая публичная проекция PR #4 здесь не проверялись.
 
 ## Выходные файлы и источники
 

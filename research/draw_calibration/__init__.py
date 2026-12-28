@@ -1,4 +1,5 @@
 """Research only. Frozen draw correction for Poisson v1. No live bindings."""
+from datetime import date
 from hashlib import sha256
 import json
 
@@ -28,3 +29,11 @@ def fixture_hash(rows):
 
 def between(row, bounds):
     return bounds[0] <= row['date'] < bounds[1]
+
+
+def check_dates(rows):
+    """The date used for splitting may never contradict the recorded kickoff."""
+    for row in rows:
+        day = row['date']
+        if day != row['kickoff'][:10] or len(day)!=10 or date.fromisoformat(day).isoformat()!=day:
+            raise ValueError('Inconsistent cutoff date and kickoff')

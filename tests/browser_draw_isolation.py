@@ -81,20 +81,23 @@ def run(directory):
                 page.wait_for_function("!document.querySelector('#loadMatches').disabled")
                 assert page.get_by_role('tab').count()==3 and not page.locator('.owner-mode').count()
                 cards = page.locator('.v2-match')
-                audited = []
+                audited = set()
                 for i in range(cards.count()):
                     card = cards.nth(i)
                     identity = card.get_attribute('data-fixture-id')
                     if identity not in v1:
                         continue
                     assert card.locator('.v2-prob-labels strong').all_text_contents()==rounded(v1[identity])
-                    audited.append((i,v1[identity]))
-                assert audited
-                index, probabilities = audited[0]
-                cards.nth(index).get_by_role('button',name='Показать прогноз').click()
-                detail = page.locator('#v2MatchDetail [data-market="draw"] .v2-market-chance')
-                assert detail.inner_text()==f'{100*probabilities[1]:.1f}%'.replace('.',',')
-                assert page.evaluate('document.documentElement.scrollWidth<=innerWidth')
+                    assert identity not in audited
+                    audited.add(identity)
+                    card.get_by_role('button',name='Показать прогноз').click()
+                    assert card.get_attribute('data-fixture-id')==identity
+                    detail = card.locator('#v2MatchDetail [data-market="draw"] .v2-market-chance')
+                    assert detail.inner_text()==f'{100*v1[identity][1]:.1f}%'.replace('.',',')
+                    assert page.evaluate('document.documentElement.scrollWidth<=innerWidth')
+                    card.get_by_role('button',name='Свернуть прогноз').click()
+                    assert page.locator('#v2MatchDetail').count()==0
+                assert audited==v1.keys(), 'The saved set must match the guest fixtures'
                 assert reads.count('/v1/quality')==1 and not errors, (reads,errors)
                 print('PASS guest draw, offline',width,'cards',cards.count(),'saved v1 checked',len(audited))
                 page.close()

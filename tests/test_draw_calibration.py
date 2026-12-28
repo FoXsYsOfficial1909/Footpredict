@@ -88,6 +88,14 @@ class DrawFit(TestCase):
             with self.assertRaisesRegex(ValueError,'Evaluation rows'):
                 calibrate('charts',[*clean,{**clean[0],'date':day}])
 
+    def test_an_earlier_day_field_cannot_disguise_a_future_kickoff(self):
+        rows = synthetic()
+        shifted = {**rows[0],'kickoff':'2026-11-05T18:00:00Z'}
+        with self.assertRaisesRegex(ValueError,'cutoff date'):
+            intercept([shifted,*rows[1:]],0.,1,PLAN['trainingBefore'])
+        with self.assertRaises(ValueError):
+            inputs([{**rows[0],'date':'2024-02-30','kickoff':'2024-02-30'}])
+
     def test_tuning_embargo_and_refit_are_separate(self):
         rows = [r for i in range(8) for r in synthetic(code=str(i))]
         rows.append({**rows[0],'date':'2024-06-28','id':700,'kickoff':'2024-06-28'})

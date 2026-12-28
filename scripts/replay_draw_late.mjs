@@ -5,17 +5,31 @@ import {frozenV1Forecast} from '../worker/index.mjs';
 
 const hour = 3600000;
 
+function utcTime(value, update = false) {
+  const parsed = typeof value === 'string' &&
+    /^(\d{4}-\d\d-\d\dT\d\d:\d\d:\d\d)(?:\.(\d{1,6}))?(?:Z|\+00:00)$/.exec(value);
+  if (!parsed) throw new Error('Unverified event time');
+  const seconds = Date.parse(parsed[1]+'Z');
+  const micros = Number((parsed[2] || '').padEnd(6,'0'));
+  if (!Number.isFinite(seconds) || new Date(seconds).toISOString().slice(0,19)!==parsed[1] ||
+      (!update && micros%1000)) throw new Error('Unverified event time');
+  // Worker time is in milliseconds. Rounding an update down could let a
+  // correction a microsecond after the prediction enter its history.
+  return seconds + Math.ceil(micros/1000);
+}
+
 export function replayLater({prior, current}, bounds, currentOnly = false) {
+  if (prior.some(r=>r.season!==2025) || current.some(r=>r.season!==2026))
+    throw new Error('Unverified event season');
   const clubs = new Map(), fixtures = new Map();
   const team = id => {
     if (!clubs.has(id)) clubs.set(id, clubs.size+1);
     return {id:clubs.get(id)};
   };
   const events = [...(currentOnly ? [] : prior), ...current].map((r, i) => {
-    const time = Date.parse(r.kickoff);
-    const changed = r.season===2026 ? Date.parse(r.updated) : null;
-    if (!Number.isFinite(time) || ![2025,2026].includes(r.season) ||
-        (r.season===2026 && !(changed>=time)) || r.home===r.away ||
+    const time = utcTime(r.kickoff);
+    const changed = r.season===2026 ? utcTime(r.updated,true) : null;
+    if ((r.season===2026 && changed<time) || r.home===r.away ||
         ![r.home,r.away,r.id].every(v=>Number.isSafeInteger(v) && v!==0) ||
         fixtures.has(r.id) || !Array.isArray(r.result) || r.result.length!==2 ||
         r.result.some(x=>!Number.isInteger(x) || x<0 || x>30))
@@ -26,6 +40,10 @@ export function replayLater({prior, current}, bounds, currentOnly = false) {
     return {time, changed, fixture, key:r.id, season:r.season,
       finished:{...fixture,status:'FINISHED',score:{duration:'REGULAR',fullTime:{home,away}}}};
   });
+  if (!currentOnly && prior.length && current.length &&
+      Math.max(...events.slice(0,prior.length).map(e=>e.time)) >=
+      Math.min(...events.slice(prior.length).map(e=>e.time)))
+    throw new Error('Unverified event season overlap');
 
   const output = [];
   for (const event of events) {

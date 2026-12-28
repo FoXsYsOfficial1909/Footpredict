@@ -8,7 +8,7 @@ from pathlib import Path
 from research.league_audit.agreement import compare, filtered, NAMES_FILE, NAMES_SHA
 from research.league_audit.replay import SOURCES, read_manifest, write_gzip
 from research.league_audit.report import write_json
-from . import BASE, PLAN, PLAN_SHA, between, digest, fixture_hash, verified
+from . import BASE, PLAN, PLAN_SHA, between, check_dates, digest, fixture_hash, verified
 
 
 def reference():
@@ -26,6 +26,10 @@ def load_archives(charts, openfootball):
 def check_rows(source, groups):
     prior = reference()[source]
     rows = [r for code in sorted(groups) for r in groups[code]]
+    check_dates(rows)
+    if any(r['league']!=code or ('v1' in r)==('reason' in r) or ('v1' in r)!=('actual' in r)
+           for code,group in groups.items() for r in group):
+        raise ValueError('Mislabeled historical fixture')
     valid = [r for r in rows if 'v1' in r]
     if (len(rows) != prior['accepted'] or len(valid) != prior['replayed']
             or len(set((r['league'], r['id']) for r in rows)) != len(rows)):
