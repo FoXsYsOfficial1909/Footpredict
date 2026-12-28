@@ -1,9 +1,11 @@
+from collections import Counter
 from datetime import date, timedelta
 from unittest import TestCase
 
 import numpy as np
 
 from research.draw_calibration import PLAN
+from research.draw_calibration.crosscheck import cohort as crosscheck
 from research.draw_calibration.historical import frozen
 from research.draw_calibration.metrics import (
     BROAD, LOSSES, MATCHED, blocks, cohort, evaluate, scores, screen, split,
@@ -24,6 +26,16 @@ MODEL = dict(common=.05,before=PLAN['refitBefore'],
 
 
 class DrawMetrics(TestCase):
+    def test_independent_scalar_comparison_detects_a_modified_paired_interval(self):
+        rows = games()
+        saved = cohort(rows,MODEL,MATCHED)
+        counts = Counter()
+        crosscheck(rows,saved,MODEL,MATCHED,counts)
+        self.assertEqual(counts,dict(cohorts=1,comparisons=3,pairedIntervals=24))
+        saved['paired']['partial']['drawBrier']['interval95'][0] += .0001
+        with self.assertRaisesRegex(ValueError,'Scalar verification'):
+            crosscheck(rows,saved,MODEL,MATCHED,Counter())
+
     def test_known_binary_losses_retain_tied_leaders(self):
         p = np.array([[.4,.4,.2],[.33,.34,.33]])
         summary, intervals = scores(p,np.array([0,1]),None)
