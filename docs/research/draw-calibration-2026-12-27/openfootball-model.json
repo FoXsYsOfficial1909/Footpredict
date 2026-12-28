@@ -1,0 +1,429 @@
+{
+  "frozen": {
+    "before": "2024-12-29",
+    "common": 0.04875377259509038,
+    "fixtureSha256": "0dd71b8c4abe71d9c2d3039267a9b82540746c3f72603657166841aef95e2d34",
+    "leagues": {
+      "at.1": {
+        "league": 0.13204598596830103,
+        "localPartial": true,
+        "partial": 0.06700587836201287,
+        "sample": {
+          "days": 181,
+          "draws": 123,
+          "first": "2022-08-20",
+          "last": "2024-12-14",
+          "leagues": 1,
+          "n": 453,
+          "nonDraws": 330,
+          "weeks": 79
+        }
+      },
+      "at.2": {
+        "league": null,
+        "localPartial": false,
+        "partial": 0.04875377259509038,
+        "sample": {
+          "days": 38,
+          "draws": 21,
+          "first": "2024-08-30",
+          "last": "2024-12-08",
+          "leagues": 1,
+          "n": 96,
+          "nonDraws": 75,
+          "weeks": 12
+        }
+      },
+      "au.1": {
+        "league": null,
+        "localPartial": false,
+        "partial": 0.04875377259509038,
+        "sample": {
+          "days": 17,
+          "draws": 8,
+          "first": "2024-11-22",
+          "last": "2024-12-28",
+          "leagues": 1,
+          "n": 29,
+          "nonDraws": 21,
+          "weeks": 6
+        }
+      },
+      "be.1": {
+        "league": null,
+        "localPartial": true,
+        "partial": 0.07084853648591809,
+        "sample": {
+          "days": 47,
+          "draws": 39,
+          "first": "2024-08-24",
+          "last": "2024-12-27",
+          "leagues": 1,
+          "n": 128,
+          "nonDraws": 89,
+          "weeks": 16
+        }
+      },
+      "de.1": {
+        "league": 0.15380242568605781,
+        "localPartial": true,
+        "partial": 0.07870728945989863,
+        "sample": {
+          "days": 226,
+          "draws": 171,
+          "first": "2022-09-02",
+          "last": "2024-12-22",
+          "leagues": 1,
+          "n": 695,
+          "nonDraws": 524,
+          "weeks": 77
+        }
+      },
+      "de.2": {
+        "league": 0.12528210061855272,
+        "localPartial": true,
+        "partial": 0.07098405736050901,
+        "sample": {
+          "days": 233,
+          "draws": 176,
+          "first": "2022-08-19",
+          "last": "2024-12-22",
+          "leagues": 1,
+          "n": 689,
+          "nonDraws": 513,
+          "weeks": 80
+        }
+      },
+      "dz.1": {
+        "league": null,
+        "localPartial": false,
+        "partial": 0.04875377259509038,
+        "sample": {
+          "days": 28,
+          "draws": 23,
+          "first": "2024-10-18",
+          "last": "2024-12-28",
+          "leagues": 1,
+          "n": 72,
+          "nonDraws": 49,
+          "weeks": 11
+        }
+      },
+      "eg.1": {
+        "league": null,
+        "localPartial": false,
+        "partial": 0.04875377259509038,
+        "sample": {
+          "days": 6,
+          "draws": 8,
+          "first": "2024-12-19",
+          "last": "2024-12-26",
+          "leagues": 1,
+          "n": 17,
+          "nonDraws": 9,
+          "weeks": 2
+        }
+      },
+      "en.1": {
+        "league": -0.014491443485437886,
+        "localPartial": true,
+        "partial": 0.028145503915913427,
+        "sample": {
+          "days": 266,
+          "draws": 199,
+          "first": "2022-08-30",
+          "last": "2024-12-27",
+          "leagues": 1,
+          "n": 870,
+          "nonDraws": 671,
+          "weeks": 84
+        }
+      },
+      "en.2": {
+        "league": 0.007163670261646693,
+        "localPartial": true,
+        "partial": 0.03062077058978979,
+        "sample": {
+          "days": 281,
+          "draws": 335,
+          "first": "2022-08-20",
+          "last": "2024-12-26",
+          "leagues": 1,
+          "n": 1287,
+          "nonDraws": 952,
+          "weeks": 93
+        }
+      },
+      "en.3": {
+        "league": null,
+        "localPartial": true,
+        "partial": 0.02872443124802648,
+        "sample": {
+          "days": 30,
+          "draws": 47,
+          "first": "2024-09-07",
+          "last": "2024-12-26",
+          "leagues": 1,
+          "n": 204,
+          "nonDraws": 157,
+          "weeks": 17
+        }
+      },
+      "en.4": {
+        "league": null,
+        "localPartial": true,
+        "partial": 0.06290752108022178,
+        "sample": {
+          "days": 32,
+          "draws": 61,
+          "first": "2024-09-07",
+          "last": "2024-12-26",
+          "leagues": 1,
+          "n": 206,
+          "nonDraws": 145,
+          "weeks": 17
+        }
+      },
+      "es.1": {
+        "league": 0.037144530811350766,
+        "localPartial": true,
+        "partial": 0.044825151469200415,
+        "sample": {
+          "days": 334,
+          "draws": 230,
+          "first": "2022-09-04",
+          "last": "2024-12-22",
+          "leagues": 1,
+          "n": 874,
+          "nonDraws": 644,
+          "weeks": 85
+        }
+      },
+      "es.2": {
+        "league": null,
+        "localPartial": true,
+        "partial": 0.04754584163691415,
+        "sample": {
+          "days": 61,
+          "draws": 50,
+          "first": "2024-09-07",
+          "last": "2024-12-22",
+          "leagues": 1,
+          "n": 180,
+          "nonDraws": 130,
+          "weeks": 16
+        }
+      },
+      "fr.1": {
+        "league": -0.0012052585743779923,
+        "localPartial": true,
+        "partial": 0.033711542843624924,
+        "sample": {
+          "days": 230,
+          "draws": 182,
+          "first": "2022-08-31",
+          "last": "2024-12-18",
+          "leagues": 1,
+          "n": 743,
+          "nonDraws": 561,
+          "weeks": 81
+        }
+      },
+      "fr.2": {
+        "league": null,
+        "localPartial": true,
+        "partial": 0.0473365264122902,
+        "sample": {
+          "days": 30,
+          "draws": 27,
+          "first": "2024-09-20",
+          "last": "2024-12-16",
+          "leagues": 1,
+          "n": 104,
+          "nonDraws": 77,
+          "weeks": 12
+        }
+      },
+      "gr.1": {
+        "league": null,
+        "localPartial": false,
+        "partial": 0.04875377259509038,
+        "sample": {
+          "days": 31,
+          "draws": 21,
+          "first": "2024-09-21",
+          "last": "2024-12-23",
+          "leagues": 1,
+          "n": 81,
+          "nonDraws": 60,
+          "weeks": 13
+        }
+      },
+      "it.1": {
+        "league": 0.06840291555833469,
+        "localPartial": true,
+        "partial": 0.055649743947017966,
+        "sample": {
+          "days": 306,
+          "draws": 231,
+          "first": "2022-09-03",
+          "last": "2024-12-28",
+          "leagues": 1,
+          "n": 864,
+          "nonDraws": 633,
+          "weeks": 86
+        }
+      },
+      "it.2": {
+        "league": null,
+        "localPartial": true,
+        "partial": 0.08613955725480246,
+        "sample": {
+          "days": 43,
+          "draws": 54,
+          "first": "2024-09-01",
+          "last": "2024-12-26",
+          "leagues": 1,
+          "n": 145,
+          "nonDraws": 91,
+          "weeks": 15
+        }
+      },
+      "ma.1": {
+        "league": null,
+        "localPartial": false,
+        "partial": 0.04875377259509038,
+        "sample": {
+          "days": 36,
+          "draws": 25,
+          "first": "2024-10-04",
+          "last": "2024-12-28",
+          "leagues": 1,
+          "n": 88,
+          "nonDraws": 63,
+          "weeks": 11
+        }
+      },
+      "mx.1": {
+        "league": null,
+        "localPartial": true,
+        "partial": 0.05155472457142705,
+        "sample": {
+          "days": 48,
+          "draws": 33,
+          "first": "2024-08-16",
+          "last": "2024-12-15",
+          "leagues": 1,
+          "n": 128,
+          "nonDraws": 95,
+          "weeks": 15
+        }
+      },
+      "nl.1": {
+        "league": 0.08916511921689597,
+        "localPartial": true,
+        "partial": 0.06006787021300184,
+        "sample": {
+          "days": 222,
+          "draws": 162,
+          "first": "2022-09-02",
+          "last": "2024-12-22",
+          "leagues": 1,
+          "n": 678,
+          "nonDraws": 516,
+          "weeks": 79
+        }
+      },
+      "pt.1": {
+        "league": -0.10743319371474368,
+        "localPartial": true,
+        "partial": 0.005417623050100743,
+        "sample": {
+          "days": 294,
+          "draws": 155,
+          "first": "2022-09-02",
+          "last": "2024-12-28",
+          "leagues": 1,
+          "n": 675,
+          "nonDraws": 520,
+          "weeks": 84
+        }
+      },
+      "sco.1": {
+        "league": null,
+        "localPartial": false,
+        "partial": 0.04875377259509038,
+        "sample": {
+          "days": 29,
+          "draws": 17,
+          "first": "2024-09-14",
+          "last": "2024-12-26",
+          "leagues": 1,
+          "n": 86,
+          "nonDraws": 69,
+          "weeks": 14
+        }
+      },
+      "tr.1": {
+        "league": null,
+        "localPartial": true,
+        "partial": 0.045908659128671626,
+        "sample": {
+          "days": 47,
+          "draws": 27,
+          "first": "2024-09-15",
+          "last": "2024-12-23",
+          "leagues": 1,
+          "n": 111,
+          "nonDraws": 84,
+          "weeks": 14
+        }
+      }
+    },
+    "precision": 320,
+    "sample": {
+      "days": 540,
+      "draws": 2425,
+      "first": "2022-08-19",
+      "last": "2024-12-28",
+      "leagues": 25,
+      "n": 9503,
+      "nonDraws": 7078,
+      "weeks": 103
+    },
+    "trainingSha256": "c8e49778cf920ca97c1d01f0f0e1acf181a4691659095d0815003998c07f2913"
+  },
+  "gap": 0,
+  "initial": {
+    "days": 419,
+    "draws": 1572,
+    "first": "2022-08-19",
+    "last": "2024-06-02",
+    "leagues": 10,
+    "n": 6333,
+    "nonDraws": 4761,
+    "weeks": 81
+  },
+  "planSha256": "442bce100106221a140e84dc850f4528cbbf25300de963392775a664c87c56ac",
+  "source": "openfootball",
+  "tuning": {
+    "fallback": false,
+    "fixtureSha256": "9fe0e6972f19eb538940aeefa6a65b03555ab8b257342a0d466341f53b8582c7",
+    "lossByPrecision": {
+      "20": 0.581194681188737,
+      "320": 0.5803738583170324,
+      "80": 0.5807825333745733
+    },
+    "sample": {
+      "days": 121,
+      "draws": 853,
+      "first": "2024-08-03",
+      "last": "2024-12-28",
+      "leagues": 25,
+      "n": 3170,
+      "nonDraws": 2317,
+      "weeks": 22
+    }
+  },
+  "version": "poisson-1.0.0"
+}

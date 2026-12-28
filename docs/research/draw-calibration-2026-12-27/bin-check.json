@@ -1,0 +1,4252 @@
+{
+  "automaticPromotion": false,
+  "designSha256": "d6d48748d684fbeeb679fb049e6916f721676c5e23fba36850250a2839135af5",
+  "planSha256": "442bce100106221a140e84dc850f4528cbbf25300de963392775a664c87c56ac",
+  "postHoc": true,
+  "reportSha256": {
+    "charts": "33ebbebfeadb7e8f24d54e12c654804aa0c0180470b9b3440795a198a8e14281",
+    "openfootball": "b5af51b65856d0125ea7ffe0d2df4536005914d206154fb20c676ef729e16e9f",
+    "openligadb": "6d3c86aaa39f8da4df6c557e43b69f26b3e8c5270181ae83da525baa42702fa6"
+  },
+  "sources": {
+    "charts": {
+      "oldHoldout": {
+        "broad": {
+          "draws": 5978,
+          "fixtureSha256": "8664fdc39d684c03a8d9217576122fddbb4a38c1035c527451b6b4623b999f7f",
+          "methods": {
+            "common": {
+              "bins": [
+                {
+                  "hits": 1,
+                  "n": 18,
+                  "observed": 0.05555555555555555,
+                  "predicted": 0.08723133519597329
+                },
+                {
+                  "hits": 306,
+                  "n": 1607,
+                  "observed": 0.19041692594897325,
+                  "predicted": 0.183746287656078
+                },
+                {
+                  "hits": 5051,
+                  "n": 19432,
+                  "observed": 0.25993207081103337,
+                  "predicted": 0.2591479492206449
+                },
+                {
+                  "hits": 616,
+                  "n": 2032,
+                  "observed": 0.3031496062992126,
+                  "predicted": 0.3293187388695917
+                },
+                {
+                  "hits": 4,
+                  "n": 16,
+                  "observed": 0.25,
+                  "predicted": 0.432884549072949
+                },
+                {
+                  "hits": 0,
+                  "n": 0,
+                  "observed": null,
+                  "predicted": null
+                },
+                {
+                  "hits": 0,
+                  "n": 0,
+                  "observed": null,
+                  "predicted": null
+                },
+                {
+                  "hits": 0,
+                  "n": 0,
+                  "observed": null,
+                  "predicted": null
+                },
+                {
+                  "hits": 0,
+                  "n": 0,
+                  "observed": null,
+                  "predicted": null
+                },
+                {
+                  "hits": 0,
+                  "n": 0,
+                  "observed": null,
+                  "predicted": null
+                }
+              ],
+              "deltaFixed": -0.006532755195000168,
+              "deltaOwn": -0.003262684138924829,
+              "down": 0,
+              "fixed": 0.0035762285515160697,
+              "interval95": [
+                -0.0066121465211180985,
+                0.002233765047670703
+              ],
+              "own": 0.006846299607591409,
+              "regrouping": 0.003270071056075339,
+              "up": 1455
+            },
+            "partial": {
+              "bins": [
+                {
+                  "hits": 1,
+                  "n": 18,
+                  "observed": 0.05555555555555555,
+                  "predicted": 0.08571466143463725
+                },
+                {
+                  "hits": 306,
+                  "n": 1607,
+                  "observed": 0.19041692594897325,
+                  "predicted": 0.1838309739202926
+                },
+                {
+                  "hits": 5051,
+                  "n": 19432,
+                  "observed": 0.25993207081103337,
+                  "predicted": 0.25960457895290634
+                },
+                {
+                  "hits": 616,
+                  "n": 2032,
+                  "observed": 0.3031496062992126,
+                  "predicted": 0.33013045696853793
+                },
+                {
+                  "hits": 4,
+                  "n": 16,
+                  "observed": 0.25,
+                  "predicted": 0.43922864823910546
+                },
+                {
+                  "hits": 0,
+                  "n": 0,
+                  "observed": null,
+                  "predicted": null
+                },
+                {
+                  "hits": 0,
+                  "n": 0,
+                  "observed": null,
+                  "predicted": null
+                },
+                {
+                  "hits": 0,
+                  "n": 0,
+                  "observed": null,
+                  "predicted": null
+                },
+                {
+                  "hits": 0,
+                  "n": 0,
+                  "observed": null,
+                  "predicted": null
+                },
+                {
+                  "hits": 0,
+                  "n": 0,
+                  "observed": null,
+                  "predicted": null
+                }
+              ],
+              "deltaFixed": -0.006848085346387584,
+              "deltaOwn": -0.004480665642624355,
+              "down": 13,
+              "fixed": 0.0032608984001286545,
+              "interval95": [
+                -0.006944912969948299,
+                0.002737503402456178
+              ],
+              "own": 0.005628318103891883,
+              "regrouping": 0.0023674197037632286,
+              "up": 1598
+            },
+            "v1": {
+              "bins": [
+                {
+                  "hits": 1,
+                  "n": 18,
+                  "observed": 0.05555555555555555,
+                  "predicted": 0.08383773346466712
+                },
+                {
+                  "hits": 306,
+                  "n": 1607,
+                  "observed": 0.19041692594897325,
+                  "predicted": 0.1773249254989313
+                },
+                {
+                  "hits": 5051,
+                  "n": 19432,
+                  "observed": 0.25993207081103337,
+                  "predicted": 0.25090306484786523
+                },
+                {
+                  "hits": 616,
+                  "n": 2032,
+                  "observed": 0.3031496062992126,
+                  "predicted": 0.3197896402801427
+                },
+                {
+                  "hits": 4,
+                  "n": 16,
+                  "observed": 0.25,
+                  "predicted": 0.4222470382589583
+                },
+                {
+                  "hits": 0,
+                  "n": 0,
+                  "observed": null,
+                  "predicted": null
+                },
+                {
+                  "hits": 0,
+                  "n": 0,
+                  "observed": null,
+                  "predicted": null
+                },
+                {
+                  "hits": 0,
+                  "n": 0,
+                  "observed": null,
+                  "predicted": null
+                },
+                {
+                  "hits": 0,
+                  "n": 0,
+                  "observed": null,
+                  "predicted": null
+                },
+                {
+                  "hits": 0,
+                  "n": 0,
+                  "observed": null,
+                  "predicted": null
+                }
+              ],
+              "down": 0,
+              "fixed": 0.01010898374651664,
+              "own": 0.010108983746516238,
+              "up": 0
+            }
+          },
+          "n": 23105,
+          "weeks": 53
+        },
+        "matched": {
+          "draws": 5298,
+          "fixtureSha256": "4652b2e9266031c81697670143dc2192763388ee3d4430ab96ad0b3bf6829c26",
+          "methods": {
+            "common": {
+              "bins": [
+                {
+                  "hits": 1,
+                  "n": 14,
+                  "observed": 0.07142857142857142,
+                  "predicted": 0.08602567461060844
+                },
+                {
+                  "hits": 264,
+                  "n": 1367,
+                  "observed": 0.19312362838332114,
+                  "predicted": 0.18405980848080206
+                },
+                {
+                  "hits": 4446,
+                  "n": 17058,
+                  "observed": 0.2606401688357369,
+                  "predicted": 0.25987693127867945
+                },
+                {
+                  "hits": 583,
+                  "n": 1936,
+                  "observed": 0.30113636363636365,
+                  "predicted": 0.3296220183114292
+                },
+                {
+                  "hits": 4,
+                  "n": 16,
+                  "observed": 0.25,
+                  "predicted": 0.432884549072949
+                },
+                {
+                  "hits": 0,
+                  "n": 0,
+                  "observed": null,
+                  "predicted": null
+                },
+                {
+                  "hits": 0,
+                  "n": 0,
+                  "observed": null,
+                  "predicted": null
+                },
+                {
+                  "hits": 0,
+                  "n": 0,
+                  "observed": null,
+                  "predicted": null
+                },
+                {
+                  "hits": 0,
+                  "n": 0,
+                  "observed": null,
+                  "predicted": null
+                },
+                {
+                  "hits": 0,
+                  "n": 0,
+                  "observed": null,
+                  "predicted": null
+                }
+              ],
+              "deltaFixed": -0.006425341625090338,
+              "deltaOwn": -0.003162876260811449,
+              "down": 0,
+              "fixed": 0.004104177712503385,
+              "interval95": [
+                -0.006501681468563671,
+                0.004372627778533517
+              ],
+              "own": 0.007366643076782274,
+              "regrouping": 0.003262465364278889,
+              "up": 1312
+            },
+            "league": {
+              "bins": [
+                {
+                  "hits": 1,
+                  "n": 14,
+                  "observed": 0.07142857142857142,
+                  "predicted": 0.07841466399901652
+                },
+                {
+                  "hits": 264,
+                  "n": 1367,
+                  "observed": 0.19312362838332114,
+                  "predicted": 0.18523113846457945
+                },
+                {
+                  "hits": 4446,
+                  "n": 17058,
+                  "observed": 0.2606401688357369,
+                  "predicted": 0.2625056971620823
+                },
+                {
+                  "hits": 583,
+                  "n": 1936,
+                  "observed": 0.30113636363636365,
+                  "predicted": 0.3347373654586324
+                },
+                {
+                  "hits": 4,
+                  "n": 16,
+                  "observed": 0.25,
+                  "predicted": 0.469357214191784
+                },
+                {
+                  "hits": 0,
+                  "n": 0,
+                  "observed": null,
+                  "predicted": null
+                },
+                {
+                  "hits": 0,
+                  "n": 0,
+                  "observed": null,
+                  "predicted": null
+                },
+                {
+                  "hits": 0,
+                  "n": 0,
+                  "observed": null,
+                  "predicted": null
+                },
+                {
+                  "hits": 0,
+                  "n": 0,
+                  "observed": null,
+                  "predicted": null
+                },
+                {
+                  "hits": 0,
+                  "n": 0,
+                  "observed": null,
+                  "predicted": null
+                }
+              ],
+              "deltaFixed": -0.005072686609395118,
+              "deltaOwn": -0.0011107700644225026,
+              "down": 728,
+              "fixed": 0.005456832728198605,
+              "interval95": [
+                -0.00839735417206162,
+                0.007104777896928115
+              ],
+              "own": 0.00941874927317122,
+              "regrouping": 0.003961916544972616,
+              "up": 2910
+            },
+            "partial": {
+              "bins": [
+                {
+                  "hits": 1,
+                  "n": 14,
+                  "observed": 0.07142857142857142,
+                  "predicted": 0.08462563114034002
+                },
+                {
+                  "hits": 264,
+                  "n": 1367,
+                  "observed": 0.19312362838332114,
+                  "predicted": 0.18428254815767686
+                },
+                {
+                  "hits": 4446,
+                  "n": 17058,
+                  "observed": 0.2606401688357369,
+                  "predicted": 0.26038690539423903
+                },
+                {
+                  "hits": 583,
+                  "n": 1936,
+                  "observed": 0.30113636363636365,
+                  "predicted": 0.33056982511080696
+                },
+                {
+                  "hits": 4,
+                  "n": 16,
+                  "observed": 0.25,
+                  "predicted": 0.43922864823910546
+                },
+                {
+                  "hits": 0,
+                  "n": 0,
+                  "observed": null,
+                  "predicted": null
+                },
+                {
+                  "hits": 0,
+                  "n": 0,
+                  "observed": null,
+                  "predicted": null
+                },
+                {
+                  "hits": 0,
+                  "n": 0,
+                  "observed": null,
+                  "predicted": null
+                },
+                {
+                  "hits": 0,
+                  "n": 0,
+                  "observed": null,
+                  "predicted": null
+                },
+                {
+                  "hits": 0,
+                  "n": 0,
+                  "observed": null,
+                  "predicted": null
+                }
+              ],
+              "deltaFixed": -0.006772885377716628,
+              "deltaOwn": -0.004843601059723226,
+              "down": 13,
+              "fixed": 0.003756633959877095,
+              "interval95": [
+                -0.0068708890713787924,
+                0.004944903255433573
+              ],
+              "own": 0.005685918277870497,
+              "regrouping": 0.0019292843179934023,
+              "up": 1462
+            },
+            "v1": {
+              "bins": [
+                {
+                  "hits": 1,
+                  "n": 14,
+                  "observed": 0.07142857142857142,
+                  "predicted": 0.08267694060469973
+                },
+                {
+                  "hits": 264,
+                  "n": 1367,
+                  "observed": 0.19312362838332114,
+                  "predicted": 0.17762896066964134
+                },
+                {
+                  "hits": 4446,
+                  "n": 17058,
+                  "observed": 0.2606401688357369,
+                  "predicted": 0.2516167758557126
+                },
+                {
+                  "hits": 583,
+                  "n": 1936,
+                  "observed": 0.30113636363636365,
+                  "predicted": 0.3200887142636416
+                },
+                {
+                  "hits": 4,
+                  "n": 16,
+                  "observed": 0.25,
+                  "predicted": 0.4222470382589583
+                },
+                {
+                  "hits": 0,
+                  "n": 0,
+                  "observed": null,
+                  "predicted": null
+                },
+                {
+                  "hits": 0,
+                  "n": 0,
+                  "observed": null,
+                  "predicted": null
+                },
+                {
+                  "hits": 0,
+                  "n": 0,
+                  "observed": null,
+                  "predicted": null
+                },
+                {
+                  "hits": 0,
+                  "n": 0,
+                  "observed": null,
+                  "predicted": null
+                },
+                {
+                  "hits": 0,
+                  "n": 0,
+                  "observed": null,
+                  "predicted": null
+                }
+              ],
+              "down": 0,
+              "fixed": 0.010529519337593595,
+              "own": 0.010529519337593723,
+              "up": 0
+            }
+          },
+          "n": 20391,
+          "weeks": 53
+        }
+      },
+      "oldTail": {
+        "broad": {
+          "draws": 0,
+          "fixtureSha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "methods": {},
+          "n": 0,
+          "weeks": 0
+        },
+        "matched": {
+          "draws": 0,
+          "fixtureSha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "methods": {},
+          "n": 0,
+          "weeks": 0
+        }
+      },
+      "stability": {
+        "broad": {
+          "draws": 3060,
+          "fixtureSha256": "e9d045df25bfec913f22eecaba725f20d1f2984d308563897694f185b5bab993",
+          "methods": {
+            "common": {
+              "bins": [
+                {
+                  "hits": 0,
+                  "n": 18,
+                  "observed": 0.0,
+                  "predicted": 0.0822399122243352
+                },
+                {
+                  "hits": 147,
+                  "n": 895,
+                  "observed": 0.16424581005586592,
+                  "predicted": 0.1826749260638963
+                },
+                {
+                  "hits": 2584,
+                  "n": 10075,
+                  "observed": 0.25647642679900745,
+                  "predicted": 0.26057631140153636
+                },
+                {
+                  "hits": 328,
+                  "n": 1134,
+                  "observed": 0.2892416225749559,
+                  "predicted": 0.3294557308637646
+                },
+                {
+                  "hits": 1,
+                  "n": 3,
+                  "observed": 0.3333333333333333,
+                  "predicted": 0.4203625446852104
+                },
+                {
+                  "hits": 0,
+                  "n": 0,
+                  "observed": null,
+                  "predicted": null
+                },
+                {
+                  "hits": 0,
+                  "n": 0,
+                  "observed": null,
+                  "predicted": null
+                },
+                {
+                  "hits": 0,
+                  "n": 0,
+                  "observed": null,
+                  "predicted": null
+                },
+                {
+                  "hits": 0,
+                  "n": 0,
+                  "observed": null,
+                  "predicted": null
+                },
+                {
+                  "hits": 0,
+                  "n": 0,
+                  "observed": null,
+                  "predicted": null
+                }
+              ],
+              "deltaFixed": 0.001308207162334137,
+              "deltaOwn": 0.0013082071623341492,
+              "down": 0,
+              "fixed": 0.008671719674331725,
+              "interval95": [
+                -0.005660871197233537,
+                0.008250038486562044
+              ],
+              "own": 0.008671719674331738,
+              "regrouping": 1.214306433183765e-17,
+              "up": 794
+            },
+            "partial": {
+              "bins": [
+                {
+                  "hits": 0,
+                  "n": 18,
+                  "observed": 0.0,
+                  "predicted": 0.08137509635173411
+                },
+                {
+                  "hits": 147,
+                  "n": 895,
+                  "observed": 0.16424581005586592,
+                  "predicted": 0.1829056691611559
+                },
+                {
+                  "hits": 2584,
+                  "n": 10075,
+                  "observed": 0.25647642679900745,
+                  "predicted": 0.2607919548852844
+                },
+                {
+                  "hits": 328,
+                  "n": 1134,
+                  "observed": 0.2892416225749559,
+                  "predicted": 0.3299106396492777
+                },
+                {
+                  "hits": 1,
+                  "n": 3,
+                  "observed": 0.3333333333333333,
+                  "predicted": 0.4237057041770919
+                },
+                {
+                  "hits": 0,
+                  "n": 0,
+                  "observed": null,
+                  "predicted": null
+                },
+                {
+                  "hits": 0,
+                  "n": 0,
+                  "observed": null,
+                  "predicted": null
+                },
+                {
+                  "hits": 0,
+                  "n": 0,
+                  "observed": null,
+                  "predicted": null
+                },
+                {
+                  "hits": 0,
+                  "n": 0,
+                  "observed": null,
+                  "predicted": null
+                },
+                {
+                  "hits": 0,
+                  "n": 0,
+                  "observed": null,
+                  "predicted": null
+                }
+              ],
+              "deltaFixed": 0.001546512525332039,
+              "deltaOwn": 0.0015465125253317823,
+              "down": 3,
+              "fixed": 0.008910025037329627,
+              "interval95": [
+                -0.005787959892258853,
+                0.008546912786843986
+              ],
+              "own": 0.00891002503732937,
+              "regrouping": -2.5673907444456745e-16,
+              "up": 829
+            },
+            "v1": {
+              "bins": [
+                {
+                  "hits": 0,
+                  "n": 18,
+                  "observed": 0.0,
+                  "predicted": 0.07903168164839382
+                },
+                {
+                  "hits": 147,
+                  "n": 895,
+                  "observed": 0.16424581005586592,
+                  "predicted": 0.1762837662531622
+                },
+                {
+                  "hits": 2584,
+                  "n": 10075,
+                  "observed": 0.25647642679900745,
+                  "predicted": 0.25230146341482346
+                },
+                {
+                  "hits": 328,
+                  "n": 1134,
+                  "observed": 0.2892416225749559,
+                  "predicted": 0.3199240803989609
+                },
+                {
+                  "hits": 1,
+                  "n": 3,
+                  "observed": 0.3333333333333333,
+                  "predicted": 0.40979495788138615
+                },
+                {
+                  "hits": 0,
+                  "n": 0,
+                  "observed": null,
+                  "predicted": null
+                },
+                {
+                  "hits": 0,
+                  "n": 0,
+                  "observed": null,
+                  "predicted": null
+                },
+                {
+                  "hits": 0,
+                  "n": 0,
+                  "observed": null,
+                  "predicted": null
+                },
+                {
+                  "hits": 0,
+                  "n": 0,
+                  "observed": null,
+                  "predicted": null
+                },
+                {
+                  "hits": 0,
+                  "n": 0,
+                  "observed": null,
+                  "predicted": null
+                }
+              ],
+              "down": 0,
+              "fixed": 0.007363512511997488,
+              "own": 0.007363512511997588,
+              "up": 0
+            }
+          },
+          "n": 12125,
+          "weeks": 27
+        },
+        "matched": {
+          "draws": 2780,
+          "fixtureSha256": "19720f52e730c89bbc5f0c43922213286dec711f8941dcbd8c7ccbaf2175b36b",
+          "methods": {
+            "common": {
+              "bins": [
+                {
+                  "hits": 0,
+                  "n": 11,
+                  "observed": 0.0,
+                  "predicted": 0.08318583414508209
+                },
+                {
+                  "hits": 120,
+                  "n": 758,
+                  "observed": 0.158311345646438,
+                  "predicted": 0.18335360006497667
+                },
+                {
+                  "hits": 2340,
+                  "n": 9117,
+                  "observed": 0.25666337611056267,
+                  "predicted": 0.26141823652771745
+                },
+                {
+                  "hits": 319,
+                  "n": 1101,
+                  "observed": 0.28973660308810173,
+                  "predicted": 0.3296426858405499
+                },
+                {
+                  "hits": 1,
+                  "n": 3,
+                  "observed": 0.3333333333333333,
+                  "predicted": 0.4203625446852104
+                },
+                {
+                  "hits": 0,
+                  "n": 0,
+                  "observed": null,
+                  "predicted": null
+                },
+                {
+                  "hits": 0,
+                  "n": 0,
+                  "observed": null,
+                  "predicted": null
+                },
+                {
+                  "hits": 0,
+                  "n": 0,
+                  "observed": null,
+                  "predicted": null
+                },
+                {
+                  "hits": 0,
+                  "n": 0,
+                  "observed": null,
+                  "predicted": null
+                },
+                {
+                  "hits": 0,
+                  "n": 0,
+                  "observed": null,
+                  "predicted": null
+                }
+              ],
+              "deltaFixed": 0.0024132670392686736,
+              "deltaOwn": 0.002413267039268873,
+              "down": 0,
+              "fixed": 0.009776598743635167,
+              "interval95": [
+                -0.005532288899432826,
+                0.008287578772287954
+              ],
+              "own": 0.009776598743635366,
+              "regrouping": 1.9949319973733282e-16,
+              "up": 742
+            },
+            "league": {
+              "bins": [
+                {
+                  "hits": 0,
+                  "n": 11,
+                  "observed": 0.0,
+                  "predicted": 0.08061865545527674
+                },
+                {
+                  "hits": 120,
+                  "n": 758,
+                  "observed": 0.158311345646438,
+                  "predicted": 0.18545658477586302
+                },
+                {
+                  "hits": 2340,
+                  "n": 9117,
+                  "observed": 0.25666337611056267,
+                  "predicted": 0.26281757064411926
+                },
+                {
+                  "hits": 319,
+                  "n": 1101,
+                  "observed": 0.28973660308810173,
+                  "predicted": 0.33321698391243887
+                },
+                {
+                  "hits": 1,
+                  "n": 3,
+                  "observed": 0.3333333333333333,
+                  "predicted": 0.4399656580611892
+                },
+                {
+                  "hits": 0,
+                  "n": 0,
+                  "observed": null,
+                  "predicted": null
+                },
+                {
+                  "hits": 0,
+                  "n": 0,
+                  "observed": null,
+                  "predicted": null
+                },
+                {
+                  "hits": 0,
+                  "n": 0,
+                  "observed": null,
+                  "predicted": null
+                },
+                {
+                  "hits": 0,
+                  "n": 0,
+                  "observed": null,
+                  "predicted": null
+                },
+                {
+                  "hits": 0,
+                  "n": 0,
+                  "observed": null,
+                  "predicted": null
+                }
+              ],
+              "deltaFixed": 0.004080024464362123,
+              "deltaOwn": 0.004080024464361983,
+              "down": 356,
+              "fixed": 0.011443356168728616,
+              "interval95": [
+                -0.006294493662046552,
+                0.010477845453913464
+              ],
+              "own": 0.011443356168728476,
+              "regrouping": -1.4051260155412137e-16,
+              "up": 1422
+            },
+            "partial": {
+              "bins": [
+                {
+                  "hits": 0,
+                  "n": 11,
+                  "observed": 0.0,
+                  "predicted": 0.08259974918779807
+                },
+                {
+                  "hits": 120,
+                  "n": 758,
+                  "observed": 0.158311345646438,
+                  "predicted": 0.18376963748722255
+                },
+                {
+                  "hits": 2340,
+                  "n": 9117,
+                  "observed": 0.25666337611056267,
+                  "predicted": 0.26167141392183624
+                },
+                {
+                  "hits": 319,
+                  "n": 1101,
+                  "observed": 0.28973660308810173,
+                  "predicted": 0.3302022850387624
+                },
+                {
+                  "hits": 1,
+                  "n": 3,
+                  "observed": 0.3333333333333333,
+                  "predicted": 0.4237057041770919
+                },
+                {
+                  "hits": 0,
+                  "n": 0,
+                  "observed": null,
+                  "predicted": null
+                },
+                {
+                  "hits": 0,
+                  "n": 0,
+                  "observed": null,
+                  "predicted": null
+                },
+                {
+                  "hits": 0,
+                  "n": 0,
+                  "observed": null,
+                  "predicted": null
+                },
+                {
+                  "hits": 0,
+                  "n": 0,
+                  "observed": null,
+                  "predicted": null
+                },
+                {
+                  "hits": 0,
+                  "n": 0,
+                  "observed": null,
+                  "predicted": null
+                }
+              ],
+              "deltaFixed": 0.0027083785888062494,
+              "deltaOwn": 0.0027083785888061766,
+              "down": 3,
+              "fixed": 0.010071710293172742,
+              "interval95": [
+                -0.005691022721855901,
+                0.008682959440982947
+              ],
+              "own": 0.01007171029317267,
+              "regrouping": -7.28583859910259e-17,
+              "up": 777
+            },
+            "v1": {
+              "bins": [
+                {
+                  "hits": 0,
+                  "n": 11,
+                  "observed": 0.0,
+                  "predicted": 0.07993950879553943
+                },
+                {
+                  "hits": 120,
+                  "n": 758,
+                  "observed": 0.158311345646438,
+                  "predicted": 0.1769427727738049
+                },
+                {
+                  "hits": 2340,
+                  "n": 9117,
+                  "observed": 0.25666337611056267,
+                  "predicted": 0.25312577033022676
+                },
+                {
+                  "hits": 319,
+                  "n": 1101,
+                  "observed": 0.28973660308810173,
+                  "predicted": 0.3201083762931208
+                },
+                {
+                  "hits": 1,
+                  "n": 3,
+                  "observed": 0.3333333333333333,
+                  "predicted": 0.40979495788138615
+                },
+                {
+                  "hits": 0,
+                  "n": 0,
+                  "observed": null,
+                  "predicted": null
+                },
+                {
+                  "hits": 0,
+                  "n": 0,
+                  "observed": null,
+                  "predicted": null
+                },
+                {
+                  "hits": 0,
+                  "n": 0,
+                  "observed": null,
+                  "predicted": null
+                },
+                {
+                  "hits": 0,
+                  "n": 0,
+                  "observed": null,
+                  "predicted": null
+                },
+                {
+                  "hits": 0,
+                  "n": 0,
+                  "observed": null,
+                  "predicted": null
+                }
+              ],
+              "down": 0,
+              "fixed": 0.007363331704366466,
+              "own": 0.007363331704366493,
+              "up": 0
+            }
+          },
+          "n": 10990,
+          "weeks": 27
+        }
+      }
+    },
+    "openfootball": {
+      "oldHoldout": {
+        "broad": {
+          "draws": 1220,
+          "fixtureSha256": "34d3798fa4e986ebc264c6e99ef9069f855142663cf549758cfd0979774543c6",
+          "methods": {
+            "common": {
+              "bins": [
+                {
+                  "hits": 0,
+                  "n": 1,
+                  "observed": 0.0,
+                  "predicted": 0.09434589596860939
+                },
+                {
+                  "hits": 69,
+                  "n": 314,
+                  "observed": 0.2197452229299363,
+                  "predicted": 0.18484280773794273
+                },
+                {
+                  "hits": 1080,
+                  "n": 4029,
+                  "observed": 0.2680565897244974,
+                  "predicted": 0.26067101807124465
+                },
+                {
+                  "hits": 71,
+                  "n": 269,
+                  "observed": 0.26394052044609667,
+                  "predicted": 0.3257823640674587
+                },
+                {
+                  "hits": 0,
+                  "n": 0,
+                  "observed": null,
+                  "predicted": null
+                },
+                {
+                  "hits": 0,
+                  "n": 0,
+                  "observed": null,
+                  "predicted": null
+                },
+                {
+                  "hits": 0,
+                  "n": 0,
+                  "observed": null,
+                  "predicted": null
+                },
+                {
+                  "hits": 0,
+                  "n": 0,
+                  "observed": null,
+                  "predicted": null
+                },
+                {
+                  "hits": 0,
+                  "n": 0,
+                  "observed": null,
+                  "predicted": null
+                },
+                {
+                  "hits": 0,
+                  "n": 0,
+                  "observed": null,
+                  "predicted": null
+                }
+              ],
+              "deltaFixed": -0.00795832336451062,
+              "deltaOwn": -0.0025850983807601258,
+              "down": 0,
+              "fixed": 0.012452986861338618,
+              "interval95": [
+                -0.008119659997761706,
+                0.005580367334367959
+              ],
+              "own": 0.01782621184508911,
+              "regrouping": 0.005373224983750494,
+              "up": 300
+            },
+            "partial": {
+              "bins": [
+                {
+                  "hits": 0,
+                  "n": 1,
+                  "observed": 0.0,
+                  "predicted": 0.0969365514216035
+                },
+                {
+                  "hits": 69,
+                  "n": 314,
+                  "observed": 0.2197452229299363,
+                  "predicted": 0.18469147792728233
+                },
+                {
+                  "hits": 1080,
+                  "n": 4029,
+                  "observed": 0.2680565897244974,
+                  "predicted": 0.26036567997667937
+                },
+                {
+                  "hits": 71,
+                  "n": 269,
+                  "observed": 0.26394052044609667,
+                  "predicted": 0.32574322865121735
+                },
+                {
+                  "hits": 0,
+                  "n": 0,
+                  "observed": null,
+                  "predicted": null
+                },
+                {
+                  "hits": 0,
+                  "n": 0,
+                  "observed": null,
+                  "predicted": null
+                },
+                {
+                  "hits": 0,
+                  "n": 0,
+                  "observed": null,
+                  "predicted": null
+                },
+                {
+                  "hits": 0,
+                  "n": 0,
+                  "observed": null,
+                  "predicted": null
+                },
+                {
+                  "hits": 0,
+                  "n": 0,
+                  "observed": null,
+                  "predicted": null
+                },
+                {
+                  "hits": 0,
+                  "n": 0,
+                  "observed": null,
+                  "predicted": null
+                }
+              ],
+              "deltaFixed": -0.007683060418047564,
+              "deltaOwn": -0.0048692289652448265,
+              "down": 0,
+              "fixed": 0.012728249807801673,
+              "interval95": [
+                -0.007923461945155098,
+                0.005361271989787158
+              ],
+              "own": 0.01554208126060441,
+              "regrouping": 0.0028138314528027373,
+              "up": 292
+            },
+            "v1": {
+              "bins": [
+                {
+                  "hits": 0,
+                  "n": 1,
+                  "observed": 0.0,
+                  "predicted": 0.09026172445732943
+                },
+                {
+                  "hits": 69,
+                  "n": 314,
+                  "observed": 0.2197452229299363,
+                  "predicted": 0.17763312597836772
+                },
+                {
+                  "hits": 1080,
+                  "n": 4029,
+                  "observed": 0.2680565897244974,
+                  "predicted": 0.2514119731878348
+                },
+                {
+                  "hits": 71,
+                  "n": 269,
+                  "observed": 0.26394052044609667,
+                  "predicted": 0.3151775237114469
+                },
+                {
+                  "hits": 0,
+                  "n": 0,
+                  "observed": null,
+                  "predicted": null
+                },
+                {
+                  "hits": 0,
+                  "n": 0,
+                  "observed": null,
+                  "predicted": null
+                },
+                {
+                  "hits": 0,
+                  "n": 0,
+                  "observed": null,
+                  "predicted": null
+                },
+                {
+                  "hits": 0,
+                  "n": 0,
+                  "observed": null,
+                  "predicted": null
+                },
+                {
+                  "hits": 0,
+                  "n": 0,
+                  "observed": null,
+                  "predicted": null
+                },
+                {
+                  "hits": 0,
+                  "n": 0,
+                  "observed": null,
+                  "predicted": null
+                }
+              ],
+              "down": 0,
+              "fixed": 0.02041131022584943,
+              "own": 0.020411310225849237,
+              "up": 0
+            }
+          },
+          "n": 4613,
+          "weeks": 50
+        },
+        "matched": {
+          "draws": 765,
+          "fixtureSha256": "a0300054a3edbcaa73ec3a289a18fcdc8e3506da5d3c2892192fa2e424ce61e3",
+          "methods": {
+            "common": {
+              "bins": [
+                {
+                  "hits": 0,
+                  "n": 1,
+                  "observed": 0.0,
+                  "predicted": 0.09434589596860939
+                },
+                {
+                  "hits": 54,
+                  "n": 260,
+                  "observed": 0.2076923076923077,
+                  "predicted": 0.18446697118919086
+                },
+                {
+                  "hits": 671,
+                  "n": 2569,
+                  "observed": 0.26119112495134295,
+                  "predicted": 0.25836926007628686
+                },
+                {
+                  "hits": 40,
+                  "n": 150,
+                  "observed": 0.26666666666666666,
+                  "predicted": 0.32528562909402126
+                },
+                {
+                  "hits": 0,
+                  "n": 0,
+                  "observed": null,
+                  "predicted": null
+                },
+                {
+                  "hits": 0,
+                  "n": 0,
+                  "observed": null,
+                  "predicted": null
+                },
+                {
+                  "hits": 0,
+                  "n": 0,
+                  "observed": null,
+                  "predicted": null
+                },
+                {
+                  "hits": 0,
+                  "n": 0,
+                  "observed": null,
+                  "predicted": null
+                },
+                {
+                  "hits": 0,
+                  "n": 0,
+                  "observed": null,
+                  "predicted": null
+                },
+                {
+                  "hits": 0,
+                  "n": 0,
+                  "observed": null,
+                  "predicted": null
+                }
+              ],
+              "deltaFixed": -0.008028752885699021,
+              "deltaOwn": -0.0059084078841218305,
+              "down": 0,
+              "fixed": 0.007441325038556709,
+              "interval95": [
+                -0.00874010998325346,
+                0.008029923682291756
+              ],
+              "own": 0.009561670040133901,
+              "regrouping": 0.0021203450015771915,
+              "up": 194
+            },
+            "league": {
+              "bins": [
+                {
+                  "hits": 0,
+                  "n": 1,
+                  "observed": 0.0,
+                  "predicted": 0.10371227323804043
+                },
+                {
+                  "hits": 54,
+                  "n": 260,
+                  "observed": 0.2076923076923077,
+                  "predicted": 0.183685241820914
+                },
+                {
+                  "hits": 671,
+                  "n": 2569,
+                  "observed": 0.26119112495134295,
+                  "predicted": 0.2551656826139194
+                },
+                {
+                  "hits": 40,
+                  "n": 150,
+                  "observed": 0.26666666666666666,
+                  "predicted": 0.3220750022572475
+                },
+                {
+                  "hits": 0,
+                  "n": 0,
+                  "observed": null,
+                  "predicted": null
+                },
+                {
+                  "hits": 0,
+                  "n": 0,
+                  "observed": null,
+                  "predicted": null
+                },
+                {
+                  "hits": 0,
+                  "n": 0,
+                  "observed": null,
+                  "predicted": null
+                },
+                {
+                  "hits": 0,
+                  "n": 0,
+                  "observed": null,
+                  "predicted": null
+                },
+                {
+                  "hits": 0,
+                  "n": 0,
+                  "observed": null,
+                  "predicted": null
+                },
+                {
+                  "hits": 0,
+                  "n": 0,
+                  "observed": null,
+                  "predicted": null
+                }
+              ],
+              "deltaFixed": -0.005357272184917206,
+              "deltaOwn": -0.004041805415112383,
+              "down": 39,
+              "fixed": 0.010112805739338525,
+              "interval95": [
+                -0.006066239415562705,
+                0.0055351076285352725
+              ],
+              "own": 0.011428272509143349,
+              "regrouping": 0.0013154667698048236,
+              "up": 148
+            },
+            "partial": {
+              "bins": [
+                {
+                  "hits": 0,
+                  "n": 1,
+                  "observed": 0.0,
+                  "predicted": 0.0969365514216035
+                },
+                {
+                  "hits": 54,
+                  "n": 260,
+                  "observed": 0.2076923076923077,
+                  "predicted": 0.18407734095120293
+                },
+                {
+                  "hits": 671,
+                  "n": 2569,
+                  "observed": 0.26119112495134295,
+                  "predicted": 0.25710732251784646
+                },
+                {
+                  "hits": 40,
+                  "n": 150,
+                  "observed": 0.26666666666666666,
+                  "predicted": 0.32410455559887635
+                },
+                {
+                  "hits": 0,
+                  "n": 0,
+                  "observed": null,
+                  "predicted": null
+                },
+                {
+                  "hits": 0,
+                  "n": 0,
+                  "observed": null,
+                  "predicted": null
+                },
+                {
+                  "hits": 0,
+                  "n": 0,
+                  "observed": null,
+                  "predicted": null
+                },
+                {
+                  "hits": 0,
+                  "n": 0,
+                  "observed": null,
+                  "predicted": null
+                },
+                {
+                  "hits": 0,
+                  "n": 0,
+                  "observed": null,
+                  "predicted": null
+                },
+                {
+                  "hits": 0,
+                  "n": 0,
+                  "observed": null,
+                  "predicted": null
+                }
+              ],
+              "deltaFixed": -0.006965447153923174,
+              "deltaOwn": -0.0059714549662851,
+              "down": 0,
+              "fixed": 0.008504630770332557,
+              "interval95": [
+                -0.0077387925458578715,
+                0.00695983759781988
+              ],
+              "own": 0.009498622957970632,
+              "regrouping": 0.0009939921876380743,
+              "up": 160
+            },
+            "v1": {
+              "bins": [
+                {
+                  "hits": 0,
+                  "n": 1,
+                  "observed": 0.0,
+                  "predicted": 0.09026172445732943
+                },
+                {
+                  "hits": 54,
+                  "n": 260,
+                  "observed": 0.2076923076923077,
+                  "predicted": 0.1772690303209912
+                },
+                {
+                  "hits": 671,
+                  "n": 2569,
+                  "observed": 0.26119112495134295,
+                  "predicted": 0.24916422799205004
+                },
+                {
+                  "hits": 40,
+                  "n": 150,
+                  "observed": 0.26666666666666666,
+                  "predicted": 0.3146894672323936
+                },
+                {
+                  "hits": 0,
+                  "n": 0,
+                  "observed": null,
+                  "predicted": null
+                },
+                {
+                  "hits": 0,
+                  "n": 0,
+                  "observed": null,
+                  "predicted": null
+                },
+                {
+                  "hits": 0,
+                  "n": 0,
+                  "observed": null,
+                  "predicted": null
+                },
+                {
+                  "hits": 0,
+                  "n": 0,
+                  "observed": null,
+                  "predicted": null
+                },
+                {
+                  "hits": 0,
+                  "n": 0,
+                  "observed": null,
+                  "predicted": null
+                },
+                {
+                  "hits": 0,
+                  "n": 0,
+                  "observed": null,
+                  "predicted": null
+                }
+              ],
+              "down": 0,
+              "fixed": 0.015470077924256177,
+              "own": 0.015470077924255731,
+              "up": 0
+            }
+          },
+          "n": 2980,
+          "weeks": 40
+        }
+      },
+      "oldTail": {
+        "broad": {
+          "draws": 115,
+          "fixtureSha256": "4a0e48d15ba5b93e8d4971299913f6d0c384fe43e15c2f6f91581eadc45b96b2",
+          "methods": {
+            "common": {
+              "bins": [
+                {
+                  "hits": 0,
+                  "n": 0,
+                  "observed": null,
+                  "predicted": null
+                },
+                {
+                  "hits": 2,
+                  "n": 22,
+                  "observed": 0.09090909090909091,
+                  "predicted": 0.18988055111910984
+                },
+                {
+                  "hits": 112,
+                  "n": 421,
+                  "observed": 0.2660332541567696,
+                  "predicted": 0.25681165787917964
+                },
+                {
+                  "hits": 1,
+                  "n": 5,
+                  "observed": 0.2,
+                  "predicted": 0.3242902815320208
+                },
+                {
+                  "hits": 0,
+                  "n": 0,
+                  "observed": null,
+                  "predicted": null
+                },
+                {
+                  "hits": 0,
+                  "n": 0,
+                  "observed": null,
+                  "predicted": null
+                },
+                {
+                  "hits": 0,
+                  "n": 0,
+                  "observed": null,
+                  "predicted": null
+                },
+                {
+                  "hits": 0,
+                  "n": 0,
+                  "observed": null,
+                  "predicted": null
+                },
+                {
+                  "hits": 0,
+                  "n": 0,
+                  "observed": null,
+                  "predicted": null
+                },
+                {
+                  "hits": 0,
+                  "n": 0,
+                  "observed": null,
+                  "predicted": null
+                }
+              ],
+              "deltaFixed": -0.008139983273751763,
+              "deltaOwn": -0.01137700949769884,
+              "down": 0,
+              "fixed": 0.014913204386486639,
+              "interval95": null,
+              "own": 0.011676178162539562,
+              "regrouping": -0.0032370262239470766,
+              "up": 16
+            },
+            "partial": {
+              "bins": [
+                {
+                  "hits": 0,
+                  "n": 0,
+                  "observed": null,
+                  "predicted": null
+                },
+                {
+                  "hits": 2,
+                  "n": 22,
+                  "observed": 0.09090909090909091,
+                  "predicted": 0.19066251672190937
+                },
+                {
+                  "hits": 112,
+                  "n": 421,
+                  "observed": 0.2660332541567696,
+                  "predicted": 0.2550945903035486
+                },
+                {
+                  "hits": 1,
+                  "n": 5,
+                  "observed": 0.2,
+                  "predicted": 0.32194447317467106
+                },
+                {
+                  "hits": 0,
+                  "n": 0,
+                  "observed": null,
+                  "predicted": null
+                },
+                {
+                  "hits": 0,
+                  "n": 0,
+                  "observed": null,
+                  "predicted": null
+                },
+                {
+                  "hits": 0,
+                  "n": 0,
+                  "observed": null,
+                  "predicted": null
+                },
+                {
+                  "hits": 0,
+                  "n": 0,
+                  "observed": null,
+                  "predicted": null
+                },
+                {
+                  "hits": 0,
+                  "n": 0,
+                  "observed": null,
+                  "predicted": null
+                },
+                {
+                  "hits": 0,
+                  "n": 0,
+                  "observed": null,
+                  "predicted": null
+                }
+              ],
+              "deltaFixed": -0.006514180481753257,
+              "deltaOwn": -0.00979731027825803,
+              "down": 0,
+              "fixed": 0.016539007178485145,
+              "interval95": null,
+              "own": 0.013255877381980372,
+              "regrouping": -0.003283129796504773,
+              "up": 16
+            },
+            "v1": {
+              "bins": [
+                {
+                  "hits": 0,
+                  "n": 0,
+                  "observed": null,
+                  "predicted": null
+                },
+                {
+                  "hits": 2,
+                  "n": 22,
+                  "observed": 0.09090909090909091,
+                  "predicted": 0.1825140257850177
+                },
+                {
+                  "hits": 112,
+                  "n": 421,
+                  "observed": 0.2660332541567696,
+                  "predicted": 0.24763896447036765
+                },
+                {
+                  "hits": 1,
+                  "n": 5,
+                  "observed": 0.2,
+                  "predicted": 0.3137047093082401
+                },
+                {
+                  "hits": 0,
+                  "n": 0,
+                  "observed": null,
+                  "predicted": null
+                },
+                {
+                  "hits": 0,
+                  "n": 0,
+                  "observed": null,
+                  "predicted": null
+                },
+                {
+                  "hits": 0,
+                  "n": 0,
+                  "observed": null,
+                  "predicted": null
+                },
+                {
+                  "hits": 0,
+                  "n": 0,
+                  "observed": null,
+                  "predicted": null
+                },
+                {
+                  "hits": 0,
+                  "n": 0,
+                  "observed": null,
+                  "predicted": null
+                },
+                {
+                  "hits": 0,
+                  "n": 0,
+                  "observed": null,
+                  "predicted": null
+                }
+              ],
+              "down": 0,
+              "fixed": 0.023053187660238204,
+              "own": 0.0230531876602384,
+              "up": 0
+            }
+          },
+          "n": 448,
+          "weeks": 7
+        },
+        "matched": {
+          "draws": 97,
+          "fixtureSha256": "6c1ae8f9f36c9c16f34ef5b108389adb0626ca5e05168240fe90e9286eb6e755",
+          "methods": {
+            "common": {
+              "bins": [
+                {
+                  "hits": 0,
+                  "n": 0,
+                  "observed": null,
+                  "predicted": null
+                },
+                {
+                  "hits": 2,
+                  "n": 21,
+                  "observed": 0.09523809523809523,
+                  "predicted": 0.1893667625531123
+                },
+                {
+                  "hits": 94,
+                  "n": 350,
+                  "observed": 0.26857142857142857,
+                  "predicted": 0.255605359725721
+                },
+                {
+                  "hits": 1,
+                  "n": 5,
+                  "observed": 0.2,
+                  "predicted": 0.3242902815320208
+                },
+                {
+                  "hits": 0,
+                  "n": 0,
+                  "observed": null,
+                  "predicted": null
+                },
+                {
+                  "hits": 0,
+                  "n": 0,
+                  "observed": null,
+                  "predicted": null
+                },
+                {
+                  "hits": 0,
+                  "n": 0,
+                  "observed": null,
+                  "predicted": null
+                },
+                {
+                  "hits": 0,
+                  "n": 0,
+                  "observed": null,
+                  "predicted": null
+                },
+                {
+                  "hits": 0,
+                  "n": 0,
+                  "observed": null,
+                  "predicted": null
+                },
+                {
+                  "hits": 0,
+                  "n": 0,
+                  "observed": null,
+                  "predicted": null
+                }
+              ],
+              "deltaFixed": -0.00796035754833711,
+              "deltaOwn": -0.008644105816466019,
+              "down": 0,
+              "fixed": 0.01897946148210946,
+              "interval95": null,
+              "own": 0.01829571321398055,
+              "regrouping": -0.0006837482681289093,
+              "up": 13
+            },
+            "league": {
+              "bins": [
+                {
+                  "hits": 0,
+                  "n": 0,
+                  "observed": null,
+                  "predicted": null
+                },
+                {
+                  "hits": 2,
+                  "n": 21,
+                  "observed": 0.09523809523809523,
+                  "predicted": 0.19250958179718575
+                },
+                {
+                  "hits": 94,
+                  "n": 350,
+                  "observed": 0.26857142857142857,
+                  "predicted": 0.24952311787522014
+                },
+                {
+                  "hits": 1,
+                  "n": 5,
+                  "observed": 0.2,
+                  "predicted": 0.31613703641180685
+                },
+                {
+                  "hits": 0,
+                  "n": 0,
+                  "observed": null,
+                  "predicted": null
+                },
+                {
+                  "hits": 0,
+                  "n": 0,
+                  "observed": null,
+                  "predicted": null
+                },
+                {
+                  "hits": 0,
+                  "n": 0,
+                  "observed": null,
+                  "predicted": null
+                },
+                {
+                  "hits": 0,
+                  "n": 0,
+                  "observed": null,
+                  "predicted": null
+                },
+                {
+                  "hits": 0,
+                  "n": 0,
+                  "observed": null,
+                  "predicted": null
+                },
+                {
+                  "hits": 0,
+                  "n": 0,
+                  "observed": null,
+                  "predicted": null
+                }
+              ],
+              "deltaFixed": -0.002231587265891094,
+              "deltaOwn": -0.008243567889530162,
+              "down": 6,
+              "fixed": 0.024708231764555475,
+              "interval95": null,
+              "own": 0.018696251140916408,
+              "regrouping": -0.006011980623639068,
+              "up": 16
+            },
+            "partial": {
+              "bins": [
+                {
+                  "hits": 0,
+                  "n": 0,
+                  "observed": null,
+                  "predicted": null
+                },
+                {
+                  "hits": 2,
+                  "n": 21,
+                  "observed": 0.09523809523809523,
+                  "predicted": 0.1901859646131879
+                },
+                {
+                  "hits": 94,
+                  "n": 350,
+                  "observed": 0.26857142857142857,
+                  "predicted": 0.25353997272760526
+                },
+                {
+                  "hits": 1,
+                  "n": 5,
+                  "observed": 0.2,
+                  "predicted": 0.32194447317467106
+                },
+                {
+                  "hits": 0,
+                  "n": 0,
+                  "observed": null,
+                  "predicted": null
+                },
+                {
+                  "hits": 0,
+                  "n": 0,
+                  "observed": null,
+                  "predicted": null
+                },
+                {
+                  "hits": 0,
+                  "n": 0,
+                  "observed": null,
+                  "predicted": null
+                },
+                {
+                  "hits": 0,
+                  "n": 0,
+                  "observed": null,
+                  "predicted": null
+                },
+                {
+                  "hits": 0,
+                  "n": 0,
+                  "observed": null,
+                  "predicted": null
+                },
+                {
+                  "hits": 0,
+                  "n": 0,
+                  "observed": null,
+                  "predicted": null
+                }
+              ],
+              "deltaFixed": -0.006023230817445286,
+              "deltaOwn": -0.0067619110018135205,
+              "down": 0,
+              "fixed": 0.020916588213001283,
+              "interval95": null,
+              "own": 0.02017790802863305,
+              "regrouping": -0.0007386801843682345,
+              "up": 13
+            },
+            "v1": {
+              "bins": [
+                {
+                  "hits": 0,
+                  "n": 0,
+                  "observed": null,
+                  "predicted": null
+                },
+                {
+                  "hits": 2,
+                  "n": 21,
+                  "observed": 0.09523809523809523,
+                  "predicted": 0.18201641208531857
+                },
+                {
+                  "hits": 94,
+                  "n": 350,
+                  "observed": 0.26857142857142857,
+                  "predicted": 0.2464614178425285
+                },
+                {
+                  "hits": 1,
+                  "n": 5,
+                  "observed": 0.2,
+                  "predicted": 0.3137047093082401
+                },
+                {
+                  "hits": 0,
+                  "n": 0,
+                  "observed": null,
+                  "predicted": null
+                },
+                {
+                  "hits": 0,
+                  "n": 0,
+                  "observed": null,
+                  "predicted": null
+                },
+                {
+                  "hits": 0,
+                  "n": 0,
+                  "observed": null,
+                  "predicted": null
+                },
+                {
+                  "hits": 0,
+                  "n": 0,
+                  "observed": null,
+                  "predicted": null
+                },
+                {
+                  "hits": 0,
+                  "n": 0,
+                  "observed": null,
+                  "predicted": null
+                },
+                {
+                  "hits": 0,
+                  "n": 0,
+                  "observed": null,
+                  "predicted": null
+                }
+              ],
+              "down": 0,
+              "fixed": 0.02693981903044646,
+              "own": 0.02693981903044657,
+              "up": 0
+            }
+          },
+          "n": 376,
+          "weeks": 7
+        }
+      },
+      "stability": {
+        "broad": {
+          "draws": 1209,
+          "fixtureSha256": "a3dc5c7e6387fa5b7781b1a05b078952784f3077ede6af56f3e63407b5d27b40",
+          "methods": {
+            "common": {
+              "bins": [
+                {
+                  "hits": 0,
+                  "n": 4,
+                  "observed": 0.0,
+                  "predicted": 0.09567530402120732
+                },
+                {
+                  "hits": 68,
+                  "n": 378,
+                  "observed": 0.17989417989417988,
+                  "predicted": 0.18529264384267283
+                },
+                {
+                  "hits": 976,
+                  "n": 3768,
+                  "observed": 0.25902335456475584,
+                  "predicted": 0.2614555256213534
+                },
+                {
+                  "hits": 158,
+                  "n": 562,
+                  "observed": 0.28113879003558717,
+                  "predicted": 0.33568265606045466
+                },
+                {
+                  "hits": 7,
+                  "n": 15,
+                  "observed": 0.4666666666666667,
+                  "predicted": 0.4355198650671053
+                },
+                {
+                  "hits": 0,
+                  "n": 0,
+                  "observed": null,
+                  "predicted": null
+                },
+                {
+                  "hits": 0,
+                  "n": 0,
+                  "observed": null,
+                  "predicted": null
+                },
+                {
+                  "hits": 0,
+                  "n": 0,
+                  "observed": null,
+                  "predicted": null
+                },
+                {
+                  "hits": 0,
+                  "n": 0,
+                  "observed": null,
+                  "predicted": null
+                },
+                {
+                  "hits": 0,
+                  "n": 0,
+                  "observed": null,
+                  "predicted": null
+                }
+              ],
+              "deltaFixed": -0.001985086122861192,
+              "deltaOwn": -0.002182759921885633,
+              "down": 0,
+              "fixed": 0.009035031914500984,
+              "interval95": [
+                -0.006821618698667809,
+                0.009299929515544047
+              ],
+              "own": 0.008837358115476543,
+              "regrouping": -0.000197673799024441,
+              "up": 373
+            },
+            "partial": {
+              "bins": [
+                {
+                  "hits": 0,
+                  "n": 4,
+                  "observed": 0.0,
+                  "predicted": 0.09603273181050696
+                },
+                {
+                  "hits": 68,
+                  "n": 378,
+                  "observed": 0.17989417989417988,
+                  "predicted": 0.18537600963305395
+                },
+                {
+                  "hits": 976,
+                  "n": 3768,
+                  "observed": 0.25902335456475584,
+                  "predicted": 0.2615990158592396
+                },
+                {
+                  "hits": 158,
+                  "n": 562,
+                  "observed": 0.28113879003558717,
+                  "predicted": 0.3354660707453321
+                },
+                {
+                  "hits": 7,
+                  "n": 15,
+                  "observed": 0.4666666666666667,
+                  "predicted": 0.4355198650671053
+                },
+                {
+                  "hits": 0,
+                  "n": 0,
+                  "observed": null,
+                  "predicted": null
+                },
+                {
+                  "hits": 0,
+                  "n": 0,
+                  "observed": null,
+                  "predicted": null
+                },
+                {
+                  "hits": 0,
+                  "n": 0,
+                  "observed": null,
+                  "predicted": null
+                },
+                {
+                  "hits": 0,
+                  "n": 0,
+                  "observed": null,
+                  "predicted": null
+                },
+                {
+                  "hits": 0,
+                  "n": 0,
+                  "observed": null,
+                  "predicted": null
+                }
+              ],
+              "deltaFixed": -0.0018894880164141876,
+              "deltaOwn": -0.0020871618154381932,
+              "down": 0,
+              "fixed": 0.009130630020947989,
+              "interval95": [
+                -0.00695220485161735,
+                0.00945707749182029
+              ],
+              "own": 0.008932956221923983,
+              "regrouping": -0.00019767379902400559,
+              "up": 380
+            },
+            "v1": {
+              "bins": [
+                {
+                  "hits": 0,
+                  "n": 4,
+                  "observed": 0.0,
+                  "predicted": 0.09154089222428893
+                },
+                {
+                  "hits": 68,
+                  "n": 378,
+                  "observed": 0.17989417989417988,
+                  "predicted": 0.17806490941945832
+                },
+                {
+                  "hits": 976,
+                  "n": 3768,
+                  "observed": 0.25902335456475584,
+                  "predicted": 0.2521812176385116
+                },
+                {
+                  "hits": 158,
+                  "n": 562,
+                  "observed": 0.28113879003558717,
+                  "predicted": 0.3249236864663357
+                },
+                {
+                  "hits": 7,
+                  "n": 15,
+                  "observed": 0.4666666666666667,
+                  "predicted": 0.42358757185999674
+                },
+                {
+                  "hits": 0,
+                  "n": 0,
+                  "observed": null,
+                  "predicted": null
+                },
+                {
+                  "hits": 0,
+                  "n": 0,
+                  "observed": null,
+                  "predicted": null
+                },
+                {
+                  "hits": 0,
+                  "n": 0,
+                  "observed": null,
+                  "predicted": null
+                },
+                {
+                  "hits": 0,
+                  "n": 0,
+                  "observed": null,
+                  "predicted": null
+                },
+                {
+                  "hits": 0,
+                  "n": 0,
+                  "observed": null,
+                  "predicted": null
+                }
+              ],
+              "down": 0,
+              "fixed": 0.01102011803736276,
+              "own": 0.011020118037362176,
+              "up": 0
+            }
+          },
+          "n": 4727,
+          "weeks": 24
+        },
+        "matched": {
+          "draws": 450,
+          "fixtureSha256": "555490176775837df4c959227176428bb3e53c9eca68930494cb60d4a5b30e47",
+          "methods": {
+            "common": {
+              "bins": [
+                {
+                  "hits": 0,
+                  "n": 2,
+                  "observed": 0.0,
+                  "predicted": 0.09919424841300097
+                },
+                {
+                  "hits": 37,
+                  "n": 195,
+                  "observed": 0.18974358974358974,
+                  "predicted": 0.1849215191542028
+                },
+                {
+                  "hits": 388,
+                  "n": 1475,
+                  "observed": 0.26305084745762713,
+                  "predicted": 0.25695755333183945
+                },
+                {
+                  "hits": 25,
+                  "n": 91,
+                  "observed": 0.27472527472527475,
+                  "predicted": 0.3247170388514933
+                },
+                {
+                  "hits": 0,
+                  "n": 0,
+                  "observed": null,
+                  "predicted": null
+                },
+                {
+                  "hits": 0,
+                  "n": 0,
+                  "observed": null,
+                  "predicted": null
+                },
+                {
+                  "hits": 0,
+                  "n": 0,
+                  "observed": null,
+                  "predicted": null
+                },
+                {
+                  "hits": 0,
+                  "n": 0,
+                  "observed": null,
+                  "predicted": null
+                },
+                {
+                  "hits": 0,
+                  "n": 0,
+                  "observed": null,
+                  "predicted": null
+                },
+                {
+                  "hits": 0,
+                  "n": 0,
+                  "observed": null,
+                  "predicted": null
+                }
+              ],
+              "deltaFixed": -0.00791858260391368,
+              "deltaOwn": -0.00559244018588371,
+              "down": 0,
+              "fixed": 0.008324192644798042,
+              "interval95": [
+                -0.009031491002383922,
+                0.007597395624473233
+              ],
+              "own": 0.010650335062828012,
+              "regrouping": 0.00232614241802997,
+              "up": 119
+            },
+            "league": {
+              "bins": [
+                {
+                  "hits": 0,
+                  "n": 2,
+                  "observed": 0.0,
+                  "predicted": 0.10200051024235307
+                },
+                {
+                  "hits": 37,
+                  "n": 195,
+                  "observed": 0.18974358974358974,
+                  "predicted": 0.1853952829220197
+                },
+                {
+                  "hits": 388,
+                  "n": 1475,
+                  "observed": 0.26305084745762713,
+                  "predicted": 0.2560987109551663
+                },
+                {
+                  "hits": 25,
+                  "n": 91,
+                  "observed": 0.27472527472527475,
+                  "predicted": 0.314647310210072
+                },
+                {
+                  "hits": 0,
+                  "n": 0,
+                  "observed": null,
+                  "predicted": null
+                },
+                {
+                  "hits": 0,
+                  "n": 0,
+                  "observed": null,
+                  "predicted": null
+                },
+                {
+                  "hits": 0,
+                  "n": 0,
+                  "observed": null,
+                  "predicted": null
+                },
+                {
+                  "hits": 0,
+                  "n": 0,
+                  "observed": null,
+                  "predicted": null
+                },
+                {
+                  "hits": 0,
+                  "n": 0,
+                  "observed": null,
+                  "predicted": null
+                },
+                {
+                  "hits": 0,
+                  "n": 0,
+                  "observed": null,
+                  "predicted": null
+                }
+              ],
+              "deltaFixed": -0.007769021748463882,
+              "deltaOwn": -0.010508039760517715,
+              "down": 25,
+              "fixed": 0.00847375350024784,
+              "interval95": [
+                -0.008202682507991266,
+                0.006674199464735835
+              ],
+              "own": 0.005734735488194006,
+              "regrouping": -0.002739018012053834,
+              "up": 119
+            },
+            "partial": {
+              "bins": [
+                {
+                  "hits": 0,
+                  "n": 2,
+                  "observed": 0.0,
+                  "predicted": 0.09990910399160026
+                },
+                {
+                  "hits": 37,
+                  "n": 195,
+                  "observed": 0.18974358974358974,
+                  "predicted": 0.18482118209454293
+                },
+                {
+                  "hits": 388,
+                  "n": 1475,
+                  "observed": 0.26305084745762713,
+                  "predicted": 0.25639155614758147
+                },
+                {
+                  "hits": 25,
+                  "n": 91,
+                  "observed": 0.27472527472527475,
+                  "predicted": 0.3213034090276677
+                },
+                {
+                  "hits": 0,
+                  "n": 0,
+                  "observed": null,
+                  "predicted": null
+                },
+                {
+                  "hits": 0,
+                  "n": 0,
+                  "observed": null,
+                  "predicted": null
+                },
+                {
+                  "hits": 0,
+                  "n": 0,
+                  "observed": null,
+                  "predicted": null
+                },
+                {
+                  "hits": 0,
+                  "n": 0,
+                  "observed": null,
+                  "predicted": null
+                },
+                {
+                  "hits": 0,
+                  "n": 0,
+                  "observed": null,
+                  "predicted": null
+                },
+                {
+                  "hits": 0,
+                  "n": 0,
+                  "observed": null,
+                  "predicted": null
+                }
+              ],
+              "deltaFixed": -0.007609336449288687,
+              "deltaOwn": -0.003718668584149062,
+              "down": 0,
+              "fixed": 0.008633438799423035,
+              "interval95": [
+                -0.00843030423638018,
+                0.007027817201931554
+              ],
+              "own": 0.01252410666456266,
+              "regrouping": 0.0038906678651396253,
+              "up": 99
+            },
+            "v1": {
+              "bins": [
+                {
+                  "hits": 0,
+                  "n": 2,
+                  "observed": 0.0,
+                  "predicted": 0.09492230644436278
+                },
+                {
+                  "hits": 37,
+                  "n": 195,
+                  "observed": 0.18974358974358974,
+                  "predicted": 0.1777042461785186
+                },
+                {
+                  "hits": 388,
+                  "n": 1475,
+                  "observed": 0.26305084745762713,
+                  "predicted": 0.24778783423740006
+                },
+                {
+                  "hits": 25,
+                  "n": 91,
+                  "observed": 0.27472527472527475,
+                  "predicted": 0.31412694126995866
+                },
+                {
+                  "hits": 0,
+                  "n": 0,
+                  "observed": null,
+                  "predicted": null
+                },
+                {
+                  "hits": 0,
+                  "n": 0,
+                  "observed": null,
+                  "predicted": null
+                },
+                {
+                  "hits": 0,
+                  "n": 0,
+                  "observed": null,
+                  "predicted": null
+                },
+                {
+                  "hits": 0,
+                  "n": 0,
+                  "observed": null,
+                  "predicted": null
+                },
+                {
+                  "hits": 0,
+                  "n": 0,
+                  "observed": null,
+                  "predicted": null
+                },
+                {
+                  "hits": 0,
+                  "n": 0,
+                  "observed": null,
+                  "predicted": null
+                }
+              ],
+              "down": 0,
+              "fixed": 0.01624277524871155,
+              "own": 0.016242775248711722,
+              "up": 0
+            }
+          },
+          "n": 1763,
+          "weeks": 21
+        }
+      }
+    },
+    "openligadb": {
+      "currentOnly": {
+        "broad": {
+          "draws": 62,
+          "fixtureSha256": "3402c84fd1564c58952232f49ca616aef1139f81c45e65b0d8ee7364162aa92c",
+          "methods": {
+            "common": {
+              "bins": [
+                {
+                  "hits": 0,
+                  "n": 0,
+                  "observed": null,
+                  "predicted": null
+                },
+                {
+                  "hits": 19,
+                  "n": 77,
+                  "observed": 0.24675324675324675,
+                  "predicted": 0.1810466874363591
+                },
+                {
+                  "hits": 43,
+                  "n": 219,
+                  "observed": 0.1963470319634703,
+                  "predicted": 0.23626334961180206
+                },
+                {
+                  "hits": 0,
+                  "n": 3,
+                  "observed": 0.0,
+                  "predicted": 0.3194403702360052
+                },
+                {
+                  "hits": 0,
+                  "n": 0,
+                  "observed": null,
+                  "predicted": null
+                },
+                {
+                  "hits": 0,
+                  "n": 0,
+                  "observed": null,
+                  "predicted": null
+                },
+                {
+                  "hits": 0,
+                  "n": 0,
+                  "observed": null,
+                  "predicted": null
+                },
+                {
+                  "hits": 0,
+                  "n": 0,
+                  "observed": null,
+                  "predicted": null
+                },
+                {
+                  "hits": 0,
+                  "n": 0,
+                  "observed": null,
+                  "predicted": null
+                },
+                {
+                  "hits": 0,
+                  "n": 0,
+                  "observed": null,
+                  "predicted": null
+                }
+              ],
+              "deltaFixed": 0.004136831147499159,
+              "deltaOwn": -0.020722976400615347,
+              "down": 0,
+              "fixed": 0.04936254094679935,
+              "interval95": [
+                -0.007263049229485208,
+                0.004724677453166735
+              ],
+              "own": 0.024502733398684844,
+              "regrouping": -0.024859807548114506,
+              "up": 21
+            },
+            "partial": {
+              "bins": [
+                {
+                  "hits": 0,
+                  "n": 0,
+                  "observed": null,
+                  "predicted": null
+                },
+                {
+                  "hits": 19,
+                  "n": 77,
+                  "observed": 0.24675324675324675,
+                  "predicted": 0.18274470055339795
+                },
+                {
+                  "hits": 43,
+                  "n": 219,
+                  "observed": 0.1963470319634703,
+                  "predicted": 0.23882584546644636
+                },
+                {
+                  "hits": 0,
+                  "n": 3,
+                  "observed": 0.0,
+                  "predicted": 0.32430920371423383
+                },
+                {
+                  "hits": 0,
+                  "n": 0,
+                  "observed": null,
+                  "predicted": null
+                },
+                {
+                  "hits": 0,
+                  "n": 0,
+                  "observed": null,
+                  "predicted": null
+                },
+                {
+                  "hits": 0,
+                  "n": 0,
+                  "observed": null,
+                  "predicted": null
+                },
+                {
+                  "hits": 0,
+                  "n": 0,
+                  "observed": null,
+                  "predicted": null
+                },
+                {
+                  "hits": 0,
+                  "n": 0,
+                  "observed": null,
+                  "predicted": null
+                },
+                {
+                  "hits": 0,
+                  "n": 0,
+                  "observed": null,
+                  "predicted": null
+                }
+              ],
+              "deltaFixed": 0.005625279584254517,
+              "deltaOwn": -0.022919319631923236,
+              "down": 0,
+              "fixed": 0.05085098938355471,
+              "interval95": [
+                -0.009839103582160794,
+                0.006558615483025733
+              ],
+              "own": 0.022306390167376955,
+              "regrouping": -0.028544599216177753,
+              "up": 23
+            },
+            "v1": {
+              "bins": [
+                {
+                  "hits": 0,
+                  "n": 0,
+                  "observed": null,
+                  "predicted": null
+                },
+                {
+                  "hits": 19,
+                  "n": 77,
+                  "observed": 0.24675324675324675,
+                  "predicted": 0.17470321218311724
+                },
+                {
+                  "hits": 43,
+                  "n": 219,
+                  "observed": 0.1963470319634703,
+                  "predicted": 0.22851359573840746
+                },
+                {
+                  "hits": 0,
+                  "n": 3,
+                  "observed": 0.0,
+                  "predicted": 0.31005236712651646
+                },
+                {
+                  "hits": 0,
+                  "n": 0,
+                  "observed": null,
+                  "predicted": null
+                },
+                {
+                  "hits": 0,
+                  "n": 0,
+                  "observed": null,
+                  "predicted": null
+                },
+                {
+                  "hits": 0,
+                  "n": 0,
+                  "observed": null,
+                  "predicted": null
+                },
+                {
+                  "hits": 0,
+                  "n": 0,
+                  "observed": null,
+                  "predicted": null
+                },
+                {
+                  "hits": 0,
+                  "n": 0,
+                  "observed": null,
+                  "predicted": null
+                },
+                {
+                  "hits": 0,
+                  "n": 0,
+                  "observed": null,
+                  "predicted": null
+                }
+              ],
+              "down": 0,
+              "fixed": 0.04522570979930009,
+              "own": 0.04522570979930019,
+              "up": 0
+            }
+          },
+          "n": 299,
+          "weeks": 9
+        },
+        "matched": {
+          "draws": 57,
+          "fixtureSha256": "1c702041a60ade939197b69e24f87c30b8ff33c0015fa3fbe5cc727da65a6cc0",
+          "methods": {
+            "common": {
+              "bins": [
+                {
+                  "hits": 0,
+                  "n": 0,
+                  "observed": null,
+                  "predicted": null
+                },
+                {
+                  "hits": 17,
+                  "n": 66,
+                  "observed": 0.25757575757575757,
+                  "predicted": 0.18097846265394954
+                },
+                {
+                  "hits": 40,
+                  "n": 194,
+                  "observed": 0.20618556701030927,
+                  "predicted": 0.2373015778440607
+                },
+                {
+                  "hits": 0,
+                  "n": 3,
+                  "observed": 0.0,
+                  "predicted": 0.3194403702360052
+                },
+                {
+                  "hits": 0,
+                  "n": 0,
+                  "observed": null,
+                  "predicted": null
+                },
+                {
+                  "hits": 0,
+                  "n": 0,
+                  "observed": null,
+                  "predicted": null
+                },
+                {
+                  "hits": 0,
+                  "n": 0,
+                  "observed": null,
+                  "predicted": null
+                },
+                {
+                  "hits": 0,
+                  "n": 0,
+                  "observed": null,
+                  "predicted": null
+                },
+                {
+                  "hits": 0,
+                  "n": 0,
+                  "observed": null,
+                  "predicted": null
+                },
+                {
+                  "hits": 0,
+                  "n": 0,
+                  "observed": null,
+                  "predicted": null
+                }
+              ],
+              "deltaFixed": 0.004249268910035381,
+              "deltaOwn": -0.013457305258864842,
+              "down": 0,
+              "fixed": 0.04581843603534261,
+              "interval95": [
+                -0.007315347613969554,
+                0.004936907752114986
+              ],
+              "own": 0.028111861866442385,
+              "regrouping": -0.017706574168900223,
+              "up": 18
+            },
+            "league": {
+              "bins": [
+                {
+                  "hits": 0,
+                  "n": 0,
+                  "observed": null,
+                  "predicted": null
+                },
+                {
+                  "hits": 17,
+                  "n": 66,
+                  "observed": 0.25757575757575757,
+                  "predicted": 0.1949419103594523
+                },
+                {
+                  "hits": 40,
+                  "n": 194,
+                  "observed": 0.20618556701030927,
+                  "predicted": 0.25532846431999534
+                },
+                {
+                  "hits": 0,
+                  "n": 3,
+                  "observed": 0.0,
+                  "predicted": 0.3446427105836844
+                },
+                {
+                  "hits": 0,
+                  "n": 0,
+                  "observed": null,
+                  "predicted": null
+                },
+                {
+                  "hits": 0,
+                  "n": 0,
+                  "observed": null,
+                  "predicted": null
+                },
+                {
+                  "hits": 0,
+                  "n": 0,
+                  "observed": null,
+                  "predicted": null
+                },
+                {
+                  "hits": 0,
+                  "n": 0,
+                  "observed": null,
+                  "predicted": null
+                },
+                {
+                  "hits": 0,
+                  "n": 0,
+                  "observed": null,
+                  "predicted": null
+                },
+                {
+                  "hits": 0,
+                  "n": 0,
+                  "observed": null,
+                  "predicted": null
+                }
+              ],
+              "deltaFixed": 0.014330012061408694,
+              "deltaOwn": -0.0018011728031650936,
+              "down": 0,
+              "fixed": 0.05589917918671592,
+              "interval95": [
+                -0.02423490658295819,
+                0.017125477653520616
+              ],
+              "own": 0.03976799432214213,
+              "regrouping": -0.016131184864573787,
+              "up": 44
+            },
+            "partial": {
+              "bins": [
+                {
+                  "hits": 0,
+                  "n": 0,
+                  "observed": null,
+                  "predicted": null
+                },
+                {
+                  "hits": 17,
+                  "n": 66,
+                  "observed": 0.25757575757575757,
+                  "predicted": 0.18360795382784337
+                },
+                {
+                  "hits": 40,
+                  "n": 194,
+                  "observed": 0.20618556701030927,
+                  "predicted": 0.2407909489613791
+                },
+                {
+                  "hits": 0,
+                  "n": 3,
+                  "observed": 0.0,
+                  "predicted": 0.32430920371423383
+                },
+                {
+                  "hits": 0,
+                  "n": 0,
+                  "observed": null,
+                  "predicted": null
+                },
+                {
+                  "hits": 0,
+                  "n": 0,
+                  "observed": null,
+                  "predicted": null
+                },
+                {
+                  "hits": 0,
+                  "n": 0,
+                  "observed": null,
+                  "predicted": null
+                },
+                {
+                  "hits": 0,
+                  "n": 0,
+                  "observed": null,
+                  "predicted": null
+                },
+                {
+                  "hits": 0,
+                  "n": 0,
+                  "observed": null,
+                  "predicted": null
+                },
+                {
+                  "hits": 0,
+                  "n": 0,
+                  "observed": null,
+                  "predicted": null
+                }
+              ],
+              "deltaFixed": 0.006218843357630441,
+              "deltaOwn": -0.014088579637666639,
+              "down": 0,
+              "fixed": 0.04778801048293767,
+              "interval95": [
+                -0.01057680943672662,
+                0.00729553162410674
+              ],
+              "own": 0.02748058748764059,
+              "regrouping": -0.02030742299529708,
+              "up": 21
+            },
+            "v1": {
+              "bins": [
+                {
+                  "hits": 0,
+                  "n": 0,
+                  "observed": null,
+                  "predicted": null
+                },
+                {
+                  "hits": 17,
+                  "n": 66,
+                  "observed": 0.25757575757575757,
+                  "predicted": 0.17463742814537395
+                },
+                {
+                  "hits": 40,
+                  "n": 194,
+                  "observed": 0.20618556701030927,
+                  "predicted": 0.22952888716582953
+                },
+                {
+                  "hits": 0,
+                  "n": 3,
+                  "observed": 0.0,
+                  "predicted": 0.31005236712651646
+                },
+                {
+                  "hits": 0,
+                  "n": 0,
+                  "observed": null,
+                  "predicted": null
+                },
+                {
+                  "hits": 0,
+                  "n": 0,
+                  "observed": null,
+                  "predicted": null
+                },
+                {
+                  "hits": 0,
+                  "n": 0,
+                  "observed": null,
+                  "predicted": null
+                },
+                {
+                  "hits": 0,
+                  "n": 0,
+                  "observed": null,
+                  "predicted": null
+                },
+                {
+                  "hits": 0,
+                  "n": 0,
+                  "observed": null,
+                  "predicted": null
+                },
+                {
+                  "hits": 0,
+                  "n": 0,
+                  "observed": null,
+                  "predicted": null
+                }
+              ],
+              "down": 0,
+              "fixed": 0.04156916712530714,
+              "own": 0.04156916712530723,
+              "up": 0
+            }
+          },
+          "n": 263,
+          "weeks": 8
+        }
+      },
+      "priorOnCommon": {
+        "broad": {
+          "draws": 62,
+          "fixtureSha256": "3402c84fd1564c58952232f49ca616aef1139f81c45e65b0d8ee7364162aa92c",
+          "methods": {
+            "common": {
+              "bins": [
+                {
+                  "hits": 0,
+                  "n": 0,
+                  "observed": null,
+                  "predicted": null
+                },
+                {
+                  "hits": 15,
+                  "n": 69,
+                  "observed": 0.21739130434782608,
+                  "predicted": 0.1811483533783293
+                },
+                {
+                  "hits": 47,
+                  "n": 228,
+                  "observed": 0.20614035087719298,
+                  "predicted": 0.2362442737046132
+                },
+                {
+                  "hits": 0,
+                  "n": 2,
+                  "observed": 0.0,
+                  "predicted": 0.3236849939032483
+                },
+                {
+                  "hits": 0,
+                  "n": 0,
+                  "observed": null,
+                  "predicted": null
+                },
+                {
+                  "hits": 0,
+                  "n": 0,
+                  "observed": null,
+                  "predicted": null
+                },
+                {
+                  "hits": 0,
+                  "n": 0,
+                  "observed": null,
+                  "predicted": null
+                },
+                {
+                  "hits": 0,
+                  "n": 0,
+                  "observed": null,
+                  "predicted": null
+                },
+                {
+                  "hits": 0,
+                  "n": 0,
+                  "observed": null,
+                  "predicted": null
+                },
+                {
+                  "hits": 0,
+                  "n": 0,
+                  "observed": null,
+                  "predicted": null
+                }
+              ],
+              "deltaFixed": 0.004507430807248417,
+              "deltaOwn": -0.007183230721613008,
+              "down": 0,
+              "fixed": 0.03348437461322283,
+              "interval95": [
+                -0.007433510671028387,
+                0.007452555755183893
+              ],
+              "own": 0.021793713084361406,
+              "regrouping": -0.011690661528861425,
+              "up": 17
+            },
+            "partial": {
+              "bins": [
+                {
+                  "hits": 0,
+                  "n": 0,
+                  "observed": null,
+                  "predicted": null
+                },
+                {
+                  "hits": 15,
+                  "n": 69,
+                  "observed": 0.21739130434782608,
+                  "predicted": 0.1827891444321199
+                },
+                {
+                  "hits": 47,
+                  "n": 228,
+                  "observed": 0.20614035087719298,
+                  "predicted": 0.2388290584358973
+                },
+                {
+                  "hits": 0,
+                  "n": 2,
+                  "observed": 0.0,
+                  "predicted": 0.32810530532860505
+                },
+                {
+                  "hits": 0,
+                  "n": 0,
+                  "observed": null,
+                  "predicted": null
+                },
+                {
+                  "hits": 0,
+                  "n": 0,
+                  "observed": null,
+                  "predicted": null
+                },
+                {
+                  "hits": 0,
+                  "n": 0,
+                  "observed": null,
+                  "predicted": null
+                },
+                {
+                  "hits": 0,
+                  "n": 0,
+                  "observed": null,
+                  "predicted": null
+                },
+                {
+                  "hits": 0,
+                  "n": 0,
+                  "observed": null,
+                  "predicted": null
+                },
+                {
+                  "hits": 0,
+                  "n": 0,
+                  "observed": null,
+                  "predicted": null
+                }
+              ],
+              "deltaFixed": 0.006129360435582553,
+              "deltaOwn": -0.003959464967539315,
+              "down": 0,
+              "fixed": 0.03510630424155697,
+              "interval95": [
+                -0.01014396992828808,
+                0.009733401406084363
+              ],
+              "own": 0.0250174788384351,
+              "regrouping": -0.010088825403121868,
+              "up": 18
+            },
+            "v1": {
+              "bins": [
+                {
+                  "hits": 0,
+                  "n": 0,
+                  "observed": null,
+                  "predicted": null
+                },
+                {
+                  "hits": 15,
+                  "n": 69,
+                  "observed": 0.21739130434782608,
+                  "predicted": 0.17479770646557644
+                },
+                {
+                  "hits": 47,
+                  "n": 228,
+                  "observed": 0.20614035087719298,
+                  "predicted": 0.22849426148538188
+                },
+                {
+                  "hits": 0,
+                  "n": 2,
+                  "observed": 0.0,
+                  "predicted": 0.31422816272202914
+                },
+                {
+                  "hits": 0,
+                  "n": 0,
+                  "observed": null,
+                  "predicted": null
+                },
+                {
+                  "hits": 0,
+                  "n": 0,
+                  "observed": null,
+                  "predicted": null
+                },
+                {
+                  "hits": 0,
+                  "n": 0,
+                  "observed": null,
+                  "predicted": null
+                },
+                {
+                  "hits": 0,
+                  "n": 0,
+                  "observed": null,
+                  "predicted": null
+                },
+                {
+                  "hits": 0,
+                  "n": 0,
+                  "observed": null,
+                  "predicted": null
+                },
+                {
+                  "hits": 0,
+                  "n": 0,
+                  "observed": null,
+                  "predicted": null
+                }
+              ],
+              "down": 0,
+              "fixed": 0.028976943805974407,
+              "own": 0.028976943805974414,
+              "up": 0
+            }
+          },
+          "n": 299,
+          "weeks": 9
+        },
+        "matched": {
+          "draws": 57,
+          "fixtureSha256": "1c702041a60ade939197b69e24f87c30b8ff33c0015fa3fbe5cc727da65a6cc0",
+          "methods": {
+            "common": {
+              "bins": [
+                {
+                  "hits": 0,
+                  "n": 0,
+                  "observed": null,
+                  "predicted": null
+                },
+                {
+                  "hits": 14,
+                  "n": 59,
+                  "observed": 0.23728813559322035,
+                  "predicted": 0.18148276695251128
+                },
+                {
+                  "hits": 43,
+                  "n": 202,
+                  "observed": 0.21287128712871287,
+                  "predicted": 0.2374162966029623
+                },
+                {
+                  "hits": 0,
+                  "n": 2,
+                  "observed": 0.0,
+                  "predicted": 0.3236849939032483
+                },
+                {
+                  "hits": 0,
+                  "n": 0,
+                  "observed": null,
+                  "predicted": null
+                },
+                {
+                  "hits": 0,
+                  "n": 0,
+                  "observed": null,
+                  "predicted": null
+                },
+                {
+                  "hits": 0,
+                  "n": 0,
+                  "observed": null,
+                  "predicted": null
+                },
+                {
+                  "hits": 0,
+                  "n": 0,
+                  "observed": null,
+                  "predicted": null
+                },
+                {
+                  "hits": 0,
+                  "n": 0,
+                  "observed": null,
+                  "predicted": null
+                },
+                {
+                  "hits": 0,
+                  "n": 0,
+                  "observed": null,
+                  "predicted": null
+                }
+              ],
+              "deltaFixed": 0.004617907670244954,
+              "deltaOwn": -0.004154123430372907,
+              "down": 0,
+              "fixed": 0.03383261844641352,
+              "interval95": [
+                -0.007504069346694356,
+                0.007479790989228367
+              ],
+              "own": 0.025060587345795658,
+              "regrouping": -0.00877203110061786,
+              "up": 15
+            },
+            "league": {
+              "bins": [
+                {
+                  "hits": 0,
+                  "n": 0,
+                  "observed": null,
+                  "predicted": null
+                },
+                {
+                  "hits": 14,
+                  "n": 59,
+                  "observed": 0.23728813559322035,
+                  "predicted": 0.19508320026418255
+                },
+                {
+                  "hits": 43,
+                  "n": 202,
+                  "observed": 0.21287128712871287,
+                  "predicted": 0.2555980054224168
+                },
+                {
+                  "hits": 0,
+                  "n": 2,
+                  "observed": 0.0,
+                  "predicted": 0.34628359354415683
+                },
+                {
+                  "hits": 0,
+                  "n": 0,
+                  "observed": null,
+                  "predicted": null
+                },
+                {
+                  "hits": 0,
+                  "n": 0,
+                  "observed": null,
+                  "predicted": null
+                },
+                {
+                  "hits": 0,
+                  "n": 0,
+                  "observed": null,
+                  "predicted": null
+                },
+                {
+                  "hits": 0,
+                  "n": 0,
+                  "observed": null,
+                  "predicted": null
+                },
+                {
+                  "hits": 0,
+                  "n": 0,
+                  "observed": null,
+                  "predicted": null
+                },
+                {
+                  "hits": 0,
+                  "n": 0,
+                  "observed": null,
+                  "predicted": null
+                }
+              ],
+              "deltaFixed": 0.015703370846758102,
+              "deltaOwn": -0.003232683787563022,
+              "down": 0,
+              "fixed": 0.04491808162292667,
+              "interval95": [
+                -0.024886617395608664,
+                0.024273900718569493
+              ],
+              "own": 0.025982026988605543,
+              "regrouping": -0.018936054634321124,
+              "up": 37
+            },
+            "partial": {
+              "bins": [
+                {
+                  "hits": 0,
+                  "n": 0,
+                  "observed": null,
+                  "predicted": null
+                },
+                {
+                  "hits": 14,
+                  "n": 59,
+                  "observed": 0.23728813559322035,
+                  "predicted": 0.18405500592056673
+                },
+                {
+                  "hits": 43,
+                  "n": 202,
+                  "observed": 0.21287128712871287,
+                  "predicted": 0.24092772045502706
+                },
+                {
+                  "hits": 0,
+                  "n": 2,
+                  "observed": 0.0,
+                  "predicted": 0.32810530532860505
+                },
+                {
+                  "hits": 0,
+                  "n": 0,
+                  "observed": null,
+                  "predicted": null
+                },
+                {
+                  "hits": 0,
+                  "n": 0,
+                  "observed": null,
+                  "predicted": null
+                },
+                {
+                  "hits": 0,
+                  "n": 0,
+                  "observed": null,
+                  "predicted": null
+                },
+                {
+                  "hits": 0,
+                  "n": 0,
+                  "observed": null,
+                  "predicted": null
+                },
+                {
+                  "hits": 0,
+                  "n": 0,
+                  "observed": null,
+                  "predicted": null
+                },
+                {
+                  "hits": 0,
+                  "n": 0,
+                  "observed": null,
+                  "predicted": null
+                }
+              ],
+              "deltaFixed": 0.00677146714496922,
+              "deltaOwn": 0.0013787769870588946,
+              "down": 0,
+              "fixed": 0.035986177921137785,
+              "interval95": [
+                -0.0109066922794834,
+                0.010706139634697473
+              ],
+              "own": 0.03059348776322746,
+              "regrouping": -0.005392690157910326,
+              "up": 17
+            },
+            "v1": {
+              "bins": [
+                {
+                  "hits": 0,
+                  "n": 0,
+                  "observed": null,
+                  "predicted": null
+                },
+                {
+                  "hits": 14,
+                  "n": 59,
+                  "observed": 0.23728813559322035,
+                  "predicted": 0.17512333923623535
+                },
+                {
+                  "hits": 43,
+                  "n": 202,
+                  "observed": 0.21287128712871287,
+                  "predicted": 0.22964004764171367
+                },
+                {
+                  "hits": 0,
+                  "n": 2,
+                  "observed": 0.0,
+                  "predicted": 0.31422816272202914
+                },
+                {
+                  "hits": 0,
+                  "n": 0,
+                  "observed": null,
+                  "predicted": null
+                },
+                {
+                  "hits": 0,
+                  "n": 0,
+                  "observed": null,
+                  "predicted": null
+                },
+                {
+                  "hits": 0,
+                  "n": 0,
+                  "observed": null,
+                  "predicted": null
+                },
+                {
+                  "hits": 0,
+                  "n": 0,
+                  "observed": null,
+                  "predicted": null
+                },
+                {
+                  "hits": 0,
+                  "n": 0,
+                  "observed": null,
+                  "predicted": null
+                },
+                {
+                  "hits": 0,
+                  "n": 0,
+                  "observed": null,
+                  "predicted": null
+                }
+              ],
+              "down": 0,
+              "fixed": 0.02921471077616857,
+              "own": 0.029214710776168565,
+              "up": 0
+            }
+          },
+          "n": 263,
+          "weeks": 8
+        }
+      },
+      "withPrior": {
+        "broad": {
+          "draws": 68,
+          "fixtureSha256": "dde5e1c7bd9d79b7254ed359b7ef880af9795cffdcc4695bc9e743a0e1bbdc60",
+          "methods": {
+            "common": {
+              "bins": [
+                {
+                  "hits": 0,
+                  "n": 0,
+                  "observed": null,
+                  "predicted": null
+                },
+                {
+                  "hits": 15,
+                  "n": 69,
+                  "observed": 0.21739130434782608,
+                  "predicted": 0.1811483533783293
+                },
+                {
+                  "hits": 53,
+                  "n": 253,
+                  "observed": 0.20948616600790515,
+                  "predicted": 0.23641352501695487
+                },
+                {
+                  "hits": 0,
+                  "n": 2,
+                  "observed": 0.0,
+                  "predicted": 0.3236849939032483
+                },
+                {
+                  "hits": 0,
+                  "n": 0,
+                  "observed": null,
+                  "predicted": null
+                },
+                {
+                  "hits": 0,
+                  "n": 0,
+                  "observed": null,
+                  "predicted": null
+                },
+                {
+                  "hits": 0,
+                  "n": 0,
+                  "observed": null,
+                  "predicted": null
+                },
+                {
+                  "hits": 0,
+                  "n": 0,
+                  "observed": null,
+                  "predicted": null
+                },
+                {
+                  "hits": 0,
+                  "n": 0,
+                  "observed": null,
+                  "predicted": null
+                },
+                {
+                  "hits": 0,
+                  "n": 0,
+                  "observed": null,
+                  "predicted": null
+                }
+              ],
+              "deltaFixed": 0.004761661630423485,
+              "deltaOwn": -0.006026942681704832,
+              "down": 0,
+              "fixed": 0.030743072327133955,
+              "interval95": [
+                -0.007462866682886334,
+                0.007466885218887066
+              ],
+              "own": 0.01995446801500564,
+              "regrouping": -0.010788604312128316,
+              "up": 17
+            },
+            "partial": {
+              "bins": [
+                {
+                  "hits": 0,
+                  "n": 0,
+                  "observed": null,
+                  "predicted": null
+                },
+                {
+                  "hits": 15,
+                  "n": 69,
+                  "observed": 0.21739130434782608,
+                  "predicted": 0.1827891444321199
+                },
+                {
+                  "hits": 53,
+                  "n": 253,
+                  "observed": 0.20948616600790515,
+                  "predicted": 0.238848235203791
+                },
+                {
+                  "hits": 0,
+                  "n": 2,
+                  "observed": 0.0,
+                  "predicted": 0.32810530532860505
+                },
+                {
+                  "hits": 0,
+                  "n": 0,
+                  "observed": null,
+                  "predicted": null
+                },
+                {
+                  "hits": 0,
+                  "n": 0,
+                  "observed": null,
+                  "predicted": null
+                },
+                {
+                  "hits": 0,
+                  "n": 0,
+                  "observed": null,
+                  "predicted": null
+                },
+                {
+                  "hits": 0,
+                  "n": 0,
+                  "observed": null,
+                  "predicted": null
+                },
+                {
+                  "hits": 0,
+                  "n": 0,
+                  "observed": null,
+                  "predicted": null
+                },
+                {
+                  "hits": 0,
+                  "n": 0,
+                  "observed": null,
+                  "predicted": null
+                }
+              ],
+              "deltaFixed": 0.0063406977952650476,
+              "deltaOwn": -0.0029696688576159383,
+              "down": 0,
+              "fixed": 0.03232210849197552,
+              "interval95": [
+                -0.010005382458455012,
+                0.009624930972064346
+              ],
+              "own": 0.023011741839094532,
+              "regrouping": -0.009310366652880986,
+              "up": 18
+            },
+            "v1": {
+              "bins": [
+                {
+                  "hits": 0,
+                  "n": 0,
+                  "observed": null,
+                  "predicted": null
+                },
+                {
+                  "hits": 15,
+                  "n": 69,
+                  "observed": 0.21739130434782608,
+                  "predicted": 0.17479770646557644
+                },
+                {
+                  "hits": 53,
+                  "n": 253,
+                  "observed": 0.20948616600790515,
+                  "predicted": 0.22865834974867552
+                },
+                {
+                  "hits": 0,
+                  "n": 2,
+                  "observed": 0.0,
+                  "predicted": 0.31422816272202914
+                },
+                {
+                  "hits": 0,
+                  "n": 0,
+                  "observed": null,
+                  "predicted": null
+                },
+                {
+                  "hits": 0,
+                  "n": 0,
+                  "observed": null,
+                  "predicted": null
+                },
+                {
+                  "hits": 0,
+                  "n": 0,
+                  "observed": null,
+                  "predicted": null
+                },
+                {
+                  "hits": 0,
+                  "n": 0,
+                  "observed": null,
+                  "predicted": null
+                },
+                {
+                  "hits": 0,
+                  "n": 0,
+                  "observed": null,
+                  "predicted": null
+                },
+                {
+                  "hits": 0,
+                  "n": 0,
+                  "observed": null,
+                  "predicted": null
+                }
+              ],
+              "down": 0,
+              "fixed": 0.025981410696710464,
+              "own": 0.02598141069671047,
+              "up": 0
+            }
+          },
+          "n": 324,
+          "weeks": 9
+        },
+        "matched": {
+          "draws": 63,
+          "fixtureSha256": "6607a8ec7e77c12c41ce6b72308c134c224e17f38638eaada661d997cb90708a",
+          "methods": {
+            "common": {
+              "bins": [
+                {
+                  "hits": 0,
+                  "n": 0,
+                  "observed": null,
+                  "predicted": null
+                },
+                {
+                  "hits": 14,
+                  "n": 59,
+                  "observed": 0.23728813559322035,
+                  "predicted": 0.18148276695251128
+                },
+                {
+                  "hits": 49,
+                  "n": 227,
+                  "observed": 0.21585903083700442,
+                  "predicted": 0.23747585611645886
+                },
+                {
+                  "hits": 0,
+                  "n": 2,
+                  "observed": 0.0,
+                  "predicted": 0.3236849939032483
+                },
+                {
+                  "hits": 0,
+                  "n": 0,
+                  "observed": null,
+                  "predicted": null
+                },
+                {
+                  "hits": 0,
+                  "n": 0,
+                  "observed": null,
+                  "predicted": null
+                },
+                {
+                  "hits": 0,
+                  "n": 0,
+                  "observed": null,
+                  "predicted": null
+                },
+                {
+                  "hits": 0,
+                  "n": 0,
+                  "observed": null,
+                  "predicted": null
+                },
+                {
+                  "hits": 0,
+                  "n": 0,
+                  "observed": null,
+                  "predicted": null
+                },
+                {
+                  "hits": 0,
+                  "n": 0,
+                  "observed": null,
+                  "predicted": null
+                }
+              ],
+              "deltaFixed": 0.004894327340848461,
+              "deltaOwn": -0.003116242726729692,
+              "down": 0,
+              "fixed": 0.030718423875154624,
+              "interval95": [
+                -0.007530447175300206,
+                0.0074948838034212895
+              ],
+              "own": 0.02270785380757647,
+              "regrouping": -0.008010570067578153,
+              "up": 15
+            },
+            "league": {
+              "bins": [
+                {
+                  "hits": 0,
+                  "n": 0,
+                  "observed": null,
+                  "predicted": null
+                },
+                {
+                  "hits": 14,
+                  "n": 59,
+                  "observed": 0.23728813559322035,
+                  "predicted": 0.19508320026418255
+                },
+                {
+                  "hits": 49,
+                  "n": 227,
+                  "observed": 0.21585903083700442,
+                  "predicted": 0.2542793630360212
+                },
+                {
+                  "hits": 0,
+                  "n": 2,
+                  "observed": 0.0,
+                  "predicted": 0.34628359354415683
+                },
+                {
+                  "hits": 0,
+                  "n": 0,
+                  "observed": null,
+                  "predicted": null
+                },
+                {
+                  "hits": 0,
+                  "n": 0,
+                  "observed": null,
+                  "predicted": null
+                },
+                {
+                  "hits": 0,
+                  "n": 0,
+                  "observed": null,
+                  "predicted": null
+                },
+                {
+                  "hits": 0,
+                  "n": 0,
+                  "observed": null,
+                  "predicted": null
+                },
+                {
+                  "hits": 0,
+                  "n": 0,
+                  "observed": null,
+                  "predicted": null
+                },
+                {
+                  "hits": 0,
+                  "n": 0,
+                  "observed": null,
+                  "predicted": null
+                }
+              ],
+              "deltaFixed": 0.015509492981938013,
+              "deltaOwn": -0.0017828069098204669,
+              "down": 0,
+              "fixed": 0.041333589516244176,
+              "interval95": [
+                -0.023696249177484655,
+                0.023703647075834798
+              ],
+              "own": 0.024041289624485696,
+              "regrouping": -0.01729229989175848,
+              "up": 37
+            },
+            "partial": {
+              "bins": [
+                {
+                  "hits": 0,
+                  "n": 0,
+                  "observed": null,
+                  "predicted": null
+                },
+                {
+                  "hits": 14,
+                  "n": 59,
+                  "observed": 0.23728813559322035,
+                  "predicted": 0.18405500592056673
+                },
+                {
+                  "hits": 49,
+                  "n": 227,
+                  "observed": 0.21585903083700442,
+                  "predicted": 0.2407179635025991
+                },
+                {
+                  "hits": 0,
+                  "n": 2,
+                  "observed": 0.0,
+                  "predicted": 0.32810530532860505
+                },
+                {
+                  "hits": 0,
+                  "n": 0,
+                  "observed": null,
+                  "predicted": null
+                },
+                {
+                  "hits": 0,
+                  "n": 0,
+                  "observed": null,
+                  "predicted": null
+                },
+                {
+                  "hits": 0,
+                  "n": 0,
+                  "observed": null,
+                  "predicted": null
+                },
+                {
+                  "hits": 0,
+                  "n": 0,
+                  "observed": null,
+                  "predicted": null
+                },
+                {
+                  "hits": 0,
+                  "n": 0,
+                  "observed": null,
+                  "predicted": null
+                },
+                {
+                  "hits": 0,
+                  "n": 0,
+                  "observed": null,
+                  "predicted": null
+                }
+              ],
+              "deltaFixed": 0.00695348324497776,
+              "deltaOwn": 0.002028908552163821,
+              "down": 0,
+              "fixed": 0.03277757977928392,
+              "interval95": [
+                -0.010701028395095463,
+                0.010616349591348592
+              ],
+              "own": 0.027853005086469984,
+              "regrouping": -0.004924574692813939,
+              "up": 17
+            },
+            "v1": {
+              "bins": [
+                {
+                  "hits": 0,
+                  "n": 0,
+                  "observed": null,
+                  "predicted": null
+                },
+                {
+                  "hits": 14,
+                  "n": 59,
+                  "observed": 0.23728813559322035,
+                  "predicted": 0.17512333923623535
+                },
+                {
+                  "hits": 49,
+                  "n": 227,
+                  "observed": 0.21585903083700442,
+                  "predicted": 0.22969674225274891
+                },
+                {
+                  "hits": 0,
+                  "n": 2,
+                  "observed": 0.0,
+                  "predicted": 0.31422816272202914
+                },
+                {
+                  "hits": 0,
+                  "n": 0,
+                  "observed": null,
+                  "predicted": null
+                },
+                {
+                  "hits": 0,
+                  "n": 0,
+                  "observed": null,
+                  "predicted": null
+                },
+                {
+                  "hits": 0,
+                  "n": 0,
+                  "observed": null,
+                  "predicted": null
+                },
+                {
+                  "hits": 0,
+                  "n": 0,
+                  "observed": null,
+                  "predicted": null
+                },
+                {
+                  "hits": 0,
+                  "n": 0,
+                  "observed": null,
+                  "predicted": null
+                },
+                {
+                  "hits": 0,
+                  "n": 0,
+                  "observed": null,
+                  "predicted": null
+                }
+              ],
+              "down": 0,
+              "fixed": 0.02582409653430617,
+              "own": 0.025824096534306163,
+              "up": 0
+            }
+          },
+          "n": 288,
+          "weeks": 8
+        }
+      }
+    }
+  }
+}

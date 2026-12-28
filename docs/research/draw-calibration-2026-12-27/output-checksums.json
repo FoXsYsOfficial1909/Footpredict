@@ -1,0 +1,15 @@
+{
+  "bin-check.json": "462116738cc2ec5e7bab4be77a82d14d2d9b0974bdd3e52c3aab371da91684da",
+  "charts.json.gz": "33ebbebfeadb7e8f24d54e12c654804aa0c0180470b9b3440795a198a8e14281",
+  "comparison.md": "e8cd09e5631f89053e1bcb86b8345c0f07adb8a52a2c8fdf67875afe3e0c6136",
+  "coverage.csv": "707ec606f47ac1a0288724476ea69bb1f69f9d28442d304eb4d89a811d4e882b",
+  "fixed-bins.csv": "896584895980a08cf5bed26231b054685e2a1b23b3aff23619110d939b2b3b42",
+  "grouping.md": "c520050cb3e2be7ab179d0015ba13297a5703fb364f5f2df24fc438e87ef548b",
+  "late-coverage.csv": "15c37e7bb577647cc528db84be36e477d40131d1c4e1ac123be15966ecc9ff95",
+  "leagues.csv": "eee79c2195821f21c0ebf4079e61ba33c1da5d59a7aa8fd17d32ae9581684dd6",
+  "openfootball.json.gz": "b5af51b65856d0125ea7ffe0d2df4536005914d206154fb20c676ef729e16e9f",
+  "openligadb.json.gz": "6d3c86aaa39f8da4df6c557e43b69f26b3e8c5270181ae83da525baa42702fa6",
+  "reliability.csv": "ff24ba8522bf61f8192e022c1ca698ab8a6957aac31810fa3c8f8a914564b92b",
+  "summary.csv": "adf1754c56614580a26979f301c4978bfeb9a401e97f5b37b4ec18071bac4539",
+  "summary.json": "3f6e663c1442ee73df1b101062ee308fb0af9a33c379be93cab92743d405cb42"
+}

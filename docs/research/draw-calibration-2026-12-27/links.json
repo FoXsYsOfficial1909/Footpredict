@@ -1,0 +1,140 @@
+{
+  "previous": {
+    "germany1": {
+      "6": "Bayer Leverkusen",
+      "7": "Dortmund",
+      "9": null,
+      "16": "Stuttgart",
+      "31": null,
+      "40": "Bayern Munich",
+      "65": "FC Koln",
+      "80": "Union Berlin",
+      "81": "Mainz",
+      "87": "B. Monchengladbach",
+      "91": "Eintracht Frankfurt",
+      "95": "Augsburg",
+      "100": "Hamburger SV",
+      "112": "Freiburg",
+      "134": "Werder Bremen",
+      "175": "Hoffenheim",
+      "198": null,
+      "1635": "RB Leipzig"
+    },
+    "germany2": {
+      "36": null,
+      "54": "Hertha Berlin",
+      "55": "Hannover",
+      "74": "Braunschweig",
+      "76": "Kaiserslautern",
+      "78": "Magdeburg",
+      "79": "Nurnberg",
+      "83": "Arminia Bielefeld",
+      "93": null,
+      "98": null,
+      "104": "Holstein Kiel",
+      "105": "Karlsruher SC",
+      "115": "Greuther Furth",
+      "118": "Darmstadt",
+      "129": "Bochum",
+      "131": null,
+      "177": "SG Dynamo Dresden",
+      "199": null
+    },
+    "germany3": {
+      "23": "Alemannia Aachen",
+      "102": "Hansa Rostock",
+      "107": "Duisburg",
+      "109": "RW Essen",
+      "114": "Verl",
+      "126": "TSV Havelse",
+      "171": "Ingolstadt",
+      "174": "Wehen",
+      "181": "Regensburg",
+      "184": "Stuttgart II",
+      "185": null,
+      "188": null,
+      "398": null,
+      "417": "Saarbrucken",
+      "529": null,
+      "553": "Mannheim",
+      "599": null,
+      "1718": null,
+      "2199": "Viktoria Koln",
+      "2396": "Hoffenheim II"
+    },
+    "germany-north": {
+      "135": "Werder Bremen II",
+      "180": "Emden",
+      "532": "VfB Lubeck",
+      "600": "VfB Oldenburg",
+      "1761": "Hamburger SV II",
+      "1765": "St. Pauli II",
+      "1766": "Hannover II",
+      "2393": "SC Weiche-08",
+      "2727": "Bremer",
+      "4341": "Drochtersen/Assel",
+      "4342": "Norderstedt",
+      "4762": "Jeddeloh",
+      "5024": null,
+      "5213": null,
+      "6326": "Phonix Lubeck",
+      "8802": "Schoningen",
+      "8803": null,
+      "8804": "Hannoverscher SC"
+    },
+    "wgermany1": {
+      "6062": "Freiburg W",
+      "6063": "Bayern Munich W",
+      "6064": "Hoffenheim W",
+      "6066": "1.FC Nurnberg W",
+      "6067": "Werder Bremen W",
+      "6068": "Koln W",
+      "6069": "RB Leipzig W",
+      "6070": "Wolfsburg W",
+      "6071": "Bayer Leverkusen W",
+      "6073": "Eintracht Frankfurt W",
+      "6324": "Hamburger SV W",
+      "6447": "Union Berlin W",
+      "6976": null,
+      "6978": null
+    },
+    "holland1": {
+      "355": "AZ Alkmaar",
+      "377": "Feyenoord",
+      "1135": "Ajax",
+      "1279": null,
+      "1769": "Excelsior",
+      "8979": null,
+      "8980": "Sittard",
+      "8981": "G.A. Eagles",
+      "8983": "Groningen",
+      "8984": "Heerenveen",
+      "8985": "Nijmegen",
+      "8986": "Zwolle",
+      "8987": "PSV",
+      "8988": "Sparta Rotterdam",
+      "8989": "Telstar",
+      "8990": "Twente",
+      "8991": "Utrecht",
+      "8992": null
+    }
+  },
+  "otherArchive": {
+    "de.1": {
+      "league": "germany1",
+      "extra": {
+        "FC Schalke 04": 9,
+        "SC Paderborn 07": 31,
+        "SV 07 Elversberg": 198
+      }
+    },
+    "nl.1": {
+      "league": "holland1",
+      "extra": {
+        "ADO Den Haag": 8979,
+        "SC Cambuur-Leeuwarden": 1279,
+        "Willem II Tilburg": 8992
+      }
+    }
+  }
+}

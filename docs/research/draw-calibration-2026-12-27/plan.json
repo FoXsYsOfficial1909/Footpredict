@@ -1,0 +1,115 @@
+{
+  "protocol": "draw-intercept-1",
+  "baseCommit": "7b770b27b200de61edbd5e6795df3b5ed2c2c3c5",
+  "priorPlanSha256": "7dc96791a116721b556ab9b55d7b285d2199656d12059f15fb2d4f4083bc0b5b",
+  "conflictsSha256": "e9485485ddd2869eda27bd8a767ff2d1d70a9b3aaf1727fce97f3b9c5e9169ca",
+  "modelVersion": "poisson-1.0.0",
+  "automaticPromotion": false,
+  "primary": "partial",
+  "control": "v1",
+  "descriptive": [
+    "common",
+    "league"
+  ],
+  "trainingBefore": "2024-06-28",
+  "tuning": [
+    "2024-07-01",
+    "2024-12-29"
+  ],
+  "refitBefore": "2024-12-29",
+  "periods": {
+    "stability": [
+      "2025-01-01",
+      "2025-07-01"
+    ],
+    "oldHoldout": [
+      "2025-07-01",
+      "2026-08-01"
+    ],
+    "oldTail": [
+      "2026-08-01",
+      "2026-09-21"
+    ]
+  },
+  "laterSearch": [
+    "2026-09-25",
+    "2026-12-27"
+  ],
+  "prospective": [
+    "2027-01-01",
+    "2028-01-01"
+  ],
+  "fit": {
+    "bound": 0.5,
+    "commonPrecision": 1,
+    "leaguePrecision": 1,
+    "partialPrecisions": [
+      20,
+      80,
+      320
+    ],
+    "tuningMetric": "binaryLogLoss",
+    "tieWithin": 0.00001,
+    "fallbackPrecision": 320,
+    "global": {
+      "n": 1000,
+      "leagues": 8,
+      "draws": 150,
+      "nonDraws": 150
+    },
+    "partial": {
+      "n": 100,
+      "days": 20,
+      "weeks": 8,
+      "draws": 15,
+      "nonDraws": 15
+    },
+    "league": {
+      "n": 250,
+      "days": 30,
+      "weeks": 8,
+      "draws": 30,
+      "nonDraws": 30
+    },
+    "tuning": {
+      "n": 500,
+      "weeks": 8,
+      "leagues": 5
+    }
+  },
+  "bins": 10,
+  "probabilityFloor": 1e-12,
+  "bootstrap": {
+    "block": "monday-week",
+    "samples": 2000,
+    "seed": 20261227,
+    "minWeeks": 8
+  },
+  "losses": [
+    "drawBrier",
+    "drawLogLoss",
+    "brier",
+    "logLoss"
+  ],
+  "reliability": [
+    "drawECE",
+    "ece",
+    "absDrawBias"
+  ],
+  "minimum": {
+    "league": {
+      "n": 100,
+      "days": 20,
+      "weeks": 8,
+      "draws": 15,
+      "nonDraws": 15
+    },
+    "confirmation": {
+      "n": 2000,
+      "weeks": 20,
+      "draws": 350,
+      "supportedLeagues": 10
+    },
+    "agreementShare": 0.6
+  }
+}
