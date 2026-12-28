@@ -8,6 +8,7 @@ from research.draw_calibration import PLAN, REPORT
 from research.draw_calibration.archive import end_score
 from research.draw_calibration.linkage import projected, duplicates, disagreements, upper_time
 from research.draw_calibration.later import verify
+from research.draw_calibration.overlap import BOUNDS, OBSERVED, REVIEW, check_window, target
 
 
 def row(identity, day, home, away, score, round_id=1):
@@ -50,8 +51,8 @@ class LateSources(TestCase):
         self.assertEqual(upper_time('2026-09-30T12:45:00'),datetime(2026,10,1,2,45,tzinfo=timezone.utc))
         self.assertEqual(upper_time('2026-09-30T12:45:00+02:00'),datetime(2026,9,30,10,45,tzinfo=timezone.utc))
         earlier = row(11,'2026-09-10',1,2,[0,0])
-        game = row(12,'2026-10-01',3,4,[1,2],2)
-        earlier['updated'] = '2026-09-30T14:00:00.001Z'
+        game = row(12,'2026-11-01',3,4,[1,2],2)
+        earlier['updated'] = '2026-10-31T14:00:00.001Z'
         group = dict(current=[earlier,game],prior=[])
         response = dict(id=12,inputIds=[],delayed=1,reason='league_under_15')
         _, stats = verify(group,[response],False)
@@ -61,6 +62,19 @@ class LateSources(TestCase):
         with self.assertRaisesRegex(ValueError,'Mismatched late Worker history'):
             verify(group,[{**response,'inputIds':[12]}],False)
 
+    def test_project_log_embargo_is_uniform_half_open_and_cannot_move_a_reviewed_game(self):
+        check_window(REVIEW)
+        for changes in [dict(gapCalendarDays=3),dict(independentConfirmation=True),
+                        dict(bounds=PLAN['laterSearch']),dict(postHoc=False)]:
+            with self.assertRaisesRegex(ValueError,'Unregistered'):
+                check_window({**REVIEW,**changes})
+        for day, eligible in [('2026-10-26',False),('2026-10-27',True),
+                              ('2026-12-26',True),('2026-12-27',False)]:
+            self.assertEqual(target(dict(id=42,date=day)),eligible)
+        for key in OBSERVED['openLigaDBIds']:
+            with self.assertRaisesRegex(ValueError,'Previously reviewed'):
+                target(dict(id=key,date=BOUNDS[0]))
+
     def test_real_fixture_and_week_counts_are_not_a_claim_of_independence(self):
         results = json.loads(gzip.decompress((REPORT/'openligadb.json.gz').read_bytes()))
         data = projected()
@@ -69,19 +83,27 @@ class LateSources(TestCase):
         self.assertEqual({data[i]['league'] for i in repeated},{'germany-north'})
         self.assertEqual(len(data),867)
         self.assertGreater(PLAN['laterSearch'][0],PLAN['periods']['oldTail'][1])
-        population = Counter(r['league'] for i,r in enumerate(data) if i not in repeated and
-                             PLAN['laterSearch'][0]<=r['date']<PLAN['laterSearch'][1])
+        population = Counter(r['league'] for i,r in enumerate(data) if i not in repeated and target(r))
+        self.assertEqual(sum(population.values()),336)
+        self.assertEqual(sum(r['reviewed'] for r in results['overlap'].values()),11)
+        self.assertEqual(sum(r['excluded'] for r in results['overlap'].values()),182)
+        self.assertTrue(results['previouslyReviewed'])
+        self.assertFalse(results['independentConfirmation'])
         phases = results['periods']
         self.assertEqual({k:g['results'] for k,g in phases['withPrior']['byLeague'].items()},population)
-        for key,n in [('withPrior',494),('currentOnly',436),('priorOnCommon',436)]:
+        for key,n,count,draws in [('withPrior',324,288,68),('currentOnly',299,263,62),
+                                  ('priorOnCommon',299,263,62)]:
             total=phases[key]['total']['broad']
+            self.assertEqual(phases[key]['bounds'],BOUNDS)
             self.assertEqual(total['n'],n)
-            self.assertEqual(total['weeks'],14)
+            self.assertEqual(total['draws'],draws)
+            self.assertEqual(total['weeks'],9)
+            self.assertEqual(phases[key]['total']['matched']['n'],count)
             self.assertFalse(phases[key]['screen']['passed'])
             self.assertFalse(phases[key]['screen']['checks']['independent'])
         for kind in ('broad','matched'):
             a,b = (phases[key]['total'][kind] for key in ('currentOnly','priorOnCommon'))
             self.assertEqual(a['fixtureSha256'],b['fixtureSha256'])
             self.assertEqual(a['draws'],b['draws'])
-        self.assertEqual(sum(m['withPrior']['priorOnlyForecasts'] for m in results['coverage'].values()),48)
+        self.assertEqual(sum(m['withPrior']['priorOnlyForecasts'] for m in results['coverage'].values()),24)
         self.assertEqual(sum(m['sourceCheck']['pairs'] for m in results['coverage'].values()),99)

@@ -10,16 +10,17 @@ import numpy as np
 from research.league_audit import ROOT
 from research.league_audit.crosscheck import OUTCOMES, distribution, require, same
 from research.league_audit.replay import write_gzip
-from . import PLAN, PLAN_SHA, between, digest
+from . import PLAN_SHA, digest
 from .historical import FROZEN, frozen
 from .linkage import linked, INPUTS_SHA, LINKS_SHA
 from .metrics import evaluate
+from .overlap import BOUNDS, OVERLAP_SHA, audit_overlap, target
 
 
 def replay(groups):
     batch = {k:{name:g[name] for name in ('current','prior')} for k,g in groups.items()}
     answer = subprocess.run(['node','scripts/replay_draw_late.mjs'],cwd=ROOT,check=True,
-        input=json.dumps(dict(groups=batch,bounds=PLAN['laterSearch'])).encode(), stdout=subprocess.PIPE)
+        input=json.dumps(dict(groups=batch,bounds=BOUNDS)).encode(), stdout=subprocess.PIPE)
     return json.loads(answer.stdout)
 
 
@@ -47,7 +48,7 @@ def expected(target, history):
 
 
 def verify(group, projections, use_prior):
-    candidates = [r for r in group['current'] if between(r,PLAN['laterSearch'])]
+    candidates = [r for r in group['current'] if target(r)]
     history = (group['prior'] if use_prior else [])+group['current']
     output, population = [], []
     stats = dict(targets=len(candidates), noCurrentHistory=0, delayedTargets=0, delayedUses=0,
@@ -87,6 +88,7 @@ def verify(group, projections, use_prior):
 
 def run(charts, openfootball, output):
     groups = linked(charts,openfootball)
+    overlap = audit_overlap(groups)
     answer = replay(groups)
     if groups.keys()!=answer.keys():
         raise ValueError('Changed competition set')
@@ -97,8 +99,10 @@ def run(charts, openfootball, output):
         subset = {}
         for code,group in groups.items():
             subset[code], coverage[code][variant] = verify(group,answer[code][variant],variant=='withPrior')
+            require(digest(sorted(r['id'] for r in subset[code]))==overlap[code]['targetSha256'],
+                    'Unexpected evaluation target')
         available[variant] = subset
-        variants[variant] = evaluate(subset, parameters, PLAN['laterSearch'])
+        variants[variant] = evaluate(subset, parameters, BOUNDS)
         total = variants[variant]['total']
         print(variant,'targets',total['results'],'v1',total['broad']['n'],
               'matched',total['matched']['n'],'draws',total['broad']['draws'],flush=True)
@@ -112,13 +116,15 @@ def run(charts, openfootball, output):
             if 'v1' in current:
                 require(current['actual']==prior.get('actual'),'Inconsistent common target')
                 same_targets[code].append(prior)
-    matched = variants['priorOnCommon'] = evaluate(same_targets, parameters, PLAN['laterSearch'])
+    matched = variants['priorOnCommon'] = evaluate(same_targets, parameters, BOUNDS)
     for population in ('broad','matched'):
         require(matched['total'][population]['fixtureSha256']==
                 variants['currentOnly']['total'][population]['fixtureSha256'],'Unmatched history comparison')
     fields = dict(planSha256=PLAN_SHA, modelSha256=FROZEN['charts'], inputsSha256=INPUTS_SHA,
                   linksSha256=LINKS_SHA, source='openligadb', periods=variants, coverage=coverage,
-                  retrospective=True, outsidePreviousEvaluation=True, postHoc=['priorOnCommon'],
+                  overlapSha256=OVERLAP_SHA, overlap=overlap, outsideKnownProjectTargets=True,
+                  retrospective=True, previouslyReviewed=True, independentConfirmation=False,
+                  postHoc=['project-overlap-1','priorOnCommon'],
                   automaticPromotion=False)
     output.mkdir(parents=True,exist_ok=True)
     print(write_gzip(output/'openligadb.json.gz',fields))
