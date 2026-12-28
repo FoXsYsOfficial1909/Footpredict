@@ -1,0 +1,81 @@
+{
+  "checks": [
+    {
+      "calendarSha256": "ecb5145336f69d23b72a6349f5dbbc2dfb644c55dca148a513a183ecd868221f",
+      "datedTargets": 200,
+      "historyByRecord": {
+        "other_calendar": 1,
+        "outside_server_window": 6,
+        "schema_and_replay_ok": 5
+      },
+      "issues": {},
+      "league": "PL",
+      "mode": "read-only-format-check",
+      "observedAt": "2026-12-27T04:50:55.268000Z",
+      "registrations": 0,
+      "rows": 380,
+      "season": 2026,
+      "timeSource": "metadata",
+      "unique": 380
+    },
+    {
+      "calendarSha256": "388cac8e345cb6806a3139b7faf644491945b610c85a3547e159e46ccb828b70",
+      "datedTargets": 162,
+      "historyByRecord": {},
+      "issues": {},
+      "league": "bl2",
+      "mode": "read-only-format-check",
+      "observedAt": "2026-12-27T22:52:13Z",
+      "registrations": 0,
+      "rows": 306,
+      "season": 2026,
+      "timeSource": "metadata",
+      "unique": 306
+    },
+    {
+      "calendarSha256": "8f451416f010b137a30f3acc2d5d548b56cd2b9ce1296a50ea8ed7c7c713f813",
+      "datedTargets": 200,
+      "historyByRecord": {},
+      "issues": {},
+      "league": "bl3",
+      "mode": "read-only-format-check",
+      "observedAt": "2026-12-27T22:52:21Z",
+      "registrations": 0,
+      "rows": 380,
+      "season": 2026,
+      "timeSource": "metadata",
+      "unique": 380
+    },
+    {
+      "calendarSha256": "c1d62348469c9a8f254b5359ea94d807d12a9d72e24380c718443baaf62dc26d",
+      "datedTargets": 91,
+      "historyByRecord": {},
+      "issues": {},
+      "league": "ffb1",
+      "mode": "read-only-format-check",
+      "observedAt": "2026-12-27T22:52:40Z",
+      "registrations": 0,
+      "rows": 182,
+      "season": 2026,
+      "timeSource": "metadata",
+      "unique": 182
+    },
+    {
+      "calendarSha256": "3936dac06f780084746a1e86024bc5c1a4f4872e5ff92f15dd748053b4e985f0",
+      "datedTargets": 117,
+      "historyByRecord": {},
+      "issues": {
+        "repeated_leg": 6
+      },
+      "league": "rln",
+      "mode": "read-only-format-check",
+      "observedAt": "2026-12-27T22:52:45Z",
+      "registrations": 0,
+      "rows": 306,
+      "season": 2026,
+      "timeSource": "metadata",
+      "unique": 306
+    }
+  ],
+  "historySha256": "7b74a1fe86b21bdfe4a6c85f3b53f375eb22c6ce6297a5ac52c3c806bc55fd9c"
+}

@@ -1,0 +1,76 @@
+{
+  "protocol": "draw-forward-2027-v1",
+  "baseCommit": "9f350eab0faf4b705bdefbc5c6e0d228f33d1364",
+  "drawPlanSha256": "442bce100106221a140e84dc850f4528cbbf25300de963392775a664c87c56ac",
+  "chartsModelSha256": "c64d66ec6e77a57d1d18f4f838306e32ac886943a6c3a2d8dd873e0ecbd387b0",
+  "workerSha256": "8fdc6f373a23c6006f406e3ac87ec0c11d073c7c873ad95bdf353bf7c613f59f",
+  "scoringSha256": "1cdf06baa7b8ce27f8441f348cb019850349c32485f25b38c8cd5c447e4a5431",
+  "adjustmentSha256": "90a12b8f58edbfefdb4d5f6e57524b45f52de2d4e757e7247abd17755b2c925c",
+  "model": "poisson-1.0.0",
+  "market": "1X2_REGULATION",
+  "order": [
+    "home",
+    "draw",
+    "away"
+  ],
+  "control": "v1",
+  "primary": "partial",
+  "descriptive": [
+    "common",
+    "league"
+  ],
+  "automaticPromotion": false,
+  "window": [
+    "2027-01-01",
+    "2028-01-01"
+  ],
+  "closeAt": "2028-02-01T00:00:00Z",
+  "minLeadHours": 24,
+  "maxLeadHours": 168,
+  "minResultHours": 4,
+  "maxCalendarAgeHours": 24,
+  "maxInputAgeHours": 24,
+  "serverLeagues": {
+    "BSA": "brazil1",
+    "ELC": "cha",
+    "PL": "premier",
+    "FL1": "france1",
+    "BL1": "germany1",
+    "SA": "italy1",
+    "DED": "holland1",
+    "PPL": "portugal1",
+    "PD": "spain1"
+  },
+  "openLeagues": {
+    "bl2": "germany2",
+    "bl3": "germany3",
+    "ffb1": "wgermany1",
+    "rln": "germany-north"
+  },
+  "calendarYearLeagues": [
+    "BSA"
+  ],
+  "seasonStarts": [
+    2026,
+    2027
+  ],
+  "minPerLeague": {
+    "n": 100,
+    "days": 20,
+    "weeks": 8,
+    "draws": 15,
+    "nonDraws": 15
+  },
+  "minConfirmation": {
+    "n": 2000,
+    "weeks": 20,
+    "draws": 350,
+    "supportedLeagues": 10
+  },
+  "agreementShare": 0.6,
+  "numericScreen": "inherited-from-draw-intercept-1",
+  "coveragePolicy": "union-observed-calendar-by-provider-fixture",
+  "minimumCompleteSeasonCalendars": 25,
+  "outcomeReview": "sticky",
+  "independentAuditRequired": true
+}

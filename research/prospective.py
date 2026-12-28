@@ -44,6 +44,11 @@ def canonical_packet(packet):
             ('cached', 'storedOnly', 'stale', 'refreshStatus', 'refreshReason')}
 
 
+def primary_window(kickoff, now, *, maximum=None):
+    lead = kickoff - now
+    return lead >= timedelta(hours=24) and (maximum is None or lead <= maximum)
+
+
 def run(root):
     root = Path(root)
     directory = root / 'data' / 'prospective'
@@ -71,10 +76,13 @@ def run(root):
     if index['plan_sha256'] != plan['sha256']:
         raise RuntimeError('Cohort identity changed')
     pending = [game for game in plan['fixtures'] if str(game['id']) not in index['primary']]
-    result = {'checked_at': now.isoformat(), 'cohort_size': len(plan['fixtures']), 'primary_predictions': len(index['primary'])}
+    missed = [game['id'] for game in pending if not primary_window(instant(game['kickoff']), now)]
+    result = {'checked_at': now.isoformat(), 'cohort_size': len(plan['fixtures']),
+              'primary_predictions': len(index['primary']), 'missed_fixture_ids': missed}
     if pending:
-        game = pending[0]
-        if instant(game['kickoff']) - now < timedelta(hours=24):
+        # Keep all missed IDs in the denominator without starving later games.
+        game = next((g for g in pending if g['id'] not in missed), pending[0])
+        if game['id'] in missed:
             result.update(status='missed_primary_cutoff', fixture_id=game['id'])
         else:
             try:
@@ -90,9 +98,12 @@ def run(root):
                     packet = json.loads(body)
                 packet = canonical_packet(packet)
                 row = feature_row(packet)
-                if row['fixture_id'] != game['id'] or row['home'] != game['home'] or row['away'] != game['away']:
+                if (row['fixture_id'] != game['id'] or row['home'] != game['home'] or row['away'] != game['away']
+                        or instant(row['kickoff']) != instant(game['kickoff'])):
                     raise ValueError('Fixture identity differs from the registered cohort')
-                if row['features']['horizon_hours'] < 24:
+                received = datetime.now(timezone.utc)
+                if (row['features']['horizon_hours'] < 24 or instant(row['collected_at']) > received or
+                        not primary_window(instant(game['kickoff']), received)):
                     raise ValueError('Primary snapshot is less than 24 hours before kickoff')
                 sha = row['snapshot_sha256']
                 immutable_json(directory / 'snapshots' / (sha + '.json'), packet)
