@@ -8,6 +8,7 @@ import re
 from research.draw_calibration import PLAN as DESIGN, PLAN_SHA, ROOT, digest, verified
 from research.draw_calibration.historical import frozen, FROZEN
 from research.draw_calibration.models import adjust, shifts
+from research.league_audit import PLAN as SCORER
 from research.league_audit.sources import CHARTS, LIVE
 from research.prospective import primary_window
 
@@ -47,6 +48,9 @@ def bindings():
           len(set(DIVISIONS.values()))==len(DIVISIONS) and
           sum(len(seasons(c)) for c in DIVISIONS)==PLAN['minimumCompleteSeasonCalendars'],
           'wrong_league_map')
+    check(DESIGN['bins']==SCORER['bins'] and DESIGN['probabilityFloor']==SCORER['probabilityFloor']
+          and DESIGN['bootstrap']==dict(SCORER['bootstrap'],minWeeks=SCORER['minWeeksForInterval']),
+          'wrong_score_or_bootstrap_settings')
     for name,field in [('worker/index.mjs','workerSha256'),('research/draw_calibration/models.py','adjustmentSha256'),
                        ('research/draw_calibration/metrics.py','scoringSha256')]:
         verified(ROOT/name,PLAN[field])

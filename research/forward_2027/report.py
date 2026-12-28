@@ -111,6 +111,12 @@ def check_scores(cohort,rows):
             drawLogLoss=-fsum(log(max(floor,q[1] if y==1 else 1-q[1])) for q,y in zip(p,outcomes)))
         check(all(isclose(stats[k],v/len(rows),rel_tol=0,abs_tol=1e-11) for k,v in losses.items()),
               'stored_vector_score_mismatch')
+        for j,name in enumerate(PLAN['order']):
+            bins = DESIGN['bins']
+            assigned = Counter((min(bins-1,int(q[j]*bins)),y==j) for q,y in zip(p,outcomes))
+            for i,stats_bin in enumerate(stats['calibration'][name]['bins']):
+                check((stats_bin['hits'],stats_bin['n']-stats_bin['hits'])==
+                      (assigned[i,True],assigned[i,False]),'stored_reliability_mismatch')
 
 
 def scores(groups):
