@@ -1,15 +1,27 @@
 """Fictional fixtures, temporary stores and a test-only clock. No HTTP or D1."""
 from base64 import b64encode
+from contextlib import redirect_stderr, redirect_stdout
 from copy import deepcopy
 from datetime import timedelta
+from io import StringIO
 import json
+import math
+from pathlib import Path
+import subprocess
+import sys
+from tempfile import TemporaryDirectory
 import unittest
+from unittest.mock import patch
 
 from research.hundred import reproduce
-from research.forward_2027 import (DIVISIONS, FD, PARAMS, PLAN, check, digest, in_window, seasons,
+from research.forward_2027 import (DIVISIONS, FD, OL, PARAMS, PLAN, ROOT, checksum, digest, in_window, seasons,
                                    strict_load, target, timestamp, utc, vectors)
+from research.forward_2027 import journal
+from research.forward_2027.__main__ import main
 from research.forward_2027.forecasts import history_check, history_pages, open_records, server_record
+from research.forward_2027.report import report
 from research.forward_2027.sources import calendar, verification
+from research.forward_2027.study import failure
 
 AT = timestamp('2027-01-02T15:00:00Z')
 HOUR = timedelta(hours=1)
@@ -166,3 +178,222 @@ class InputTests(unittest.TestCase):
         self.assertTrue(games[2]['issues'])
         result = open_records(games[-1:],games,'bl2',2026,AT,AT,{103})[500]
         self.assertEqual(result,dict(reason='insufficient_history'))
+
+
+class OfflineStore(unittest.TestCase):
+    def setUp(self):
+        directory = TemporaryDirectory()
+        self.addCleanup(directory.cleanup)
+        self.root = Path(directory.name)
+        self.store = self.root/'ledger'
+        clock = patch.object(journal,'clock',return_value=AT)
+        self.clock = clock.start()
+        self.addCleanup(clock.stop)
+        self.genesis = journal.initialize(self.store).head
+        self.originals = {}
+
+    def save(self,data):
+        sha = checksum(data)
+        path = self.root/(sha+'.json')
+        path.write_bytes(data)
+        self.originals[sha] = path
+        return str(path)
+
+    def add(self,at=AT,games=None,pages=None,code='PL',year=2026,observed=None,raw=None,expect=None):
+        self.clock.return_value = at
+        if raw is None:
+            raw = season(inputs()+([fd()] if games is None else games),code,year)
+        pages = history() if pages is None else pages
+        for body in [raw,*pages]:
+            self.save(body)
+        return journal.access(self.store,expect_head=expect,
+            change=lambda s,t:s.prepare(code,year,observed or at,raw,pages,t))
+
+    def read(self):
+        return journal.access(self.store,archive=self.originals)
+
+    def cli(self,*args,ok=True):
+        out,err = StringIO(),StringIO()
+        with redirect_stdout(out),redirect_stderr(err):
+            result = main(list(args))
+        self.assertEqual(result,0 if ok else 2,err.getvalue())
+        return json.loads((out if ok else err).getvalue())
+
+
+class JournalTests(OfflineStore):
+    def test_every_import_counts_but_one_match_has_exactly_one_forecast(self):
+        first = self.add(expect=self.genesis)
+        before = deepcopy(first.get('PL',500).prediction)
+        self.assertEqual(before['registeredAt'],utc(AT))
+        self.assertEqual(before['receipt'],first.head)
+        self.assertEqual(before['provider'],FD)
+        self.assertEqual(before['fixtureId'],500)
+        self.assertEqual(before['savedAt'],utc(AT))
+        self.add(AT+HOUR)
+        self.add(KICK+2*HOUR,[fd(score=(1,1))])
+        interim = report(self.read())
+        self.assertEqual(interim['coverage']['reasons'],{'too_early_to_verify':1})
+        self.assertEqual(interim['paired']['total']['broad']['models'],{})
+        self.add(KICK+4*HOUR,[fd(score=(1,1))])
+        after = self.read()
+        self.assertEqual(after.get('PL',500).prediction,before)
+        self.assertEqual(after.seq,4)
+        self.assertEqual(after.get('PL',500).result,[1,1])
+        self.assertEqual(report(after)['coverage']['observed'],1)
+        self.assertTrue(after.replayed)
+
+    def test_wrong_time_fails_before_commit(self):
+        with self.assertRaisesRegex(ValueError,'future_calendar'):
+            self.add(observed=AT+HOUR)
+        one = self.add()
+        with self.assertRaisesRegex(ValueError,'calendar_time_reversed'):
+            self.add(AT+HOUR,observed=AT-HOUR)
+        with self.assertRaisesRegex(ValueError,'clock_reversed'):
+            self.add(AT-HOUR)
+        self.clock.return_value = AT
+        self.assertEqual(self.read().head,one.head)
+        with self.assertRaisesRegex(ValueError,'study_closed'):
+            self.add(journal.CLOSE)
+        self.assertEqual(report(self.read())['phase'],'closed')
+        self.assertEqual(self.read().seq,1)
+
+    def test_post_write_time_controls_admission(self):
+        self.clock.side_effect = [KICK-24*HOUR,KICK-24*HOUR+timedelta(microseconds=1)]
+        # The server was ready 52h early. The local write missed by 1 microsecond.
+        self.add(KICK-24*HOUR)
+        self.clock.side_effect = None
+        self.clock.return_value = KICK
+        study = self.read()
+        self.assertIsNone(study.get('PL',500).prediction)
+        self.assertEqual(report(study)['coverage']['reasons'],{'missed_commit_cutoff':1})
+
+    def test_stale_receipt_cannot_establish_a_result_or_forecast(self):
+        stale = self.add(observed=AT-25*HOUR)
+        self.assertIsNone(stale.get('PL',500).prediction)
+        self.assertEqual(stale.get('PL',500).reason,'stale_calendar')
+        self.add()
+        self.add(KICK+31*HOUR,[fd(score=(1,0))],observed=KICK+6*HOUR)
+        self.assertIsNone(self.read().get('PL',500).result)
+        self.add(KICK+32*HOUR,[fd(score=(1,0))])
+        study = self.read()
+        self.assertEqual(study.get('PL',500).result,[1,0])
+        self.assertEqual(report(study)['calendars']['PL/2026']['stale'],2)
+
+    def test_late_delivery_never_backfills_even_with_valid_server_timestamp(self):
+        self.add(KICK+6*HOUR,[fd(score=(0,0))])
+        study = self.read()
+        self.assertIsNone(study.get('PL',500).prediction)
+        self.assertEqual(report(study)['coverage']['reasons'],{'missed_registration_window':1})
+
+    def test_seal_mismatch_and_external_truncation_anchor(self):
+        first = self.add()
+        with self.assertRaisesRegex(ValueError,'store_not_empty'):
+            journal.initialize(self.store)
+        with self.assertRaisesRegex(ValueError,'unexpected_head'):
+            self.add(AT+HOUR,expect=self.genesis)
+        self.assertEqual(self.read().seq,1)
+        receipt = self.store/'receipts/00000001.json'
+        original = json.loads(receipt.read_bytes())
+        receipt.chmod(0o600)
+        receipt.write_bytes(encode({**original,'head':'f'*64}))
+        with self.assertRaisesRegex(ValueError,'broken_receipt_chain'):
+            self.read()
+        receipt.unlink()
+        with self.assertRaisesRegex(ValueError,'unexpected_head'):
+            journal.access(self.store,expect_head=first.head)
+        self.assertEqual(self.read().orphan_count,1)
+
+    def test_modified_body_and_missing_original_are_rejected(self):
+        self.add()
+        with self.assertRaisesRegex(ValueError,'missing_original'):
+            journal.access(self.store,archive={})
+        receipt = json.loads((self.store/'receipts/00000001.json').read_bytes())
+        body = self.store/'bodies'/(receipt['entry']['bodySha256']+'.json')
+        event = json.loads(body.read_bytes())
+        event['evidence'][0]['prediction']['models']['partial'] = [.8,.1,.1]
+        body.chmod(0o600)
+        body.write_bytes(encode(event))
+        with self.assertRaisesRegex(ValueError,'body_mismatch'):
+            self.read()
+
+    def test_inconsistent_confirmations_are_sticky_even_for_two_draws(self):
+        self.add()
+        first = self.add(KICK+4*HOUR,[fd(score=(1,1))])
+        self.add(KICK+5*HOUR,[fd(score=(2,2))])
+        self.add(KICK+6*HOUR,[fd(score=(1,1))])
+        study = self.read()
+        self.assertEqual(study.get('PL',500).prediction,first.get('PL',500).prediction)
+        self.assertEqual(study.get('PL',500).review,{'conflicting_result'})
+        self.assertEqual(study.get('PL',500).result,[1,1])
+        self.assertEqual(report(study)['paired']['total']['broad']['n'],0)
+
+    def test_server_observation_is_a_veto_never_a_label(self):
+        self.add()
+        settled = history(status='settled',checkedAt=utc(KICK+4*HOUR),kickoffAt=utc(KICK),
+                          providerStatus='FINISHED',result=dict(home=3,away=0))
+        study = self.add(KICK+5*HOUR,pages=settled)
+        self.assertIsNone(study.get('PL',500).result)
+        self.add(KICK+6*HOUR,[fd(score=(2,0))])
+        self.assertIn('conflicting_result',self.read().get('PL',500).review)
+
+    def test_mutated_server_snapshot_after_kickoff_cannot_replace_first(self):
+        before = self.add()
+        changed = packet()
+        changed['probabilities'] = [.9,.05,.05]
+        self.add(KICK+4*HOUR,[fd(score=(1,0))],history(changed))
+        study = self.read()
+        self.assertEqual(study.get('PL',500).prediction,before.get('PL',500).prediction)
+        self.assertIn('conflicting_snapshot',study.get('PL',500).review)
+        self.assertEqual(report(study)['coverage']['states']['excluded'],1)
+
+    def test_server_history_conflict_is_checked_before_freeze(self):
+        games = inputs()
+        games[8]['score']['fullTime']['home'] += 1
+        initial = self.add(raw=season(games+[fd()]))
+        self.assertEqual(initial.get('PL',500).reason,'conflicting_server_input')
+        self.assertIsNone(initial.get('PL',500).prediction)
+        corrected = self.add(AT+HOUR)
+        self.assertIsNone(corrected.get('PL',500).prediction)
+        self.assertIn('conflicting_result',corrected.get('PL',108).review)
+
+    def test_missing_wrong_version_and_malformed_do_not_become_forecasts(self):
+        early = self.add(pages=[])
+        self.assertEqual(early.get('PL',500).reason,'history_unavailable')
+        self.assertEqual(self.add(pages=[page()]).get('PL',500).reason,'missing_server_prediction')
+        wrong = {**packet(),'modelVersion':'other'}
+        self.assertEqual(self.add(pages=history(wrong)).get('PL',500).reason,'wrong_model')
+        invalid = {**packet(),'inputs':[None]*20}
+        self.assertEqual(self.add(pages=history(invalid)).get('PL',500).reason,'invalid_server_record')
+        self.clock.return_value = KICK
+        summary = report(self.read())
+        self.assertEqual(summary['coverage']['states']['missed'],1)
+        self.assertEqual(summary['coverage']['registered'],0)
+
+    def test_calendar_union_keeps_missing_malformed_and_reappearing_fixture(self):
+        self.add(games=[fd(),{**fd(501),'utcDate':'bad'}])
+        missing = report(self.add(AT+HOUR,games=[]))
+        self.assertEqual(missing['coverage']['observed'],1)
+        self.assertEqual(missing['coverage']['undated'],1)
+        self.assertEqual(missing['coverage']['states']['missing'],1)
+        self.assertEqual(missing['calendars']['PL/2026']['currentlyMissing'],2)
+        self.add(KICK+4*HOUR,[fd(score=(2,0))])
+        self.assertEqual(report(self.read())['coverage']['states']['scored'],1)
+
+    def test_postponement_and_time_or_side_changes_never_reenter(self):
+        self.add()
+        self.add(AT+HOUR,[{**fd(),'status':'POSTPONED'}])
+        self.add(AT+2*HOUR,[fd(at=KICK+HOUR,away=4)])
+        self.add(KICK+6*HOUR,[fd(score=(1,2))])
+        study = self.read()
+        self.assertTrue({'postponed','changed_kickoff','changed_identity'}<=study.get('PL',500).review)
+        self.assertEqual(report(study)['coverage']['states']['excluded'],1)
+
+    def test_reissued_id_and_duplicate_calendar_quarantine_all_participants(self):
+        self.add()
+        self.add(AT+HOUR,[fd(501,at=KICK+48*HOUR)])
+        self.add(AT+2*HOUR,[fd(502,home=40,away=41),fd(502,home=40,away=41)])
+        study = self.read()
+        for i in (500,501):
+            self.assertIn('repeated_leg',study.get('PL',i).review)
+        self.assertIn('duplicate_fixture',study.get('PL',502).review)
+        self.assertEqual(report(study)['coverage']['states']['excluded'],3)

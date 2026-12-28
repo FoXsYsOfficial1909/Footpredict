@@ -131,13 +131,18 @@ def history_check(items,game,now):
     evidence = dict(serverSha256=digest(p))
     observation = v1[0].get('latest') or {}
     state = observation.get('status','pending')
-    if state=='pending':
-        return evidence
     if state in ('review_required','postponed','cancelled'):
         return dict(**evidence,review='server_'+state)
     try:
         start = timestamp(game['kickoff'])
-        if state=='live' and start<=now:
+        if 'kickoffAt' in observation:
+            check(timestamp(observation['kickoffAt'])==start,'changed_kickoff')
+        if 'checkedAt' in observation:
+            check(timestamp(observation['checkedAt'])<=now,'future_result')
+        if state=='pending' and observation.get('result') is None and (
+                'providerStatus' not in observation or observation['providerStatus'] in UPCOMING):
+            return evidence
+        if state=='live' and start<=timestamp(observation['checkedAt'])<=now and observation.get('result') is None:
             return evidence
         check(state=='settled' and observation['providerStatus']=='FINISHED' and
               timestamp(observation['kickoffAt'])==start and

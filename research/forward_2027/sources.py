@@ -56,7 +56,11 @@ def open_league(row, code, year, observed):
         check(result is not None,'unverified_regulation_score')
         check(changed>=timestamp(row['matchDateTimeUTC']),'invalid_update')
         return 'FINISHED',list(result),utc(changed)
-    check(not row.get('matchResults') and not row.get('goals'),'unfinished_with_events')
+    if row.get('matchResults') or row.get('goals'):
+        # Partial scores after kickoff are ordinary pending observations. They
+        # must never preferentially exclude games with goals from evaluation.
+        check(observed>=timestamp(row['matchDateTimeUTC']),'unfinished_with_events')
+        return 'IN_PLAY',None,utc(changed)
     return 'TIMED',None,utc(changed)
 
 
