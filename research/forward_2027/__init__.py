@@ -22,6 +22,7 @@ FD = 'football-data.org'
 OL = 'openligadb.de'
 PARAMS = dict(priorSeasonWeight=.35, halfLifeDays=120, regularizationGames=5, minLeagueGames=15,
               minTeamSideGames=2, finishSafetyHours=4, goalCap=5, poissonMax=20)
+MIN_LEAD = timedelta(hours=PLAN['minLeadHours'])
 MAX_LEAD = timedelta(hours=PLAN['maxLeadHours'])
 DAY = timedelta(hours=PLAN['maxCalendarAgeHours'])
 FINISH = timedelta(hours=PLAN['minResultHours'])

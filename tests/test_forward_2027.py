@@ -1,5 +1,6 @@
 """Fictional fixtures, temporary stores and a test-only clock. No HTTP or D1."""
 from base64 import b64encode
+from concurrent.futures import ThreadPoolExecutor
 from contextlib import redirect_stderr, redirect_stdout
 from copy import deepcopy
 from datetime import timedelta
@@ -245,6 +246,51 @@ class OfflineStore(unittest.TestCase):
 
 
 class JournalTests(OfflineStore):
+    def test_concurrent_writers_serialize_and_external_head_guards_against_races(self):
+        raw,pages = season(inputs()+[fd()]),history()
+        def change(study,at):
+            return study.prepare('PL',2026,at,raw,pages,at)
+        def race(_):
+            try:
+                return journal.access(self.store,expect_head=self.genesis,change=change).seq
+            except ValueError as exc:
+                return str(exc)
+        with ThreadPoolExecutor(max_workers=2) as pool:
+            self.assertCountEqual(list(pool.map(race,range(2))),[1,'unexpected_head'])
+        self.assertEqual(journal.access(self.store).seq,1)
+        self.assertEqual(journal.access(self.store).orphan_count,0)
+
+    def test_interrupted_body_without_receipt_cannot_be_recovered_as_a_forecast(self):
+        publish = journal.publish
+        def interrupted(path,value):
+            if path.parent.name=='receipts':
+                raise OSError('interrupted')
+            publish(path,value)
+        with patch.object(journal,'publish',side_effect=interrupted),self.assertRaises(OSError):
+            self.add()
+        self.assertEqual(self.read().orphan_count,1)
+        self.assertEqual(self.read().seq,0)
+        late = self.add(KICK+5*HOUR,[fd(score=(1,1))])
+        r = report(late)
+        self.assertFalse(r['gates']['noOrphans'])
+        self.assertEqual(r['coverage']['registered'],0)
+        self.assertIsNone(self.read().get('PL',500).prediction)
+
+    def test_calendar_in_one_source_cannot_rescue_missing_forecast_in_another(self):
+        self.add(pages=[])
+        prior = [opened(g,i+1) for i,g in enumerate(inputs())]
+        self.add(code='bl2',pages=[],raw=encode(prior+[opened(fd())]))
+        self.add(KICK+6*HOUR,[fd(score=(1,1))])
+        self.add(KICK+6*HOUR,code='bl2',pages=[],raw=encode(prior+[opened(fd(score=(1,0)))]))
+        r = report(self.read())
+        c = r['coverage']
+        self.assertEqual((c['verifiedOutcomes'],c['unforecastedOutcomes'],c['unforecastedDraws']),(2,1,1))
+        self.assertEqual(c['scoredOfVerified'],.5)
+        self.assertEqual(c['pastDeadlineWithRegistration'],1)
+        self.assertEqual(r['byProvider'][FD]['total']['broad']['n'],0)
+        self.assertEqual(r['byProvider'][OL]['total']['broad']['n'],1)
+        self.assertEqual(r['paired']['total']['broad']['draws'],0)
+
     def test_every_import_counts_but_one_match_has_exactly_one_forecast(self):
         first = self.add(expect=self.genesis)
         before = deepcopy(first.get('PL',500).prediction)
@@ -369,6 +415,12 @@ class JournalTests(OfflineStore):
         self.assertEqual(study.get('PL',500).prediction,before.get('PL',500).prediction)
         self.assertIn('conflicting_snapshot',study.get('PL',500).review)
         self.assertEqual(report(study)['coverage']['states']['excluded'],1)
+        trace = self.cli('verify','--store',str(self.store),'--fixture','PL/500')['fixture']
+        self.assertEqual(trace['firstRegistration'],before.get('PL',500).prediction)
+        self.assertIn('conflicting_snapshot',trace['review'])
+        self.assertIsNone(trace['verifiedScore'])
+        err = self.cli('verify','--store',str(self.store),'--fixture','PD/500',ok=False)
+        self.assertEqual(err['error'],'fixture_not_found')
 
     def test_server_history_conflict_is_checked_before_freeze(self):
         games = inputs()

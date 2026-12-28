@@ -9,7 +9,7 @@ import sys
 from . import DIVISIONS, SERVER, check, checksum, timestamp, utc
 from . import journal
 from .forecasts import history_pages, server_record
-from .report import report, summary
+from .report import report, summary, trace
 from .sources import calendar, source_time
 from .study import ERRORS, failure, in_scope, unique_games
 
@@ -67,6 +67,8 @@ def parser():
             p.add_argument('--reason',required=True,choices=ERRORS)
         if name in ('verify','report'):
             p.add_argument('--original',action='append',type=Path,help='Supply every original for source replay')
+        if name=='verify':
+            p.add_argument('--fixture',help='Inspect one original local registration, LEAGUE/ID')
     return cli
 
 
@@ -92,6 +94,8 @@ def execute(args):
     study = journal.access(args.store,expect_head=args.expect_head,change=change,archive=archive)
     if args.command=='report':
         return report(study)
+    if args.command=='verify' and args.fixture:
+        return dict(**summary(study),fixture=trace(study,args.fixture))
     return summary(study)
 
 

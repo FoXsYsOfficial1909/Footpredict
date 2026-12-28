@@ -1,16 +1,12 @@
 """Exhaustive calendar accounting and matched, non-promoting research scores."""
 from collections import Counter
-from datetime import timedelta
 from math import isclose, log, fsum
 
 from research.draw_calibration.metrics import evaluate
-from . import (DESIGN, DIVISIONS, FD, MODEL, OL, OPEN, PLAN, PLAN_HASH, SERVER, check, digest,
-               provider, seasons, timestamp, utc)
+from . import (DESIGN, DIVISIONS, FD, MAX_LEAD, MIN_LEAD, MODEL, OL, OPEN, PLAN, PLAN_HASH, SERVER,
+               check, digest, provider, seasons, timestamp, utc)
 from .journal import CLOSE
 from .study import in_scope
-
-MIN_LEAD = timedelta(hours=PLAN['minLeadHours'])
-MAX_LEAD = timedelta(hours=PLAN['maxLeadHours'])
 
 
 def status(match,now):
@@ -42,10 +38,20 @@ def coverage(matches,now):
     n = len(rows)
     registered = sum(m.prediction is not None for m in rows)
     in_window = sum(m.observed_in_window for m in rows)
+    # Show how many observable, adjudicated outcomes were missed. This can
+    # expose selection by availability without imputing predictions for them.
+    known = [m for m in rows if m.result is not None and not m.review and not m.missing]
+    missed = [m for m in known if not m.prediction]
+    deadlines = [m for m in rows if m.game['kickoff'] and timestamp(m.game['kickoff'])-now<MIN_LEAD]
     check(n==sum(counts.values())==sum(reasons.values())+counts['scored'],'unbalanced_coverage')
+    check(len(known)==len(missed)+counts['scored'],'unbalanced_results')
     return dict(observed=n,undated=sum(m.undated for m in matches),opportunities=in_window,
                 registered=registered,registeredFraction=registered/n if n else None,
                 scoredFraction=counts['scored']/n if n else None,
+                pastDeadline=len(deadlines),pastDeadlineWithRegistration=sum(bool(m.prediction) for m in deadlines),
+                verifiedOutcomes=len(known),unforecastedOutcomes=len(missed),
+                unforecastedDraws=sum(m.result[0]==m.result[1] for m in missed),
+                scoredOfVerified=counts['scored']/len(known) if known else None,
                 states={k:counts[k] for k in ('future','waiting','missed','pending','missing','excluded','scored')},
                 reasons=dict(reasons),allReviewFlags=dict(reviews))
 
@@ -122,6 +128,18 @@ def summary(study):
                 lastRegistration=utc(study.at),asOf=utc(study.as_of),head=study.head,
                 observations=study.seq,orphanBodies=study.orphan_count,originalsReplayed=study.replayed,
                 trust='local-unattested',independent=False,automaticPromotion=False)
+
+
+def trace(study,identity):
+    """Private audit of one original registration, including subsequent vetoes."""
+    code,separator,raw = identity.partition('/')
+    check(separator and code in DIVISIONS and raw.isascii() and raw.isdigit(),'invalid_fixture_reference')
+    m = study.get(code,int(raw))
+    check(m and m.code==code and (m.scoped or m.undated),'fixture_not_found')
+    state,reason = status(m,study.as_of)
+    return dict(league=m.code,season=m.year,fixtureId=m.game['id'],firstSeen=utc(m.first_seen),
+                initialKickoff=m.game['kickoff'],state=state,reason=reason,review=sorted(m.review),
+                firstRegistration=m.prediction,verifiedScore=m.result if not m.review and not m.missing else None)
 
 
 def report(study):

@@ -3,8 +3,8 @@ from collections import Counter, defaultdict
 from dataclasses import dataclass, field
 from datetime import datetime
 
-from . import (DAY, DIVISIONS, PLAN, PLAN_HASH, FINISH, SERVER, check, checksum, digest, in_window, provider, seasons,
-               target, timestamp, utc, vectors)
+from . import (DAY, DIVISIONS, FINISH, MIN_LEAD, PLAN, PLAN_HASH, SERVER, check, checksum, digest,
+               in_window, provider, seasons, target, timestamp, utc, vectors)
 from .forecasts import history_check, history_pages, open_records, server_record
 from .sources import UPCOMING, calendar, source_time, verification
 
@@ -99,6 +99,8 @@ class Match:
         if game['score'] is not None:
             self.corroborate(game['score'])
         if not fresh:
+            if self.result is None:
+                self.pending = 'stale_calendar'
             if not self.prediction and not self.reason:
                 self.reason = 'stale_calendar'
             return
@@ -106,7 +108,7 @@ class Match:
         self.pending = game['resultCheck']
         if self.pending is None and not self.review and self.result is None:
             self.result = game['score']
-        if game['kickoff'] and timestamp(game['kickoff'])-at<DAY and not self.reason and not self.prediction:
+        if game['kickoff'] and timestamp(game['kickoff'])-at<MIN_LEAD and not self.reason and not self.prediction:
             self.reason = 'missed_registration_window'
 
 
