@@ -1,0 +1,7 @@
+league,recorded,duplicates,cross_checked,disputed,prior,before_embargo,known,excluded,targets,delayed_targets,delayed_inputs,no_current_history,prior_only,min_current,max_current,v1,current_v1,all_methods
+germany-north,175,2,0,0,306,83,0,40,43,43,339,0,0,129,156,43,43,43
+germany1,126,0,36,0,306,90,11,27,63,12,26,0,0,63,117,63,63,63
+germany2,144,0,0,0,308,90,0,27,63,3,3,0,0,81,137,63,63,63
+germany3,180,0,0,0,380,111,0,41,70,9,38,0,0,110,171,70,70,70
+holland1,151,0,63,0,308,88,0,27,61,53,4388,36,24,0,141,49,24,49
+wgermany1,91,0,0,0,182,56,0,20,36,18,36,0,0,41,87,36,36,0

@@ -1,0 +1,391 @@
+source,period,league,training,trained_draws,local_partial,specialist,results,v1,matched,fallback,days,weeks,draws,supported,league_under_15,home_under_2,away_under_2,both_sides_under_2,low_weight,low_goal_mean,country,division
+charts,stability,algir1,306,91,True,True,132,132,132,0,62,21,39,True,0,0,0,0,0,0,Algeria,Ligue 1
+charts,stability,australia,187,45,True,False,109,109,0,0,61,17,30,True,0,0,0,0,0,0,Australia,A-League
+charts,stability,austria1,200,51,True,False,36,36,0,0,11,6,11,False,0,0,0,0,0,0,Austria,Bundesliga
+charts,stability,austria2,326,68,True,True,112,112,112,0,35,13,22,True,0,0,0,0,0,0,Austria,2. Liga
+charts,stability,azer,239,55,True,False,90,90,0,0,55,18,28,False,0,0,0,0,0,0,Azerbaijan,Premier League
+charts,stability,belgium1,360,102,True,True,80,80,80,0,29,10,22,False,0,0,0,0,0,0,Belgium,Jupiler Pro League
+charts,stability,brazil1,700,185,True,True,116,100,100,0,30,12,28,True,0,8,8,0,0,0,Brazil,Serie A Betano
+charts,stability,brazil2,682,188,True,True,139,116,116,0,58,14,26,True,0,7,7,9,0,0,Brazil,Serie B Superbet
+charts,stability,bulgaria1,348,73,True,True,88,88,88,0,38,11,25,False,0,0,0,0,0,0,Bulgaria,Parva liga
+charts,stability,cha,752,194,True,True,268,268,268,0,61,17,69,True,0,0,0,0,0,0,England,Championship
+charts,stability,china,436,106,True,True,128,120,120,0,38,15,28,True,0,4,4,0,0,0,China,Super League
+charts,stability,czech1,352,91,True,True,88,88,88,0,24,11,18,False,0,0,0,0,0,0,Czech Republic,Chance Liga
+charts,stability,czech2,322,93,True,True,112,112,112,0,37,12,31,True,0,0,0,0,0,0,Czech Republic,ChNL
+charts,stability,czech3a,310,69,True,True,121,121,121,0,44,15,27,True,0,0,0,0,0,0,Czech Republic,3. CFL - Group A
+charts,stability,czech3b,326,76,True,True,137,137,137,0,44,15,34,True,0,0,0,0,0,0,Czech Republic,3. CFL - Group B
+charts,stability,denmark1,200,59,True,False,30,30,0,0,14,5,8,False,0,0,0,0,0,0,Denmark,Superliga
+charts,stability,denmark2,201,49,True,False,24,24,0,0,11,4,6,False,0,0,0,0,0,0,Denmark,1st Division
+charts,stability,egypt,309,100,True,True,92,92,92,0,34,10,23,False,0,0,0,0,0,0,Egypt,Premier League
+charts,stability,eng1,730,178,True,True,288,288,288,0,41,18,70,True,0,0,0,0,0,0,England,League One
+charts,stability,eng2,733,184,True,True,286,286,286,0,46,18,82,True,0,0,0,0,0,0,England,League Two
+charts,stability,estonia,332,82,True,True,92,88,88,0,42,16,10,False,0,2,2,0,0,0,Estonia,Meistriliiga
+charts,stability,finland1,223,56,True,False,76,69,0,0,28,12,15,False,0,3,3,1,0,0,Finland,Veikkausliiga
+charts,stability,finland2,228,59,True,False,60,49,0,0,24,10,13,False,0,5,5,1,0,0,Finland,Ykkonen
+charts,stability,france1,390,98,True,True,170,170,170,0,54,19,30,True,0,0,0,0,0,0,France,Ligue 1
+charts,stability,france2,463,127,True,True,162,162,162,0,44,18,38,True,0,0,0,0,0,0,France,Ligue 2
+charts,stability,france3,360,92,True,True,153,153,153,0,26,19,49,True,0,0,0,0,0,0,France,National
+charts,stability,germany-north,435,103,True,True,123,123,123,0,46,15,32,True,0,0,0,0,0,0,Germany,Regionalliga North
+charts,stability,germany1,397,100,True,True,171,171,171,0,53,18,47,True,0,0,0,0,0,0,Germany,Bundesliga
+charts,stability,germany2,402,105,True,True,153,153,153,0,48,17,40,True,0,0,0,0,0,0,Germany,2. Bundesliga
+charts,stability,germany3,507,134,True,True,190,190,190,0,53,17,41,True,0,0,0,0,0,0,Germany,3. Liga
+charts,stability,greece1,256,67,True,True,70,70,70,0,25,10,10,False,0,0,0,0,0,0,Greece,Super League
+charts,stability,greece2,327,84,True,True,41,41,41,0,12,5,12,False,0,0,0,0,0,0,Greece,Super League 2
+charts,stability,holland1,407,95,True,True,154,154,154,0,51,18,46,True,0,0,0,0,0,0,Netherlands,Eredivisie
+charts,stability,holland2,524,139,True,True,180,180,180,0,59,18,33,True,0,0,0,0,0,0,Netherlands,Eerste Divisie
+charts,stability,holland3,413,97,True,True,154,154,154,0,26,18,22,True,0,0,0,0,0,0,Netherlands,Tweede Divisie
+charts,stability,hungary1,260,56,True,True,97,97,97,0,44,16,34,False,0,0,0,0,0,0,Hungary,NB I.
+charts,stability,hungary2,369,98,True,True,120,120,120,0,27,15,37,True,0,0,0,0,0,0,Hungary,Merkantil Bank Liga
+charts,stability,india1,180,38,True,False,72,72,0,0,63,11,21,False,0,0,0,0,0,0,India,ISL
+charts,stability,ireland1,332,91,True,True,114,110,110,0,33,18,30,True,0,2,2,0,0,0,Ireland,Premier Division
+charts,stability,ireland2,331,90,True,True,104,100,100,0,33,19,23,True,0,2,2,0,0,0,Ireland,Division 1
+charts,stability,italy1,495,140,True,True,202,202,202,0,74,20,59,True,0,0,0,0,0,0,Italy,Serie A
+charts,stability,italy19,426,109,True,True,210,210,210,0,62,19,43,True,0,0,0,0,0,0,Italy,Primavera 1
+charts,stability,italy2,499,166,True,True,180,180,180,0,44,17,59,True,0,0,0,0,0,0,Italy,Serie B
+charts,stability,italy3a,519,150,True,True,180,180,180,0,47,17,46,True,0,0,0,0,0,0,Italy,Serie C - Group A
+charts,stability,italy3b,515,153,True,True,180,180,180,0,53,17,50,True,0,0,0,0,0,0,Italy,Serie C - Group B
+charts,stability,japan1,336,90,True,True,218,207,207,0,48,18,51,True,0,5,5,1,0,0,Japan,J1 League
+charts,stability,japan2,780,200,True,True,210,189,189,0,35,20,65,True,0,9,9,3,0,0,Japan,J2 League
+charts,stability,korea1,368,99,True,True,124,120,120,0,49,19,34,True,0,2,2,0,0,0,South Korea,K League 1
+charts,stability,korea2,435,120,True,True,126,118,118,0,37,18,31,True,0,4,4,0,0,0,South Korea,K League 2
+charts,stability,kuwait,107,20,True,False,46,46,0,0,28,9,11,False,0,0,0,0,0,0,Kuwait,Premier League
+charts,stability,latvia,332,72,True,True,102,98,98,0,60,16,23,False,0,2,2,0,0,0,Latvia,Virsliga
+charts,stability,lithuania,331,91,True,True,90,86,86,0,43,17,20,False,0,2,2,0,0,0,Lithuania,A Lyga
+charts,stability,morocco,320,95,True,True,112,112,112,0,41,17,31,True,0,0,0,0,0,0,Morocco,Botola Pro
+charts,stability,national,765,200,True,True,269,269,269,0,38,19,79,True,0,0,0,0,0,0,England,National League
+charts,stability,north,756,173,True,True,278,278,278,0,36,17,57,True,0,0,0,0,0,0,England,National League North
+charts,stability,norway,437,89,True,True,94,86,86,0,27,13,16,False,0,4,4,0,0,0,Norway,Eliteserien
+charts,stability,poland1,416,119,True,True,144,144,144,0,60,16,36,True,0,0,0,0,0,0,Poland,Ekstraklasa
+charts,stability,poland2,413,107,True,True,135,135,135,0,54,14,36,True,0,0,0,0,0,0,Poland,Division 1
+charts,stability,portugal1,0,0,False,False,0,0,0,0,0,0,0,False,0,0,0,0,0,0,Portugal,Liga Portugal
+charts,stability,portugal2,387,106,True,True,168,168,168,0,64,19,47,True,0,0,0,0,0,0,Portugal,Liga Portugal 2
+charts,stability,premier,498,117,True,True,192,192,192,0,60,19,41,True,0,0,0,0,0,0,England,Premier League
+charts,stability,primera1,492,151,True,True,200,200,200,0,54,20,56,True,0,0,0,0,0,0,Spain,Primera RFEF - Group 1
+charts,stability,primera2,491,143,True,True,200,200,200,0,54,20,63,True,0,0,0,0,0,0,Spain,Primera RFEF - Group 2
+charts,stability,romania1,366,124,True,True,72,72,72,0,35,9,21,False,0,0,0,0,0,0,Romania,Liga 1
+charts,stability,russia,338,98,True,True,96,96,96,0,34,12,25,False,0,0,0,0,0,0,Russia,Premier League
+charts,stability,saudi1,369,85,True,True,189,189,189,0,62,19,35,True,0,0,0,0,0,0,Saudi Arabia,Saudi Professional League
+charts,stability,saudi2,370,101,True,True,182,182,182,0,60,18,53,True,0,0,0,0,0,0,Saudi Arabia,Division 1
+charts,stability,scot-champ,238,62,True,False,86,86,0,0,35,18,21,False,0,0,0,0,0,0,Scotland,Championship
+charts,stability,scot-premier,280,69,True,True,82,82,82,0,29,13,15,False,0,0,0,0,0,0,Scotland,Premiership
+charts,stability,scot1,241,58,True,False,86,86,0,0,23,18,22,False,0,0,0,0,0,0,Scotland,League One
+charts,stability,scot2,240,70,True,False,93,93,0,0,27,18,15,False,0,0,0,0,0,0,Scotland,League Two
+charts,stability,segunda1,399,119,True,True,153,153,153,0,34,17,42,True,0,0,0,0,0,0,Spain,Segunda Division B - Group 1
+charts,stability,segunda2,400,103,True,True,154,154,154,0,35,18,35,True,0,0,0,0,0,0,Spain,Segunda Division B - Group 2
+charts,stability,segunda3,397,110,True,True,153,153,153,0,28,17,41,True,0,0,0,0,0,0,Spain,Segunda Division B - Group 3
+charts,stability,segunda4,388,119,True,True,153,153,153,0,27,17,39,True,0,0,0,0,0,0,Spain,Segunda Division B - Group 4
+charts,stability,segunda5,394,102,True,True,154,154,154,0,30,17,42,True,0,0,0,0,0,0,Spain,Segunda Division B - Group 5
+charts,stability,serbia1,353,73,True,True,80,80,80,0,32,11,21,False,0,0,0,0,0,0,Serbia,Serbia
+charts,stability,slovenia1,240,63,True,False,90,90,0,0,48,16,26,False,0,0,0,0,0,0,Slovenia,Prva liga
+charts,stability,south,746,196,True,True,278,278,278,0,38,17,67,True,0,0,0,0,0,0,England,National League South
+charts,stability,spain1,505,143,True,True,199,199,199,0,72,20,49,True,0,0,0,0,0,0,Spain,La Liga
+charts,stability,spain2,616,181,True,True,233,233,233,0,83,21,63,True,0,0,0,0,0,0,Spain,La Liga2
+charts,stability,sweden1,440,94,True,True,106,98,98,0,38,12,25,False,0,4,4,0,0,0,Sweden,Allsvenskan
+charts,stability,sweden2,430,119,True,True,112,97,97,0,42,13,30,False,0,7,7,1,0,0,Sweden,Superettan
+charts,stability,swiss1,276,71,True,True,90,90,90,0,32,14,23,False,0,0,0,0,0,0,Switzerland,Super League
+charts,stability,swiss2,242,70,True,False,91,91,0,0,42,17,22,False,0,0,0,0,0,0,Switzerland,Challenge League
+charts,stability,thai1,313,83,True,True,122,122,122,0,47,16,29,True,0,0,0,0,0,0,Thailand,Thai League 1
+charts,stability,turkey1,479,119,True,True,189,189,189,0,75,21,39,True,0,0,0,0,0,0,Turkey,Super Lig
+charts,stability,turkey2,410,103,True,True,210,210,210,0,64,18,50,True,0,0,0,0,0,0,Turkey,1. Lig
+charts,stability,wbelgium1,112,11,False,False,36,36,0,36,15,9,6,False,0,0,0,0,0,0,Belgium,Super League Women
+charts,stability,wfrance1,162,27,True,False,66,66,0,0,21,11,17,False,0,0,0,0,0,0,France,Division 1 Women
+charts,stability,wgermany1,170,29,True,False,62,62,0,0,37,13,8,False,0,0,0,0,0,0,Germany,Frauen-Bundesliga
+charts,stability,wsweden,328,63,True,True,84,76,76,0,32,12,15,False,0,4,4,0,0,0,Sweden,Allsvenskan Women
+charts,oldHoldout,algir1,306,91,True,True,240,232,232,0,98,36,68,True,0,4,4,0,0,0,Algeria,Ligue 1
+charts,oldHoldout,australia,187,45,True,False,161,161,0,0,94,30,43,True,0,0,0,0,0,0,Australia,A-League
+charts,oldHoldout,austria1,200,51,True,False,195,191,0,0,75,33,49,True,0,2,2,0,0,0,Austria,Bundesliga
+charts,oldHoldout,austria2,326,68,True,True,223,209,209,0,78,29,57,True,0,6,6,2,0,0,Austria,2. Liga
+charts,oldHoldout,azer,239,55,True,False,198,186,0,0,107,34,46,True,0,5,6,1,0,0,Azerbaijan,Premier League
+charts,oldHoldout,belgium1,360,102,True,True,319,306,306,0,116,38,79,True,0,6,5,2,0,0,Belgium,Jupiler Pro League
+charts,oldHoldout,brazil1,700,185,True,True,264,264,264,0,83,21,66,True,0,0,0,0,0,0,Brazil,Serie A Betano
+charts,oldHoldout,brazil2,682,188,True,True,241,241,241,0,109,21,82,True,0,0,0,0,0,0,Brazil,Serie B Superbet
+charts,oldHoldout,bulgaria1,348,73,True,True,293,284,284,0,133,36,80,True,0,4,5,0,0,0,Bulgaria,Parva liga
+charts,oldHoldout,cha,752,194,True,True,556,537,537,0,117,38,142,True,0,7,7,5,0,0,England,Championship
+charts,oldHoldout,china,436,106,True,True,112,112,112,0,38,15,31,True,0,0,0,0,0,0,China,Super League
+charts,oldHoldout,czech1,352,91,True,True,278,270,270,0,78,34,66,True,0,4,4,0,0,0,Czech Republic,Chance Liga
+charts,oldHoldout,czech2,322,93,True,True,240,225,225,0,85,29,49,True,0,7,7,1,0,0,Czech Republic,ChNL
+charts,oldHoldout,czech3a,310,69,True,True,272,255,255,0,75,31,52,True,0,7,7,3,0,0,Czech Republic,3. CFL - Group A
+charts,oldHoldout,czech3b,326,76,True,True,272,256,256,0,82,33,57,True,0,8,8,0,0,0,Czech Republic,3. CFL - Group B
+charts,oldHoldout,denmark1,200,59,True,False,192,184,0,0,87,32,43,True,0,4,4,0,0,0,Denmark,Superliga
+charts,oldHoldout,denmark2,201,49,True,False,192,177,0,0,88,33,46,True,0,7,7,1,0,0,Denmark,1st Division
+charts,oldHoldout,egypt,309,100,True,True,322,310,310,0,111,33,117,True,0,6,6,0,0,0,Egypt,Premier League
+charts,oldHoldout,eng1,730,178,True,True,470,446,446,0,79,40,114,True,0,10,10,4,0,0,England,League One
+charts,oldHoldout,eng2,733,184,True,True,460,437,437,0,75,40,100,True,0,11,11,1,0,0,England,League Two
+charts,oldHoldout,estonia,332,82,True,True,88,88,88,0,45,17,14,False,0,0,0,0,0,0,Estonia,Meistriliiga
+charts,oldHoldout,finland1,223,56,True,False,56,56,0,0,34,9,13,False,0,0,0,0,0,0,Finland,Veikkausliiga
+charts,oldHoldout,finland2,228,59,True,False,75,75,0,0,35,14,21,False,0,0,0,0,0,0,Finland,Ykkonen
+charts,oldHoldout,france1,390,98,True,True,308,297,297,0,99,34,75,True,0,5,5,1,0,0,France,Ligue 1
+charts,oldHoldout,france2,463,127,True,True,308,286,286,0,84,35,86,True,0,9,9,4,0,0,France,Ligue 2
+charts,oldHoldout,france3,360,92,True,True,272,258,258,0,47,35,84,True,0,6,6,2,0,0,France,National
+charts,oldHoldout,germany-north,435,103,True,True,306,291,291,0,106,34,63,True,0,7,7,1,0,0,Germany,Regionalliga North
+charts,oldHoldout,germany1,397,100,True,True,306,298,298,0,98,33,73,True,0,4,4,0,0,0,Germany,Bundesliga
+charts,oldHoldout,germany2,402,105,True,True,308,292,292,0,98,34,73,True,0,7,7,2,0,0,Germany,2. Bundesliga
+charts,oldHoldout,germany3,507,134,True,True,380,360,360,0,104,34,86,True,0,8,8,4,0,0,Germany,3. Liga
+charts,oldHoldout,greece1,256,67,True,True,236,229,229,0,77,35,64,True,0,3,3,1,0,0,Greece,Super League
+charts,oldHoldout,greece2,327,84,True,True,265,244,244,0,59,30,57,True,0,9,9,3,0,0,Greece,Super League 2
+charts,oldHoldout,holland1,407,95,True,True,308,297,297,0,94,35,76,True,0,5,5,1,0,0,Netherlands,Eredivisie
+charts,oldHoldout,holland2,524,139,True,True,380,370,370,0,112,36,81,True,0,4,4,2,0,0,Netherlands,Eerste Divisie
+charts,oldHoldout,holland3,413,97,True,True,320,298,298,0,40,38,58,True,0,10,9,3,0,0,Netherlands,Tweede Divisie
+charts,oldHoldout,hungary1,260,56,True,True,198,190,190,0,90,33,48,True,0,4,4,0,0,0,Hungary,NB I.
+charts,oldHoldout,hungary2,369,98,True,True,240,225,225,0,53,31,55,True,0,7,7,1,0,0,Hungary,Merkantil Bank Liga
+charts,oldHoldout,india1,180,38,True,False,91,83,0,0,60,15,26,False,0,4,4,0,0,0,India,ISL
+charts,oldHoldout,ireland1,332,91,True,True,66,66,66,0,31,16,20,False,0,0,0,0,0,0,Ireland,Premier Division
+charts,oldHoldout,ireland2,331,90,True,True,75,75,75,0,23,14,18,False,0,0,0,0,0,0,Ireland,Division 1
+charts,oldHoldout,italy1,495,140,True,True,380,369,369,0,131,36,96,True,0,5,5,1,0,0,Italy,Serie A
+charts,oldHoldout,italy19,426,109,True,True,382,371,371,0,117,37,114,True,0,5,5,1,0,0,Italy,Primavera 1
+charts,oldHoldout,italy2,499,166,True,True,390,366,366,0,105,36,113,True,0,10,10,4,0,0,Italy,Serie B
+charts,oldHoldout,italy3a,519,150,True,True,380,360,360,0,97,36,107,True,0,10,10,0,0,0,Italy,Serie C - Group A
+charts,oldHoldout,italy3b,515,153,True,True,357,336,336,0,94,35,106,True,0,7,7,7,0,0,Italy,Serie C - Group B
+charts,oldHoldout,japan1,336,90,True,True,275,263,263,0,69,31,43,True,0,6,6,0,0,0,Japan,J1 League
+charts,oldHoldout,japan2,780,200,True,True,170,170,170,0,31,17,41,True,0,0,0,0,0,0,Japan,J2 League
+charts,oldHoldout,korea1,368,99,True,True,74,74,74,0,29,13,18,False,0,0,0,0,0,0,South Korea,K League 1
+charts,oldHoldout,korea2,435,120,True,True,147,147,147,0,41,20,46,True,0,0,0,0,0,0,South Korea,K League 2
+charts,oldHoldout,kuwait,107,20,True,False,98,90,0,0,54,21,23,False,0,4,4,0,0,0,Kuwait,Premier League
+charts,oldHoldout,latvia,332,72,True,True,80,78,78,0,43,15,18,False,0,1,1,0,0,0,Latvia,Virsliga
+charts,oldHoldout,lithuania,331,91,True,True,90,90,90,0,48,17,23,False,0,0,0,0,0,0,Lithuania,A Lyga
+charts,oldHoldout,morocco,320,95,True,True,240,230,230,0,87,28,80,True,0,4,4,2,0,0,Morocco,Botola Pro
+charts,oldHoldout,national,765,200,True,True,553,530,530,0,77,38,123,True,0,11,11,1,0,0,England,National League
+charts,oldHoldout,north,756,173,True,True,557,535,535,0,72,38,120,True,0,10,10,2,0,0,England,National League North
+charts,oldHoldout,norway,437,89,True,True,146,146,146,0,47,19,28,True,0,0,0,0,0,0,Norway,Eliteserien
+charts,oldHoldout,poland1,416,119,True,True,306,294,294,0,128,35,81,True,0,6,6,0,0,0,Poland,Ekstraklasa
+charts,oldHoldout,poland2,413,107,True,True,308,286,286,0,124,35,77,True,0,10,10,2,0,0,Poland,Division 1
+charts,oldHoldout,portugal1,0,0,False,False,306,269,0,269,108,31,72,True,17,1,1,18,0,0,Portugal,Liga Portugal
+charts,oldHoldout,portugal2,387,106,True,True,308,294,294,0,125,40,71,True,0,7,7,0,0,0,Portugal,Liga Portugal 2
+charts,oldHoldout,premier,498,117,True,True,380,369,369,0,113,36,102,True,0,5,5,1,0,0,England,Premier League
+charts,oldHoldout,primera1,492,151,True,True,380,348,348,0,101,38,105,True,0,12,12,8,0,0,Spain,Primera RFEF - Group 1
+charts,oldHoldout,primera2,491,143,True,True,380,354,354,0,109,38,101,True,0,10,10,6,0,0,Spain,Primera RFEF - Group 2
+charts,oldHoldout,romania1,366,124,True,True,318,304,304,0,156,44,83,True,0,7,6,1,0,0,Romania,Liga 1
+charts,oldHoldout,russia,338,98,True,True,244,232,232,0,82,29,64,True,0,6,6,0,0,0,Russia,Premier League
+charts,oldHoldout,saudi1,369,85,True,True,306,294,294,0,107,29,68,True,0,6,6,0,0,0,Saudi Arabia,Saudi Professional League
+charts,oldHoldout,saudi2,370,101,True,True,307,285,285,0,98,32,65,True,0,10,10,2,0,0,Saudi Arabia,Division 1
+charts,oldHoldout,scot-champ,238,62,True,False,181,170,0,0,67,38,58,True,0,4,4,3,0,0,Scotland,Championship
+charts,oldHoldout,scot-premier,280,69,True,True,230,221,221,0,85,36,59,True,0,4,4,1,0,0,Scotland,Premiership
+charts,oldHoldout,scot1,241,58,True,False,180,170,0,0,49,39,49,True,0,4,4,2,0,0,Scotland,League One
+charts,oldHoldout,scot2,240,70,True,False,182,169,0,0,44,36,49,True,0,6,6,1,0,0,Scotland,League Two
+charts,oldHoldout,segunda1,399,119,True,True,306,281,281,0,64,34,77,True,0,9,9,7,0,0,Spain,Segunda Division B - Group 1
+charts,oldHoldout,segunda2,400,103,True,True,306,281,281,0,68,34,78,True,0,9,9,7,0,0,Spain,Segunda Division B - Group 2
+charts,oldHoldout,segunda3,397,110,True,True,306,277,277,0,62,34,87,True,0,11,11,7,0,0,Spain,Segunda Division B - Group 3
+charts,oldHoldout,segunda4,388,119,True,True,306,282,282,0,58,34,74,True,0,8,8,8,0,0,Spain,Segunda Division B - Group 4
+charts,oldHoldout,segunda5,394,102,True,True,306,279,279,0,64,34,71,True,0,9,9,9,0,0,Spain,Segunda Division B - Group 5
+charts,oldHoldout,serbia1,353,73,True,True,296,288,288,0,106,37,83,True,0,4,4,0,0,0,Serbia,Serbia
+charts,oldHoldout,slovenia1,240,63,True,False,164,160,0,0,96,35,29,True,0,2,2,0,0,0,Slovenia,Prva liga
+charts,oldHoldout,south,746,196,True,True,555,533,533,0,77,38,121,True,0,10,10,2,0,0,England,National League South
+charts,oldHoldout,spain1,505,143,True,True,380,369,369,0,142,37,89,True,0,5,5,1,0,0,Spain,La Liga
+charts,oldHoldout,spain2,616,181,True,True,468,443,443,0,161,44,109,True,0,11,11,3,0,0,Spain,La Liga2
+charts,oldHoldout,sweden1,440,94,True,True,134,134,134,0,46,17,28,True,0,0,0,0,0,0,Sweden,Allsvenskan
+charts,oldHoldout,sweden2,430,119,True,True,128,128,128,0,45,16,30,True,0,0,0,0,0,0,Sweden,Superettan
+charts,oldHoldout,swiss1,276,71,True,True,229,224,224,0,88,35,55,True,0,3,2,0,0,0,Switzerland,Super League
+charts,oldHoldout,swiss2,242,70,True,False,180,171,0,0,90,34,36,True,0,5,3,1,0,0,Switzerland,Challenge League
+charts,oldHoldout,thai1,313,83,True,True,240,228,228,0,85,34,68,True,0,6,6,0,0,0,Thailand,Thai League 1
+charts,oldHoldout,turkey1,479,119,True,True,306,294,294,0,119,35,88,True,0,6,6,0,0,0,Turkey,Super Lig
+charts,oldHoldout,turkey2,410,103,True,True,384,358,358,0,123,38,87,True,0,12,12,2,0,0,Turkey,1. Lig
+charts,oldHoldout,wbelgium1,112,11,False,False,108,108,0,108,45,27,25,True,0,0,0,0,0,0,Belgium,Super League Women
+charts,oldHoldout,wfrance1,162,27,True,False,131,123,0,0,45,23,24,True,0,4,4,0,0,0,France,Division 1 Women
+charts,oldHoldout,wgermany1,170,29,True,False,182,171,0,0,96,29,28,True,0,5,5,1,0,0,Germany,Frauen-Bundesliga
+charts,oldHoldout,wsweden,328,63,True,True,98,98,98,0,39,14,10,False,0,0,0,0,0,0,Sweden,Allsvenskan Women
+charts,oldTail,algir1,306,91,True,True,0,0,0,0,0,0,0,False,0,0,0,0,0,0,Algeria,Ligue 1
+charts,oldTail,australia,187,45,True,False,0,0,0,0,0,0,0,False,0,0,0,0,0,0,Australia,A-League
+charts,oldTail,austria1,200,51,True,False,0,0,0,0,0,0,0,False,0,0,0,0,0,0,Austria,Bundesliga
+charts,oldTail,austria2,326,68,True,True,0,0,0,0,0,0,0,False,0,0,0,0,0,0,Austria,2. Liga
+charts,oldTail,azer,239,55,True,False,0,0,0,0,0,0,0,False,0,0,0,0,0,0,Azerbaijan,Premier League
+charts,oldTail,belgium1,360,102,True,True,0,0,0,0,0,0,0,False,0,0,0,0,0,0,Belgium,Jupiler Pro League
+charts,oldTail,brazil1,700,185,True,True,0,0,0,0,0,0,0,False,0,0,0,0,0,0,Brazil,Serie A Betano
+charts,oldTail,brazil2,682,188,True,True,0,0,0,0,0,0,0,False,0,0,0,0,0,0,Brazil,Serie B Superbet
+charts,oldTail,bulgaria1,348,73,True,True,0,0,0,0,0,0,0,False,0,0,0,0,0,0,Bulgaria,Parva liga
+charts,oldTail,cha,752,194,True,True,0,0,0,0,0,0,0,False,0,0,0,0,0,0,England,Championship
+charts,oldTail,china,436,106,True,True,0,0,0,0,0,0,0,False,0,0,0,0,0,0,China,Super League
+charts,oldTail,czech1,352,91,True,True,0,0,0,0,0,0,0,False,0,0,0,0,0,0,Czech Republic,Chance Liga
+charts,oldTail,czech2,322,93,True,True,0,0,0,0,0,0,0,False,0,0,0,0,0,0,Czech Republic,ChNL
+charts,oldTail,czech3a,310,69,True,True,0,0,0,0,0,0,0,False,0,0,0,0,0,0,Czech Republic,3. CFL - Group A
+charts,oldTail,czech3b,326,76,True,True,0,0,0,0,0,0,0,False,0,0,0,0,0,0,Czech Republic,3. CFL - Group B
+charts,oldTail,denmark1,200,59,True,False,0,0,0,0,0,0,0,False,0,0,0,0,0,0,Denmark,Superliga
+charts,oldTail,denmark2,201,49,True,False,0,0,0,0,0,0,0,False,0,0,0,0,0,0,Denmark,1st Division
+charts,oldTail,egypt,309,100,True,True,0,0,0,0,0,0,0,False,0,0,0,0,0,0,Egypt,Premier League
+charts,oldTail,eng1,730,178,True,True,0,0,0,0,0,0,0,False,0,0,0,0,0,0,England,League One
+charts,oldTail,eng2,733,184,True,True,0,0,0,0,0,0,0,False,0,0,0,0,0,0,England,League Two
+charts,oldTail,estonia,332,82,True,True,0,0,0,0,0,0,0,False,0,0,0,0,0,0,Estonia,Meistriliiga
+charts,oldTail,finland1,223,56,True,False,0,0,0,0,0,0,0,False,0,0,0,0,0,0,Finland,Veikkausliiga
+charts,oldTail,finland2,228,59,True,False,0,0,0,0,0,0,0,False,0,0,0,0,0,0,Finland,Ykkonen
+charts,oldTail,france1,390,98,True,True,0,0,0,0,0,0,0,False,0,0,0,0,0,0,France,Ligue 1
+charts,oldTail,france2,463,127,True,True,0,0,0,0,0,0,0,False,0,0,0,0,0,0,France,Ligue 2
+charts,oldTail,france3,360,92,True,True,0,0,0,0,0,0,0,False,0,0,0,0,0,0,France,National
+charts,oldTail,germany-north,435,103,True,True,0,0,0,0,0,0,0,False,0,0,0,0,0,0,Germany,Regionalliga North
+charts,oldTail,germany1,397,100,True,True,0,0,0,0,0,0,0,False,0,0,0,0,0,0,Germany,Bundesliga
+charts,oldTail,germany2,402,105,True,True,0,0,0,0,0,0,0,False,0,0,0,0,0,0,Germany,2. Bundesliga
+charts,oldTail,germany3,507,134,True,True,0,0,0,0,0,0,0,False,0,0,0,0,0,0,Germany,3. Liga
+charts,oldTail,greece1,256,67,True,True,0,0,0,0,0,0,0,False,0,0,0,0,0,0,Greece,Super League
+charts,oldTail,greece2,327,84,True,True,0,0,0,0,0,0,0,False,0,0,0,0,0,0,Greece,Super League 2
+charts,oldTail,holland1,407,95,True,True,0,0,0,0,0,0,0,False,0,0,0,0,0,0,Netherlands,Eredivisie
+charts,oldTail,holland2,524,139,True,True,0,0,0,0,0,0,0,False,0,0,0,0,0,0,Netherlands,Eerste Divisie
+charts,oldTail,holland3,413,97,True,True,0,0,0,0,0,0,0,False,0,0,0,0,0,0,Netherlands,Tweede Divisie
+charts,oldTail,hungary1,260,56,True,True,0,0,0,0,0,0,0,False,0,0,0,0,0,0,Hungary,NB I.
+charts,oldTail,hungary2,369,98,True,True,0,0,0,0,0,0,0,False,0,0,0,0,0,0,Hungary,Merkantil Bank Liga
+charts,oldTail,india1,180,38,True,False,0,0,0,0,0,0,0,False,0,0,0,0,0,0,India,ISL
+charts,oldTail,ireland1,332,91,True,True,0,0,0,0,0,0,0,False,0,0,0,0,0,0,Ireland,Premier Division
+charts,oldTail,ireland2,331,90,True,True,0,0,0,0,0,0,0,False,0,0,0,0,0,0,Ireland,Division 1
+charts,oldTail,italy1,495,140,True,True,0,0,0,0,0,0,0,False,0,0,0,0,0,0,Italy,Serie A
+charts,oldTail,italy19,426,109,True,True,0,0,0,0,0,0,0,False,0,0,0,0,0,0,Italy,Primavera 1
+charts,oldTail,italy2,499,166,True,True,0,0,0,0,0,0,0,False,0,0,0,0,0,0,Italy,Serie B
+charts,oldTail,italy3a,519,150,True,True,0,0,0,0,0,0,0,False,0,0,0,0,0,0,Italy,Serie C - Group A
+charts,oldTail,italy3b,515,153,True,True,0,0,0,0,0,0,0,False,0,0,0,0,0,0,Italy,Serie C - Group B
+charts,oldTail,japan1,336,90,True,True,0,0,0,0,0,0,0,False,0,0,0,0,0,0,Japan,J1 League
+charts,oldTail,japan2,780,200,True,True,0,0,0,0,0,0,0,False,0,0,0,0,0,0,Japan,J2 League
+charts,oldTail,korea1,368,99,True,True,0,0,0,0,0,0,0,False,0,0,0,0,0,0,South Korea,K League 1
+charts,oldTail,korea2,435,120,True,True,0,0,0,0,0,0,0,False,0,0,0,0,0,0,South Korea,K League 2
+charts,oldTail,kuwait,107,20,True,False,0,0,0,0,0,0,0,False,0,0,0,0,0,0,Kuwait,Premier League
+charts,oldTail,latvia,332,72,True,True,0,0,0,0,0,0,0,False,0,0,0,0,0,0,Latvia,Virsliga
+charts,oldTail,lithuania,331,91,True,True,0,0,0,0,0,0,0,False,0,0,0,0,0,0,Lithuania,A Lyga
+charts,oldTail,morocco,320,95,True,True,0,0,0,0,0,0,0,False,0,0,0,0,0,0,Morocco,Botola Pro
+charts,oldTail,national,765,200,True,True,0,0,0,0,0,0,0,False,0,0,0,0,0,0,England,National League
+charts,oldTail,north,756,173,True,True,0,0,0,0,0,0,0,False,0,0,0,0,0,0,England,National League North
+charts,oldTail,norway,437,89,True,True,0,0,0,0,0,0,0,False,0,0,0,0,0,0,Norway,Eliteserien
+charts,oldTail,poland1,416,119,True,True,0,0,0,0,0,0,0,False,0,0,0,0,0,0,Poland,Ekstraklasa
+charts,oldTail,poland2,413,107,True,True,0,0,0,0,0,0,0,False,0,0,0,0,0,0,Poland,Division 1
+charts,oldTail,portugal1,0,0,False,False,0,0,0,0,0,0,0,False,0,0,0,0,0,0,Portugal,Liga Portugal
+charts,oldTail,portugal2,387,106,True,True,0,0,0,0,0,0,0,False,0,0,0,0,0,0,Portugal,Liga Portugal 2
+charts,oldTail,premier,498,117,True,True,0,0,0,0,0,0,0,False,0,0,0,0,0,0,England,Premier League
+charts,oldTail,primera1,492,151,True,True,0,0,0,0,0,0,0,False,0,0,0,0,0,0,Spain,Primera RFEF - Group 1
+charts,oldTail,primera2,491,143,True,True,0,0,0,0,0,0,0,False,0,0,0,0,0,0,Spain,Primera RFEF - Group 2
+charts,oldTail,romania1,366,124,True,True,0,0,0,0,0,0,0,False,0,0,0,0,0,0,Romania,Liga 1
+charts,oldTail,russia,338,98,True,True,0,0,0,0,0,0,0,False,0,0,0,0,0,0,Russia,Premier League
+charts,oldTail,saudi1,369,85,True,True,0,0,0,0,0,0,0,False,0,0,0,0,0,0,Saudi Arabia,Saudi Professional League
+charts,oldTail,saudi2,370,101,True,True,0,0,0,0,0,0,0,False,0,0,0,0,0,0,Saudi Arabia,Division 1
+charts,oldTail,scot-champ,238,62,True,False,0,0,0,0,0,0,0,False,0,0,0,0,0,0,Scotland,Championship
+charts,oldTail,scot-premier,280,69,True,True,0,0,0,0,0,0,0,False,0,0,0,0,0,0,Scotland,Premiership
+charts,oldTail,scot1,241,58,True,False,0,0,0,0,0,0,0,False,0,0,0,0,0,0,Scotland,League One
+charts,oldTail,scot2,240,70,True,False,0,0,0,0,0,0,0,False,0,0,0,0,0,0,Scotland,League Two
+charts,oldTail,segunda1,399,119,True,True,0,0,0,0,0,0,0,False,0,0,0,0,0,0,Spain,Segunda Division B - Group 1
+charts,oldTail,segunda2,400,103,True,True,0,0,0,0,0,0,0,False,0,0,0,0,0,0,Spain,Segunda Division B - Group 2
+charts,oldTail,segunda3,397,110,True,True,0,0,0,0,0,0,0,False,0,0,0,0,0,0,Spain,Segunda Division B - Group 3
+charts,oldTail,segunda4,388,119,True,True,0,0,0,0,0,0,0,False,0,0,0,0,0,0,Spain,Segunda Division B - Group 4
+charts,oldTail,segunda5,394,102,True,True,0,0,0,0,0,0,0,False,0,0,0,0,0,0,Spain,Segunda Division B - Group 5
+charts,oldTail,serbia1,353,73,True,True,0,0,0,0,0,0,0,False,0,0,0,0,0,0,Serbia,Serbia
+charts,oldTail,slovenia1,240,63,True,False,0,0,0,0,0,0,0,False,0,0,0,0,0,0,Slovenia,Prva liga
+charts,oldTail,south,746,196,True,True,0,0,0,0,0,0,0,False,0,0,0,0,0,0,England,National League South
+charts,oldTail,spain1,505,143,True,True,0,0,0,0,0,0,0,False,0,0,0,0,0,0,Spain,La Liga
+charts,oldTail,spain2,616,181,True,True,0,0,0,0,0,0,0,False,0,0,0,0,0,0,Spain,La Liga2
+charts,oldTail,sweden1,440,94,True,True,0,0,0,0,0,0,0,False,0,0,0,0,0,0,Sweden,Allsvenskan
+charts,oldTail,sweden2,430,119,True,True,0,0,0,0,0,0,0,False,0,0,0,0,0,0,Sweden,Superettan
+charts,oldTail,swiss1,276,71,True,True,0,0,0,0,0,0,0,False,0,0,0,0,0,0,Switzerland,Super League
+charts,oldTail,swiss2,242,70,True,False,0,0,0,0,0,0,0,False,0,0,0,0,0,0,Switzerland,Challenge League
+charts,oldTail,thai1,313,83,True,True,0,0,0,0,0,0,0,False,0,0,0,0,0,0,Thailand,Thai League 1
+charts,oldTail,turkey1,479,119,True,True,0,0,0,0,0,0,0,False,0,0,0,0,0,0,Turkey,Super Lig
+charts,oldTail,turkey2,410,103,True,True,0,0,0,0,0,0,0,False,0,0,0,0,0,0,Turkey,1. Lig
+charts,oldTail,wbelgium1,112,11,False,False,0,0,0,0,0,0,0,False,0,0,0,0,0,0,Belgium,Super League Women
+charts,oldTail,wfrance1,162,27,True,False,0,0,0,0,0,0,0,False,0,0,0,0,0,0,France,Division 1 Women
+charts,oldTail,wgermany1,170,29,True,False,0,0,0,0,0,0,0,False,0,0,0,0,0,0,Germany,Frauen-Bundesliga
+charts,oldTail,wsweden,328,63,True,True,0,0,0,0,0,0,0,False,0,0,0,0,0,0,Sweden,Allsvenskan Women
+openfootball,stability,ar.1,0,0,False,False,240,175,0,175,51,12,57,True,26,4,4,31,0,0,,Argentina Primera Division
+openfootball,stability,at.1,453,123,True,True,98,98,98,0,40,16,27,False,0,0,0,0,0,0,,Österr. Bundesliga 2025/26
+openfootball,stability,at.2,96,21,False,False,112,112,0,112,35,13,22,True,0,0,0,0,0,0,,Österr. 2. Liga 2025/26
+openfootball,stability,au.1,29,8,False,False,109,109,0,109,61,17,30,True,0,0,0,0,0,0,,Australia | A-League 2024/25
+openfootball,stability,be.1,128,39,True,False,153,153,0,0,59,20,43,True,0,0,0,0,0,0,,Belgium First Division A 2025/26
+openfootball,stability,br.1,0,0,False,False,116,75,0,75,21,9,20,False,20,1,0,20,0,0,,Brasileiro Série A
+openfootball,stability,br.2,0,0,False,False,57,14,0,14,7,2,3,False,21,2,1,19,0,0,,Brasileiro Série B
+openfootball,stability,cn.1,0,0,False,False,79,39,0,39,14,6,8,False,16,8,7,9,0,0,,China | Super League
+openfootball,stability,co.1,0,0,False,False,167,120,0,120,54,11,37,True,19,7,7,14,0,0,,Colombia Primera A
+openfootball,stability,de.1,695,171,True,True,171,171,171,0,53,18,47,True,0,0,0,0,0,0,,Deutsche Bundesliga 2026/27
+openfootball,stability,de.2,689,176,True,True,153,153,153,0,48,17,40,True,0,0,0,0,0,0,,Deutsche 2. Bundesliga 2025/26
+openfootball,stability,dz.1,72,23,False,False,52,52,0,52,29,9,17,False,0,0,0,0,0,0,,Algeria | Ligue 1 2024/25
+openfootball,stability,eg.1,17,8,False,False,122,122,0,122,48,13,30,True,0,0,0,0,0,0,,Egypt | Premiership 2024/25
+openfootball,stability,en.1,870,199,True,True,192,192,192,0,60,19,41,True,0,0,0,0,0,0,,English Premier League 2026/27
+openfootball,stability,en.2,1287,335,True,True,272,272,272,0,65,20,69,True,0,0,0,0,0,0,,English Championship 2026/27
+openfootball,stability,en.3,204,47,True,False,288,288,0,0,41,18,70,True,0,0,0,0,0,0,,English League One 2025/26
+openfootball,stability,en.4,206,61,True,False,286,286,0,0,46,18,82,True,0,0,0,0,0,0,,English League Two 2025/26
+openfootball,stability,es.1,874,230,True,True,199,199,199,0,72,20,49,True,0,0,0,0,0,0,,Spain Primera División 2026/27
+openfootball,stability,es.2,180,50,True,False,224,224,0,0,82,21,61,True,0,0,0,0,0,0,,Spain Segunda División 2025/26
+openfootball,stability,fr.1,743,182,True,True,170,170,170,0,54,19,30,True,0,0,0,0,0,0,,French Ligue 1 2026/27
+openfootball,stability,fr.2,104,27,True,False,162,162,0,0,44,18,38,True,0,0,0,0,0,0,,French Ligue 2 2025/26
+openfootball,stability,gr.1,81,21,False,False,124,124,0,124,44,18,20,True,0,0,0,0,0,0,,Greek Super League 2025/26
+openfootball,stability,it.1,864,231,True,True,192,192,192,0,71,19,59,True,0,0,0,0,0,0,,Italian Serie A 2026/27
+openfootball,stability,it.2,145,54,True,False,187,187,0,0,48,19,60,True,0,0,0,0,0,0,,Italian Serie B 2025/26
+openfootball,stability,jp.1,0,0,False,False,136,89,0,89,19,8,22,False,20,6,4,17,0,0,,Japan | J1 League
+openfootball,stability,ma.1,88,25,False,False,72,72,0,72,29,11,24,False,0,0,0,0,0,0,,Morocco | Botola Pro 1 2024/25
+openfootball,stability,mls,0,0,False,False,164,95,0,95,14,8,19,False,15,9,9,36,0,0,,Major League Soccer
+openfootball,stability,mx.1,128,33,True,False,169,169,0,0,66,19,36,True,0,0,0,0,0,0,,Liga MX 2024/25
+openfootball,stability,nl.1,678,162,True,True,154,154,154,0,51,18,46,True,0,0,0,0,0,0,,Netherlands Eredivisie 2026/27
+openfootball,stability,pt.1,675,155,True,True,162,162,162,0,64,19,42,True,0,0,0,0,0,0,,Portuguese Primeira Liga 2026/27
+openfootball,stability,sco.1,86,17,False,False,112,112,0,112,37,17,22,True,0,0,0,0,0,0,,Scottish Premiership 2025/26
+openfootball,stability,tr.1,111,27,True,False,185,185,0,0,74,21,38,True,0,0,0,0,0,0,,Turkish Süper Lig 2025/26
+openfootball,oldHoldout,ar.1,0,0,False,False,0,0,0,0,0,0,0,False,0,0,0,0,0,0,,Argentina Primera Division
+openfootball,oldHoldout,at.1,453,123,True,True,71,67,67,0,25,12,15,False,0,2,2,0,0,0,,Österr. Bundesliga 2025/26
+openfootball,oldHoldout,at.2,96,21,False,False,96,82,0,82,32,12,29,False,0,6,6,2,0,0,,Österr. 2. Liga 2025/26
+openfootball,oldHoldout,au.1,29,8,False,False,0,0,0,0,0,0,0,False,0,0,0,0,0,0,,Australia | A-League 2024/25
+openfootball,oldHoldout,be.1,128,39,True,False,104,96,0,0,41,13,27,False,0,4,4,0,0,0,,Belgium First Division A 2025/26
+openfootball,oldHoldout,br.1,0,0,False,False,469,454,0,454,129,40,119,True,0,7,7,1,0,0,,Brasileiro Série A
+openfootball,oldHoldout,br.2,0,0,False,False,0,0,0,0,0,0,0,False,0,0,0,0,0,0,,Brasileiro Série B
+openfootball,oldHoldout,cn.1,0,0,False,False,0,0,0,0,0,0,0,False,0,0,0,0,0,0,,China | Super League
+openfootball,oldHoldout,co.1,0,0,False,False,0,0,0,0,0,0,0,False,0,0,0,0,0,0,,Colombia Primera A
+openfootball,oldHoldout,de.1,695,171,True,True,306,298,298,0,98,33,73,True,0,4,4,0,0,0,,Deutsche Bundesliga 2026/27
+openfootball,oldHoldout,de.2,689,176,True,True,99,85,85,0,33,11,18,False,0,6,6,2,0,0,,Deutsche 2. Bundesliga 2025/26
+openfootball,oldHoldout,dz.1,72,23,False,False,0,0,0,0,0,0,0,False,0,0,0,0,0,0,,Algeria | Ligue 1 2024/25
+openfootball,oldHoldout,eg.1,17,8,False,False,0,0,0,0,0,0,0,False,0,0,0,0,0,0,,Egypt | Premiership 2024/25
+openfootball,oldHoldout,en.1,870,199,True,True,380,369,369,0,113,36,102,True,0,5,5,1,0,0,,English Premier League 2026/27
+openfootball,oldHoldout,en.2,1287,335,True,True,556,537,537,0,117,38,142,True,0,7,7,5,0,0,,English Championship 2026/27
+openfootball,oldHoldout,en.3,204,47,True,False,184,160,0,0,29,20,37,True,0,10,10,4,0,0,,English League One 2025/26
+openfootball,oldHoldout,en.4,206,61,True,False,180,156,0,0,24,19,38,True,0,11,12,1,0,0,,English League Two 2025/26
+openfootball,oldHoldout,es.1,874,230,True,True,380,369,369,0,142,37,89,True,0,5,5,1,0,0,,Spain Primera División 2026/27
+openfootball,oldHoldout,es.2,180,50,True,False,131,106,0,0,44,13,29,True,0,11,11,3,0,0,,Spain Segunda División 2025/26
+openfootball,oldHoldout,fr.1,743,182,True,True,305,294,294,0,97,33,73,True,0,5,5,1,0,0,,French Ligue 1 2026/27
+openfootball,oldHoldout,fr.2,104,27,True,False,116,96,0,0,28,12,26,False,0,8,8,4,0,0,,French Ligue 2 2025/26
+openfootball,oldHoldout,gr.1,81,21,False,False,62,55,0,55,20,10,12,False,0,3,3,1,0,0,,Greek Super League 2025/26
+openfootball,oldHoldout,it.1,864,231,True,True,380,369,369,0,131,36,96,True,0,5,5,1,0,0,,Italian Serie A 2026/27
+openfootball,oldHoldout,it.2,145,54,True,False,309,285,0,0,60,27,91,True,0,10,10,4,0,0,,Italian Serie B 2025/26
+openfootball,oldHoldout,jp.1,0,0,False,False,0,0,0,0,0,0,0,False,0,0,0,0,0,0,,Japan | J1 League
+openfootball,oldHoldout,ma.1,88,25,False,False,0,0,0,0,0,0,0,False,0,0,0,0,0,0,,Morocco | Botola Pro 1 2024/25
+openfootball,oldHoldout,mls,0,0,False,False,0,0,0,0,0,0,0,False,0,0,0,0,0,0,,Major League Soccer
+openfootball,oldHoldout,mx.1,128,33,True,False,0,0,0,0,0,0,0,False,0,0,0,0,0,0,,Liga MX 2024/25
+openfootball,oldHoldout,nl.1,678,162,True,True,305,294,294,0,93,34,76,True,0,5,5,1,0,0,,Netherlands Eredivisie 2026/27
+openfootball,oldHoldout,pt.1,675,155,True,True,306,298,298,0,122,36,81,True,0,4,4,0,0,0,,Portuguese Primeira Liga 2026/27
+openfootball,oldHoldout,sco.1,86,17,False,False,63,56,0,56,23,11,20,False,0,3,3,1,0,0,,Scottish Premiership 2025/26
+openfootball,oldHoldout,tr.1,111,27,True,False,99,87,0,0,39,12,27,False,0,6,6,0,0,0,,Turkish Süper Lig 2025/26
+openfootball,oldTail,ar.1,0,0,False,False,0,0,0,0,0,0,0,False,0,0,0,0,0,0,,Argentina Primera Division
+openfootball,oldTail,at.1,453,123,True,True,0,0,0,0,0,0,0,False,0,0,0,0,0,0,,Österr. Bundesliga 2025/26
+openfootball,oldTail,at.2,96,21,False,False,0,0,0,0,0,0,0,False,0,0,0,0,0,0,,Österr. 2. Liga 2025/26
+openfootball,oldTail,au.1,29,8,False,False,0,0,0,0,0,0,0,False,0,0,0,0,0,0,,Australia | A-League 2024/25
+openfootball,oldTail,be.1,128,39,True,False,0,0,0,0,0,0,0,False,0,0,0,0,0,0,,Belgium First Division A 2025/26
+openfootball,oldTail,br.1,0,0,False,False,72,72,0,72,22,7,18,False,0,0,0,0,0,0,,Brasileiro Série A
+openfootball,oldTail,br.2,0,0,False,False,0,0,0,0,0,0,0,False,0,0,0,0,0,0,,Brasileiro Série B
+openfootball,oldTail,cn.1,0,0,False,False,0,0,0,0,0,0,0,False,0,0,0,0,0,0,,China | Super League
+openfootball,oldTail,co.1,0,0,False,False,0,0,0,0,0,0,0,False,0,0,0,0,0,0,,Colombia Primera A
+openfootball,oldTail,de.1,695,171,True,True,36,25,25,0,11,4,4,False,0,5,5,1,0,0,,Deutsche Bundesliga 2026/27
+openfootball,oldTail,de.2,689,176,True,True,0,0,0,0,0,0,0,False,0,0,0,0,0,0,,Deutsche 2. Bundesliga 2025/26
+openfootball,oldTail,dz.1,72,23,False,False,0,0,0,0,0,0,0,False,0,0,0,0,0,0,,Algeria | Ligue 1 2024/25
+openfootball,oldTail,eg.1,17,8,False,False,0,0,0,0,0,0,0,False,0,0,0,0,0,0,,Egypt | Premiership 2024/25
+openfootball,oldTail,en.1,870,199,True,True,50,39,39,0,15,5,14,False,0,5,5,1,0,0,,English Premier League 2026/27
+openfootball,oldTail,en.2,1287,335,True,True,95,72,72,0,18,6,20,False,0,10,10,3,0,0,,English Championship 2026/27
+openfootball,oldTail,en.3,204,47,True,False,0,0,0,0,0,0,0,False,0,0,0,0,0,0,,English League One 2025/26
+openfootball,oldTail,en.4,206,61,True,False,0,0,0,0,0,0,0,False,0,0,0,0,0,0,,English League Two 2025/26
+openfootball,oldTail,es.1,874,230,True,True,69,58,58,0,29,6,13,False,0,5,5,1,0,0,,Spain Primera División 2026/27
+openfootball,oldTail,es.2,180,50,True,False,0,0,0,0,0,0,0,False,0,0,0,0,0,0,,Spain Segunda División 2025/26
+openfootball,oldTail,fr.1,743,182,True,True,45,37,37,0,16,5,9,False,0,4,4,0,0,0,,French Ligue 1 2026/27
+openfootball,oldTail,fr.2,104,27,True,False,0,0,0,0,0,0,0,False,0,0,0,0,0,0,,French Ligue 2 2025/26
+openfootball,oldTail,gr.1,81,21,False,False,0,0,0,0,0,0,0,False,0,0,0,0,0,0,,Greek Super League 2025/26
+openfootball,oldTail,it.1,864,231,True,True,50,39,39,0,15,5,7,False,0,5,5,1,0,0,,Italian Serie A 2026/27
+openfootball,oldTail,it.2,145,54,True,False,0,0,0,0,0,0,0,False,0,0,0,0,0,0,,Italian Serie B 2025/26
+openfootball,oldTail,jp.1,0,0,False,False,0,0,0,0,0,0,0,False,0,0,0,0,0,0,,Japan | J1 League
+openfootball,oldTail,ma.1,88,25,False,False,0,0,0,0,0,0,0,False,0,0,0,0,0,0,,Morocco | Botola Pro 1 2024/25
+openfootball,oldTail,mls,0,0,False,False,0,0,0,0,0,0,0,False,0,0,0,0,0,0,,Major League Soccer
+openfootball,oldTail,mx.1,128,33,True,False,0,0,0,0,0,0,0,False,0,0,0,0,0,0,,Liga MX 2024/25
+openfootball,oldTail,nl.1,678,162,True,True,63,51,51,0,21,7,14,False,0,6,6,0,0,0,,Netherlands Eredivisie 2026/27
+openfootball,oldTail,pt.1,675,155,True,True,62,55,55,0,26,7,16,False,0,3,3,1,0,0,,Portuguese Primeira Liga 2026/27
+openfootball,oldTail,sco.1,86,17,False,False,0,0,0,0,0,0,0,False,0,0,0,0,0,0,,Scottish Premiership 2025/26
+openfootball,oldTail,tr.1,111,27,True,False,0,0,0,0,0,0,0,False,0,0,0,0,0,0,,Turkish Süper Lig 2025/26
+openligadb,withPrior,germany-north,435,103,True,True,43,43,43,0,6,6,13,False,0,0,0,0,0,0,Germany,Regionalliga North
+openligadb,withPrior,germany1,397,100,True,True,63,63,63,0,21,7,14,False,0,0,0,0,0,0,Germany,Bundesliga
+openligadb,withPrior,germany2,402,105,True,True,63,63,63,0,21,7,15,False,0,0,0,0,0,0,Germany,2. Bundesliga
+openligadb,withPrior,germany3,507,134,True,True,70,70,70,0,21,7,11,False,0,0,0,0,0,0,Germany,3. Liga
+openligadb,withPrior,holland1,407,95,True,True,61,49,49,0,16,7,10,False,0,6,6,0,0,0,Netherlands,Eredivisie
+openligadb,withPrior,wgermany1,170,29,True,False,36,36,0,0,21,8,5,False,0,0,0,0,0,0,Germany,Frauen-Bundesliga
+openligadb,currentOnly,germany-north,435,103,True,True,43,43,43,0,6,6,13,False,0,0,0,0,0,0,Germany,Regionalliga North
+openligadb,currentOnly,germany1,397,100,True,True,63,63,63,0,21,7,14,False,0,0,0,0,0,0,Germany,Bundesliga
+openligadb,currentOnly,germany2,402,105,True,True,63,63,63,0,21,7,15,False,0,0,0,0,0,0,Germany,2. Bundesliga
+openligadb,currentOnly,germany3,507,134,True,True,70,70,70,0,21,7,11,False,0,0,0,0,0,0,Germany,3. Liga
+openligadb,currentOnly,holland1,407,95,True,True,61,24,24,0,7,3,4,False,37,0,0,0,0,0,Netherlands,Eredivisie
+openligadb,currentOnly,wgermany1,170,29,True,False,36,36,0,0,21,8,5,False,0,0,0,0,0,0,Germany,Frauen-Bundesliga
+openligadb,priorOnCommon,germany-north,435,103,True,True,43,43,43,0,6,6,13,False,0,0,0,0,0,0,Germany,Regionalliga North
+openligadb,priorOnCommon,germany1,397,100,True,True,63,63,63,0,21,7,14,False,0,0,0,0,0,0,Germany,Bundesliga
+openligadb,priorOnCommon,germany2,402,105,True,True,63,63,63,0,21,7,15,False,0,0,0,0,0,0,Germany,2. Bundesliga
+openligadb,priorOnCommon,germany3,507,134,True,True,70,70,70,0,21,7,11,False,0,0,0,0,0,0,Germany,3. Liga
+openligadb,priorOnCommon,holland1,407,95,True,True,24,24,24,0,7,3,4,False,0,0,0,0,0,0,Netherlands,Eredivisie
+openligadb,priorOnCommon,wgermany1,170,29,True,False,36,36,0,0,21,8,5,False,0,0,0,0,0,0,Germany,Frauen-Bundesliga
