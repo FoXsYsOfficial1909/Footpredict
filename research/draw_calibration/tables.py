@@ -12,7 +12,7 @@ from .historical import FROZEN, frozen
 from .metrics import BROAD, MATCHED, METRICS
 from .models import shifts
 from .overlap import OVERLAP_SHA
-from .verify import read_reports, ORDER
+from .verify import read_reports, ORDER, scheduled
 
 SOURCES = {'charts':'Football Charts','openfootball':'OpenFootball','openligadb':'OpenLigaDB'}
 TITLES = dict(stability='Январь–июнь 2025', oldHoldout='Июль 2025 — июль 2026',
@@ -81,12 +81,13 @@ def division(code,metadata):
 
 def late_coverage(report):
     entries = []
+    schedule = scheduled()
     for code,v in report['coverage'].items():
         checks = v['sourceCheck']
         early = report['overlap'][code]
         prior,current = v['withPrior'],v['currentOnly']
         phases = report['periods']
-        entries.append(dict(league=code, recorded=v['recorded'], duplicates=v['duplicates'],
+        entries.append(dict(league=code, season_recorded=v['recorded'], **schedule[code],duplicates=v['duplicates'],
             cross_checked=checks['pairs'], disputed=v['disputed'], prior=v['prior'],
             before_embargo=early['before'], known=early['reviewed'], excluded=early['excluded'],
             targets=early['targets'], delayed_targets=prior['delayedTargets'],

@@ -11,6 +11,7 @@ from urllib.parse import quote
 
 from research.league_audit.report import write_json
 from . import PLAN, REPORT, verified
+from .overlap import BOUNDS, OVERLAP_SHA
 
 SCHEDULES = {
     'bl1':(4937,'germany1'), 'bl2':(4938,'germany2'), 'bl3':(4939,'germany3'),
@@ -116,13 +117,24 @@ def project(games, shortcut):
     return stats,rows
 
 
+def late_counts(games, entries):
+    """Count scheduled but unscored rows too, before the two duplicate exclusions."""
+    selected = [g for g in games if BOUNDS[0]<=g['matchDateTimeUTC'][:10]<BOUNDS[1]]
+    finished = sum(g['matchIsFinished'] is True for g in selected)
+    recorded = sum(BOUNDS[0]<=row[3][:10]<BOUNDS[1] for row in entries)
+    if not 0<=recorded<=finished:
+        raise ValueError('Impossible match count')
+    return dict(scheduled=len(selected),unfinished=len(selected)-finished,
+                invalid=finished-recorded,recorded=recorded)
+
+
 def archive(root, output):
     output.mkdir(parents=True,exist_ok=True)
     sources = root/'openligadb'
     catalog = (sources/'getavailableleagues.json').read_bytes()
     known = {(r['leagueShortcut'],r['leagueId']) for r in json.loads(catalog)
              if str(r['leagueSeason'])=='2026' and r['sport']['sportName']=='Fußball'}
-    entries, stats = [], {}
+    entries, stats, late = [], {}, {}
     for code,(league_id,_) in SCHEDULES.items():
         if (code,league_id) not in known:
             raise ValueError('Unknown schedule')
@@ -132,8 +144,11 @@ def archive(root, output):
         if (sha256(raw).hexdigest()!=meta['sha256'] or
                 meta['url']!='https://api.openligadb.de/getmatchdata/'+quote(code)+'/2026'):
             raise ValueError('Wrong input snapshot')
-        info,rows = project(json.loads(raw),code)
+        games = json.loads(raw)
+        info,rows = project(games,code)
         stats[code] = {**info,**meta}
+        if code in ACTIVE:
+            late[info['league']] = late_counts(games,rows)
         entries.extend(rows)
     projection = output/'regulation.csv'
     with projection.open('w',encoding='utf-8',newline='') as f:
@@ -144,6 +159,8 @@ def archive(root, output):
                     catalogSha256=sha256(catalog).hexdigest(),national=inventory_national(root/'openfootball'),
                     csvSha256=sha256(projection.read_bytes()).hexdigest())
     write_json(output/'inputs.json',manifest)
+    write_json(output/'late-window.json',dict(inputSha256=sha256((output/'inputs.json').read_bytes()).hexdigest(),
+               bounds=BOUNDS, overlapSha256=OVERLAP_SHA, schedules=late))
 
 
 if __name__=='__main__':

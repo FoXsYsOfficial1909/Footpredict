@@ -20,6 +20,7 @@ REPORT_HASHES = {
     'openfootball':'b5af51b65856d0125ea7ffe0d2df4536005914d206154fb20c676ef729e16e9f',
     'openligadb':'6d3c86aaa39f8da4df6c557e43b69f26b3e8c5270181ae83da525baa42702fa6',
 }
+LATE_WINDOW = '4d9be69e7f2d8bbec5d7593daef9a4117d809aa1a05773a0ff175d04ed6b5737'
 
 
 def near(left,right):
@@ -127,8 +128,18 @@ def calendars():
             for code in sorted(CATALOG.values())}
 
 
+def scheduled():
+    data = json.loads(verified(REPORT/'openligadb/late-window.json',LATE_WINDOW))
+    require(data['inputSha256']==INPUTS_SHA and data['overlapSha256']==OVERLAP_SHA and
+            data['bounds']==BOUNDS and set(data['schedules'])==set(CATALOG.values()),
+            'Wrong schedule provenance')
+    return data['schedules']
+
+
 def check_transfer(data):
     groups = calendars()
+    calendar = scheduled()
+    raw_rows = projected()
     require(data['inputsSha256']==INPUTS_SHA and data['linksSha256']==LINKS_SHA and
             data['overlapSha256']==OVERLAP_SHA and data['outsideKnownProjectTargets'] and
             not data['independentConfirmation'] and data['previouslyReviewed'] and
@@ -139,6 +150,12 @@ def check_transfer(data):
     for code,g in groups.items():
         coverage = data['coverage'][code]
         checks = coverage['sourceCheck']
+        counts = calendar[code]
+        require(counts['scheduled']==counts['unfinished']+counts['invalid']+counts['recorded'] and
+                counts['recorded']==sum(r['league']==code and BOUNDS[0]<=r['date']<BOUNDS[1]
+                                        for r in raw_rows) and
+                counts['recorded']==data['overlap'][code]['targets']+coverage['duplicates'],
+                'Unexplained late schedule exclusion')
         require(checks['unmatched']==checks['conflicts']==checks['ambiguous']==coverage['disputed']==0 and
                 len(g['current'])==coverage['current']==coverage['recorded']-coverage['duplicates'] and
                 digest(g['current'])==coverage['currentSha256'], 'Changed transfer calendar')

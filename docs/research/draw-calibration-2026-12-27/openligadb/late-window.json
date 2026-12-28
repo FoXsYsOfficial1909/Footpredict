@@ -1,0 +1,46 @@
+{
+  "bounds": [
+    "2026-10-27",
+    "2026-12-27"
+  ],
+  "inputSha256": "791eb59946819435787162c41f25b630ce18ad0ef6f207a0c365bcfb2603c19d",
+  "overlapSha256": "f0ee55766892cd78c28dda8b66e4714c5c4fed110c48c3ce66cebc989b4cf19a",
+  "schedules": {
+    "germany-north": {
+      "invalid": 0,
+      "recorded": 45,
+      "scheduled": 55,
+      "unfinished": 10
+    },
+    "germany1": {
+      "invalid": 0,
+      "recorded": 63,
+      "scheduled": 63,
+      "unfinished": 0
+    },
+    "germany2": {
+      "invalid": 0,
+      "recorded": 63,
+      "scheduled": 63,
+      "unfinished": 0
+    },
+    "germany3": {
+      "invalid": 0,
+      "recorded": 70,
+      "scheduled": 70,
+      "unfinished": 0
+    },
+    "holland1": {
+      "invalid": 0,
+      "recorded": 61,
+      "scheduled": 61,
+      "unfinished": 0
+    },
+    "wgermany1": {
+      "invalid": 0,
+      "recorded": 36,
+      "scheduled": 36,
+      "unfinished": 0
+    }
+  }
+}

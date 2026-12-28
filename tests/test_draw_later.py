@@ -5,7 +5,7 @@ import json
 from unittest import TestCase
 
 from research.draw_calibration import PLAN, REPORT
-from research.draw_calibration.archive import end_score
+from research.draw_calibration.archive import end_score, late_counts
 from research.draw_calibration.linkage import projected, duplicates, disagreements, upper_time
 from research.draw_calibration.later import verify
 from research.draw_calibration.overlap import BOUNDS, OBSERVED, REVIEW, check_window, target
@@ -17,6 +17,15 @@ def row(identity, day, home, away, score, round_id=1):
 
 
 class LateSources(TestCase):
+    def test_schedule_covers_unfinished_and_invalid_without_labeling_missing_results(self):
+        games = [dict(matchDateTimeUTC=day+'T15:00:00Z',matchIsFinished=finished) for day,finished in
+                 [('2026-10-26',True),('2026-10-27',False),('2026-12-22',True),
+                  ('2026-12-26',True),('2026-12-27',True)]]
+        rows = [(1,12,1,games[i]['matchDateTimeUTC']) for i in (0,2,4)]
+        self.assertEqual(late_counts(games,rows),dict(scheduled=3,unfinished=1,invalid=1,recorded=1))
+        with self.assertRaisesRegex(ValueError,'Impossible'):
+            late_counts(games,rows*3)
+
     def test_regulation_only_and_no_inferred_or_disputed_scores(self):
         final = dict(resultTypeKind='After90Minutes',resultTypeID=2,pointsTeam1=1,pointsTeam2=0)
         game = dict(matchIsFinished=True,matchResults=[final])
