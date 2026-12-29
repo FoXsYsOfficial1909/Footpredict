@@ -131,7 +131,7 @@
   "latestCheck": {
     "schemaVersion": 1,
     "protocol": "continuous-training-1",
-    "checkedAt": "2026-12-29T07:41:22.044355+00:00",
+    "checkedAt": "2026-12-29T20:29:07.466078+00:00",
     "asOf": "2026-12-29",
     "league": "PL",
     "division": "E0",
@@ -141,13 +141,13 @@
     "inputMatches": 4350,
     "trainingCutoffExclusive": "2026-12-28",
     "latestInputMatch": "2026-12-27",
-    "status": "trained",
+    "status": "unchanged",
     "modelSha256": "6955b4e16746a57e6ba7fe5be41afe06ad8175140f28f328e9313ff9f0fea89d",
-    "reason": "inputs_settings_code_or_daily_cutoff_changed",
+    "reason": "inputs_and_daily_cutoff_unchanged",
     "repository": "FoXsYsOfficial1909/Footpredict",
-    "runId": "52474770943",
+    "runId": "52607176393",
     "runAttempt": "1",
     "sourceCommit": "e4469d0994817436814f68781d2d789b0b6326c1",
-    "runUrl": "https://github.com/FoXsYsOfficial1909/Footpredict/actions/runs/52474770943"
+    "runUrl": "https://github.com/FoXsYsOfficial1909/Footpredict/actions/runs/52607176393"
   }
 }
