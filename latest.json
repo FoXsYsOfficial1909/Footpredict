@@ -2,22 +2,22 @@
   "schemaVersion": 1,
   "latestAttempt": {
     "schemaVersion": 1,
-    "generatedAt": "2026-12-28T08:49:33.599317Z",
+    "generatedAt": "2026-12-29T08:49:10.520957Z",
     "status": "stale",
     "dataStatus": "stale",
     "normalizedMatchesSha256": "4fc439e87c145c44bd0d970c8ccb2339be91b0a64d360285c3716097d0254153",
     "lastSuccessfulAcceptedAt": "2026-11-06T04:05:14.787131Z",
     "lastSuccessfulAvailable": true,
     "dataLastMatchDate": "2026-10-25",
-    "dataAgeDays": 64,
+    "dataAgeDays": 65,
     "retainedPreviousSnapshot": true,
     "newMatchesAdded": 0,
     "coverage": {
       "season": 2026,
-      "completedMatches": 160,
+      "completedMatches": 170,
       "matchedXg": 80,
-      "missingXg": 80,
-      "latestResultDate": "2026-12-21",
+      "missingXg": 90,
+      "latestResultDate": "2026-12-27",
       "latestXgDate": "2026-10-25",
       "missingFixtures": [
         {
@@ -419,6 +419,56 @@
           "date": "2026-12-21",
           "home": "Chelsea",
           "away": "Aston Villa"
+        },
+        {
+          "date": "2026-12-26",
+          "home": "Aston Villa",
+          "away": "Leeds"
+        },
+        {
+          "date": "2026-12-26",
+          "home": "Everton",
+          "away": "Sunderland"
+        },
+        {
+          "date": "2026-12-26",
+          "home": "Fulham",
+          "away": "Brighton"
+        },
+        {
+          "date": "2026-12-26",
+          "home": "Hull",
+          "away": "Liverpool"
+        },
+        {
+          "date": "2026-12-26",
+          "home": "Ipswich",
+          "away": "Brentford"
+        },
+        {
+          "date": "2026-12-26",
+          "home": "Newcastle",
+          "away": "Man City"
+        },
+        {
+          "date": "2026-12-26",
+          "home": "Tottenham",
+          "away": "Bournemouth"
+        },
+        {
+          "date": "2026-12-27",
+          "home": "Coventry",
+          "away": "Chelsea"
+        },
+        {
+          "date": "2026-12-27",
+          "home": "Crystal Palace",
+          "away": "Arsenal"
+        },
+        {
+          "date": "2026-12-27",
+          "home": "Man United",
+          "away": "Nott'm Forest"
         }
       ]
     },
@@ -714,10 +764,10 @@
       },
       {
         "season": 2026,
-        "rows": 160,
-        "sha256": "388aab6c8aa8ad2b4babc7974298ce110550bbb7217882b21230683d573e04e5",
-        "shotsRows": 160,
-        "xgRows": 160,
+        "rows": 170,
+        "sha256": "2125c884226e88408e7c1f8f7878bcf44c5ce3dfc7575193ba151ec881f0e336",
+        "shotsRows": 170,
+        "xgRows": 170,
         "invalidStatisticsRows": 0,
         "source": "https://www.football-data.co.uk/mmz4281/2627/E0.csv"
       }
@@ -727,10 +777,10 @@
     "promotedToDefault": false,
     "repository": "FoXsYsOfficial1909/Footpredict",
     "sourceCommit": "e4469d0994817436814f68781d2d789b0b6326c1",
-    "runId": "52260030364",
+    "runId": "52484941017",
     "runAttempt": "1",
-    "runUrl": "https://github.com/FoXsYsOfficial1909/Footpredict/actions/runs/52260030364",
-    "reportUrl": "https://raw.githubusercontent.com/FoXsYsOfficial1909/Footpredict/xg-data-reports/runs/52260030364-1.json"
+    "runUrl": "https://github.com/FoXsYsOfficial1909/Footpredict/actions/runs/52484941017",
+    "reportUrl": "https://raw.githubusercontent.com/FoXsYsOfficial1909/Footpredict/xg-data-reports/runs/52484941017-1.json"
   },
   "lastAccepted": {
     "schemaVersion": 1,
