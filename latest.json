@@ -4,14 +4,14 @@
   "latestAttempt": {
     "schemaVersion": 1,
     "protocol": "automatic-experiments-1",
-    "status": "unchanged",
-    "generatedAt": "2026-12-31T08:34:54.784652+00:00",
-    "evaluatedAt": "2026-12-29T07:41:57.866070+00:00",
-    "inputFingerprint": "7e2a820d65eca7a6669acd4809d4957183fde3085c35056a9dd3f61d34c73fcb",
-    "dataSha256": "e1e10ef6e066f6ce1aad775b0d15c4009f62c22a3fef0781f14b7fcd1c9e4804",
+    "status": "success",
+    "generatedAt": "2026-12-31T20:14:10.186820+00:00",
+    "evaluatedAt": "2026-12-31T20:14:10.186820+00:00",
+    "inputFingerprint": "8eb28a329d7c897872175309e1bb8d66565d174b131bc4d44ba2d6bbb14b6604",
+    "dataSha256": "1840c2ab3c86b10886b3c44c6bea5dabf3e2c83fa3c81c12e9f22f96d2e6bce3",
     "planSha256": "3f419f00e4084dda224fad419f4add21afe151dee14cdcbeff0c50fc3a42fd78",
     "codeSha256": "a7afbee42a7e473e079d7f7e17b6a151d9b158e004c7b622a49c4be049e32914",
-    "evaluationCutoffExclusive": "2026-12-28",
+    "evaluationCutoffExclusive": "2026-12-30",
     "selection": {
       "baseline": {
         "n": 736,
@@ -56,18 +56,18 @@
         }
       ],
       "chosen": null,
-      "inputFingerprint": "7e2a820d65eca7a6669acd4809d4957183fde3085c35056a9dd3f61d34c73fcb",
+      "inputFingerprint": "8eb28a329d7c897872175309e1bb8d66565d174b131bc4d44ba2d6bbb14b6604",
       "planSha256": "3f419f00e4084dda224fad419f4add21afe151dee14cdcbeff0c50fc3a42fd78",
       "codeSha256": "a7afbee42a7e473e079d7f7e17b6a151d9b158e004c7b622a49c4be049e32914",
       "auditComputedAfterSelection": true
     },
     "sourceFreshness": {
       "season": 2026,
-      "completedMatches": 170,
+      "completedMatches": 180,
       "matchedXg": 80,
-      "missingXg": 90,
+      "missingXg": 100,
       "latestXgDate": "2026-10-25",
-      "latestResultDate": "2026-12-27",
+      "latestResultDate": "2026-12-30",
       "dataAgeDays": 67,
       "incomplete": true,
       "sourceStatus": "stale",
@@ -76,11 +76,11 @@
       "cohortCutoffExclusive": "2026-12-30",
       "eligibleForEvaluation": {
         "season": 2026,
-        "completedMatches": 170,
+        "completedMatches": 173,
         "matchedXg": 80,
-        "missingXg": 90,
+        "missingXg": 93,
         "latestXgDate": "2026-10-25",
-        "latestResultDate": "2026-12-27",
+        "latestResultDate": "2026-12-29",
         "dataAgeDays": 67,
         "incomplete": true
       }
@@ -188,10 +188,10 @@
         },
         {
           "season": 2026,
-          "rows": 170,
-          "sha256": "2125c884226e88408e7c1f8f7878bcf44c5ce3dfc7575193ba151ec881f0e336",
-          "shotsRows": 170,
-          "xgRows": 170,
+          "rows": 180,
+          "sha256": "7e6f8debef4dd8bd4b368e81e485e163b89f7b40ad316f304a11df77395e8236",
+          "shotsRows": 180,
+          "xgRows": 180,
           "invalidStatisticsRows": 0,
           "source": "https://www.football-data.co.uk/mmz4281/2627/E0.csv"
         }
@@ -200,7 +200,7 @@
       "join": {
         "source": "Validated Understat match observations",
         "providerMixing": false,
-        "referenceMatches": 4350,
+        "referenceMatches": 4360,
         "archiveMatches": 2740,
         "matched": 2740,
         "unmatchedArchiveMatches": 0,
@@ -273,9 +273,9 @@
             "scoreConflicts": 0
           },
           "2026": {
-            "referenceMatches": 170,
+            "referenceMatches": 180,
             "matched": 80,
-            "missing": 90,
+            "missing": 100,
             "scoreConflicts": 0
           }
         },
@@ -285,7 +285,7 @@
       "xgSource": {
         "schemaVersion": 1,
         "normalizedMatchesSha256": "4fc439e87c145c44bd0d970c8ccb2339be91b0a64d360285c3716097d0254153",
-        "preparedAt": "2026-12-31T08:34:54.471426+00:00",
+        "preparedAt": "2026-12-31T20:14:09.800154+00:00",
         "sourceUrl": "https://raw.githubusercontent.com/FoXsYsOfficial1909/Footpredict/xg-data-reports/datasets/4fc439e87c145c44bd0d970c8ccb2339be91b0a64d360285c3716097d0254153.json",
         "sourceReportSha256": "78ca1e888e5dbd4be39bbac70c529eaa4b756639391cd96e89129cc402cae6cb",
         "acceptedSource": {
@@ -383,9 +383,9 @@
           "dataLastMatchDate": "2026-10-25",
           "dataAgeDays": 67,
           "season": 2026,
-          "completedMatches": 170,
+          "completedMatches": 180,
           "matchedXg": 80,
-          "missingXg": 90,
+          "missingXg": 100,
           "status": "stale"
         },
         "referenceSources": [
@@ -614,10 +614,10 @@
             "division": "E0",
             "league": "PL",
             "url": "https://www.football-data.co.uk/mmz4281/2627/E0.csv",
-            "sha256": "2125c884226e88408e7c1f8f7878bcf44c5ce3dfc7575193ba151ec881f0e336",
-            "rows": 170,
+            "sha256": "7e6f8debef4dd8bd4b368e81e485e163b89f7b40ad316f304a11df77395e8236",
+            "rows": 180,
             "first_date": "2026-08-21",
-            "last_date": "2026-12-27",
+            "last_date": "2026-12-30",
             "used_columns": [
               "Div",
               "Date",
@@ -633,7 +633,7 @@
         "join": {
           "source": "Validated Understat match observations",
           "providerMixing": false,
-          "referenceMatches": 4350,
+          "referenceMatches": 4360,
           "archiveMatches": 2740,
           "matched": 2740,
           "unmatchedArchiveMatches": 0,
@@ -706,9 +706,9 @@
               "scoreConflicts": 0
             },
             "2026": {
-              "referenceMatches": 170,
+              "referenceMatches": 180,
               "matched": 80,
-              "missing": 90,
+              "missing": 100,
               "scoreConflicts": 0
             }
           },
@@ -716,9 +716,9 @@
           "excludedNearDateCandidates": []
         },
         "promotedToDefault": false,
-        "referenceSnapshotSha256": "05e4525cf31147b3d11f7659e13b2534289c68a183ab79a09696028be6db8978",
-        "referenceSnapshotUncompressedSha256": "679dfa64454a0d98d4c7ae3986563e1a14cb3fb218540f67b66fde58b8b20c0c",
-        "referenceSnapshotRows": 4350
+        "referenceSnapshotSha256": "8da18c7b7c01d93644123501820b1d970084fdf0cd34b9a8a24a9043baa2aadf",
+        "referenceSnapshotUncompressedSha256": "ccc3294229b89547a4478651c4f339a5851bf814c908e93bad3a0ff9d2aec251",
+        "referenceSnapshotRows": 4360
       }
     },
     "promotedToDefault": false,
@@ -831,19 +831,19 @@
       }
     },
     "recentMonitoring": {
-      "commonMatches": 159,
-      "targets": 170,
+      "commonMatches": 162,
+      "targets": 173,
       "metrics": {
         "baseline": {
-          "n": 159,
-          "brier": 0.6201867929243315,
-          "logloss": 1.0306028373373213,
-          "accuracy": 0.48427672955974843
+          "n": 162,
+          "brier": 0.6230198967195948,
+          "logloss": 1.034506292447069,
+          "accuracy": 0.47530864197530864
         }
       },
       "errorAnalysis": {
-        "commonMatches": 159,
-        "incorrectTopOutcomes": 82,
+        "commonMatches": 162,
+        "incorrectTopOutcomes": 85,
         "confusionMatrix": {
           "labels": [
             "home",
@@ -856,7 +856,7 @@
             [
               58,
               34,
-              25
+              26
             ],
             [
               0,
@@ -865,7 +865,7 @@
             ],
             [
               9,
-              14,
+              16,
               19
             ]
           ]
@@ -936,32 +936,32 @@
       }
     },
     "cacheStats": {
-      "hits": 0,
-      "misses": 0,
+      "hits": 2830,
+      "misses": 3,
       "corrupt": 0,
-      "fits": 0
+      "fits": 1
     },
-    "durationSeconds": 0.1718157849999784,
+    "durationSeconds": 8.416929495999995,
     "repository": "FoXsYsOfficial1909/Footpredict",
-    "runId": "52932336318",
+    "runId": "53031485027",
     "runAttempt": "1",
     "sourceCommit": "e4469d0994817436814f68781d2d789b0b6326c1",
-    "runUrl": "https://github.com/FoXsYsOfficial1909/Footpredict/actions/runs/52932336318",
-    "artifactsUrl": "https://github.com/FoXsYsOfficial1909/Footpredict/actions/runs/52932336318#artifacts",
-    "reportSha256": "8ab970d9cf7b286d5a302218bebf37ce266021f73e053bd186678d9600e6cdbe",
-    "reportUrl": "https://raw.githubusercontent.com/FoXsYsOfficial1909/Footpredict/experiment-reports/reports/8ab970d9cf7b286d5a302218bebf37ce266021f73e053bd186678d9600e6cdbe.json"
+    "runUrl": "https://github.com/FoXsYsOfficial1909/Footpredict/actions/runs/53031485027",
+    "artifactsUrl": "https://github.com/FoXsYsOfficial1909/Footpredict/actions/runs/53031485027#artifacts",
+    "reportSha256": "a883e0f9461f290613dade65cead491cb793e8d6f0a0b01c0a3d09583bbc6513",
+    "reportUrl": "https://raw.githubusercontent.com/FoXsYsOfficial1909/Footpredict/experiment-reports/reports/a883e0f9461f290613dade65cead491cb793e8d6f0a0b01c0a3d09583bbc6513.json"
   },
   "latestSuccessful": {
     "schemaVersion": 1,
     "protocol": "automatic-experiments-1",
     "status": "success",
-    "generatedAt": "2026-12-29T07:41:57.866070+00:00",
-    "evaluatedAt": "2026-12-29T07:41:57.866070+00:00",
-    "inputFingerprint": "7e2a820d65eca7a6669acd4809d4957183fde3085c35056a9dd3f61d34c73fcb",
-    "dataSha256": "e1e10ef6e066f6ce1aad775b0d15c4009f62c22a3fef0781f14b7fcd1c9e4804",
+    "generatedAt": "2026-12-31T20:14:10.186820+00:00",
+    "evaluatedAt": "2026-12-31T20:14:10.186820+00:00",
+    "inputFingerprint": "8eb28a329d7c897872175309e1bb8d66565d174b131bc4d44ba2d6bbb14b6604",
+    "dataSha256": "1840c2ab3c86b10886b3c44c6bea5dabf3e2c83fa3c81c12e9f22f96d2e6bce3",
     "planSha256": "3f419f00e4084dda224fad419f4add21afe151dee14cdcbeff0c50fc3a42fd78",
     "codeSha256": "a7afbee42a7e473e079d7f7e17b6a151d9b158e004c7b622a49c4be049e32914",
-    "evaluationCutoffExclusive": "2026-12-28",
+    "evaluationCutoffExclusive": "2026-12-30",
     "selection": {
       "baseline": {
         "n": 736,
@@ -1006,32 +1006,32 @@
         }
       ],
       "chosen": null,
-      "inputFingerprint": "7e2a820d65eca7a6669acd4809d4957183fde3085c35056a9dd3f61d34c73fcb",
+      "inputFingerprint": "8eb28a329d7c897872175309e1bb8d66565d174b131bc4d44ba2d6bbb14b6604",
       "planSha256": "3f419f00e4084dda224fad419f4add21afe151dee14cdcbeff0c50fc3a42fd78",
       "codeSha256": "a7afbee42a7e473e079d7f7e17b6a151d9b158e004c7b622a49c4be049e32914",
       "auditComputedAfterSelection": true
     },
     "sourceFreshness": {
       "season": 2026,
-      "completedMatches": 170,
+      "completedMatches": 180,
       "matchedXg": 80,
-      "missingXg": 90,
+      "missingXg": 100,
       "latestXgDate": "2026-10-25",
-      "latestResultDate": "2026-12-27",
-      "dataAgeDays": 65,
+      "latestResultDate": "2026-12-30",
+      "dataAgeDays": 67,
       "incomplete": true,
       "sourceStatus": "stale",
-      "sourceCheckedAt": "2026-12-28T08:49:33.599317Z",
+      "sourceCheckedAt": "2026-12-31T08:34:13.474714Z",
       "sourceDataStatus": "stale",
-      "cohortCutoffExclusive": "2026-12-28",
+      "cohortCutoffExclusive": "2026-12-30",
       "eligibleForEvaluation": {
         "season": 2026,
-        "completedMatches": 170,
+        "completedMatches": 173,
         "matchedXg": 80,
-        "missingXg": 90,
+        "missingXg": 93,
         "latestXgDate": "2026-10-25",
-        "latestResultDate": "2026-12-27",
-        "dataAgeDays": 65,
+        "latestResultDate": "2026-12-29",
+        "dataAgeDays": 67,
         "incomplete": true
       }
     },
@@ -1138,10 +1138,10 @@
         },
         {
           "season": 2026,
-          "rows": 170,
-          "sha256": "2125c884226e88408e7c1f8f7878bcf44c5ce3dfc7575193ba151ec881f0e336",
-          "shotsRows": 170,
-          "xgRows": 170,
+          "rows": 180,
+          "sha256": "7e6f8debef4dd8bd4b368e81e485e163b89f7b40ad316f304a11df77395e8236",
+          "shotsRows": 180,
+          "xgRows": 180,
           "invalidStatisticsRows": 0,
           "source": "https://www.football-data.co.uk/mmz4281/2627/E0.csv"
         }
@@ -1150,7 +1150,7 @@
       "join": {
         "source": "Validated Understat match observations",
         "providerMixing": false,
-        "referenceMatches": 4350,
+        "referenceMatches": 4360,
         "archiveMatches": 2740,
         "matched": 2740,
         "unmatchedArchiveMatches": 0,
@@ -1223,9 +1223,9 @@
             "scoreConflicts": 0
           },
           "2026": {
-            "referenceMatches": 170,
+            "referenceMatches": 180,
             "matched": 80,
-            "missing": 90,
+            "missing": 100,
             "scoreConflicts": 0
           }
         },
@@ -1235,9 +1235,9 @@
       "xgSource": {
         "schemaVersion": 1,
         "normalizedMatchesSha256": "4fc439e87c145c44bd0d970c8ccb2339be91b0a64d360285c3716097d0254153",
-        "preparedAt": "2026-12-29T07:41:57.466828+00:00",
+        "preparedAt": "2026-12-31T20:14:09.800154+00:00",
         "sourceUrl": "https://raw.githubusercontent.com/FoXsYsOfficial1909/Footpredict/xg-data-reports/datasets/4fc439e87c145c44bd0d970c8ccb2339be91b0a64d360285c3716097d0254153.json",
-        "sourceReportSha256": "af47079c93add61bd39df872abbb6efed571b4420e62f9d612ac22e3384a5d68",
+        "sourceReportSha256": "78ca1e888e5dbd4be39bbac70c529eaa4b756639391cd96e89129cc402cae6cb",
         "acceptedSource": {
           "schemaVersion": 1,
           "status": "success",
@@ -1328,14 +1328,14 @@
         },
         "sourceFreshness": {
           "sourceStatus": "stale",
-          "sourceCheckedAt": "2026-12-28T08:49:33.599317Z",
+          "sourceCheckedAt": "2026-12-31T08:34:13.474714Z",
           "lastAcceptedAt": "2026-11-06T04:05:14.787131Z",
           "dataLastMatchDate": "2026-10-25",
-          "dataAgeDays": 65,
+          "dataAgeDays": 67,
           "season": 2026,
-          "completedMatches": 170,
+          "completedMatches": 180,
           "matchedXg": 80,
-          "missingXg": 90,
+          "missingXg": 100,
           "status": "stale"
         },
         "referenceSources": [
@@ -1564,10 +1564,10 @@
             "division": "E0",
             "league": "PL",
             "url": "https://www.football-data.co.uk/mmz4281/2627/E0.csv",
-            "sha256": "2125c884226e88408e7c1f8f7878bcf44c5ce3dfc7575193ba151ec881f0e336",
-            "rows": 170,
+            "sha256": "7e6f8debef4dd8bd4b368e81e485e163b89f7b40ad316f304a11df77395e8236",
+            "rows": 180,
             "first_date": "2026-08-21",
-            "last_date": "2026-12-27",
+            "last_date": "2026-12-30",
             "used_columns": [
               "Div",
               "Date",
@@ -1583,7 +1583,7 @@
         "join": {
           "source": "Validated Understat match observations",
           "providerMixing": false,
-          "referenceMatches": 4350,
+          "referenceMatches": 4360,
           "archiveMatches": 2740,
           "matched": 2740,
           "unmatchedArchiveMatches": 0,
@@ -1656,9 +1656,9 @@
               "scoreConflicts": 0
             },
             "2026": {
-              "referenceMatches": 170,
+              "referenceMatches": 180,
               "matched": 80,
-              "missing": 90,
+              "missing": 100,
               "scoreConflicts": 0
             }
           },
@@ -1666,9 +1666,9 @@
           "excludedNearDateCandidates": []
         },
         "promotedToDefault": false,
-        "referenceSnapshotSha256": "05e4525cf31147b3d11f7659e13b2534289c68a183ab79a09696028be6db8978",
-        "referenceSnapshotUncompressedSha256": "679dfa64454a0d98d4c7ae3986563e1a14cb3fb218540f67b66fde58b8b20c0c",
-        "referenceSnapshotRows": 4350
+        "referenceSnapshotSha256": "8da18c7b7c01d93644123501820b1d970084fdf0cd34b9a8a24a9043baa2aadf",
+        "referenceSnapshotUncompressedSha256": "ccc3294229b89547a4478651c4f339a5851bf814c908e93bad3a0ff9d2aec251",
+        "referenceSnapshotRows": 4360
       }
     },
     "promotedToDefault": false,
@@ -1781,19 +1781,19 @@
       }
     },
     "recentMonitoring": {
-      "commonMatches": 159,
-      "targets": 170,
+      "commonMatches": 162,
+      "targets": 173,
       "metrics": {
         "baseline": {
-          "n": 159,
-          "brier": 0.6201867929243315,
-          "logloss": 1.0306028373373213,
-          "accuracy": 0.48427672955974843
+          "n": 162,
+          "brier": 0.6230198967195948,
+          "logloss": 1.034506292447069,
+          "accuracy": 0.47530864197530864
         }
       },
       "errorAnalysis": {
-        "commonMatches": 159,
-        "incorrectTopOutcomes": 82,
+        "commonMatches": 162,
+        "incorrectTopOutcomes": 85,
         "confusionMatrix": {
           "labels": [
             "home",
@@ -1806,7 +1806,7 @@
             [
               58,
               34,
-              25
+              26
             ],
             [
               0,
@@ -1815,7 +1815,7 @@
             ],
             [
               9,
-              14,
+              16,
               19
             ]
           ]
@@ -1886,19 +1886,19 @@
       }
     },
     "cacheStats": {
-      "hits": 2820,
-      "misses": 10,
+      "hits": 2830,
+      "misses": 3,
       "corrupt": 0,
-      "fits": 2
+      "fits": 1
     },
-    "durationSeconds": 7.688812585000001,
+    "durationSeconds": 8.416929495999995,
     "repository": "FoXsYsOfficial1909/Footpredict",
-    "runId": "52474926176",
+    "runId": "53031485027",
     "runAttempt": "1",
     "sourceCommit": "e4469d0994817436814f68781d2d789b0b6326c1",
-    "runUrl": "https://github.com/FoXsYsOfficial1909/Footpredict/actions/runs/52474926176",
-    "artifactsUrl": "https://github.com/FoXsYsOfficial1909/Footpredict/actions/runs/52474926176#artifacts",
-    "reportSha256": "d773e172c91240b26c9f7c35f4e5aadaf390407c9e4e4f1b0adfa927e59413f6",
-    "reportUrl": "https://raw.githubusercontent.com/FoXsYsOfficial1909/Footpredict/experiment-reports/reports/d773e172c91240b26c9f7c35f4e5aadaf390407c9e4e4f1b0adfa927e59413f6.json"
+    "runUrl": "https://github.com/FoXsYsOfficial1909/Footpredict/actions/runs/53031485027",
+    "artifactsUrl": "https://github.com/FoXsYsOfficial1909/Footpredict/actions/runs/53031485027#artifacts",
+    "reportSha256": "a883e0f9461f290613dade65cead491cb793e8d6f0a0b01c0a3d09583bbc6513",
+    "reportUrl": "https://raw.githubusercontent.com/FoXsYsOfficial1909/Footpredict/experiment-reports/reports/a883e0f9461f290613dade65cead491cb793e8d6f0a0b01c0a3d09583bbc6513.json"
   }
 }
