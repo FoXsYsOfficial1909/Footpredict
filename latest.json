@@ -5,149 +5,149 @@
     "protocol": "nightly-fixed-settings-1",
     "status": "success",
     "asOf": "2026-12-31",
-    "generatedAt": "2026-12-31T07:22:03.690164+00:00",
+    "generatedAt": "2026-12-31T20:13:43.832956+00:00",
     "trainingCutoffExclusive": "2026-12-30",
-    "latestTrainingMatch": "2026-12-27",
-    "trainingMatches": 4350,
-    "poissonTrainingMatches": 1116,
-    "modelVersion": "ensemble-candidate-2026-12-31-5cc865627c17",
-    "modelSha256": "10186e0fda98a75249c3a3b7510fc19655b3248a1bb2fe57f82efa3f2d6dc608",
-    "dataSha256": "372dbead1cc770a0b9dc9ddb7683e0c8cde56e901810dd3628376c75b5587c24",
+    "latestTrainingMatch": "2026-12-29",
+    "trainingMatches": 4353,
+    "poissonTrainingMatches": 1119,
+    "modelVersion": "ensemble-candidate-2026-12-31-87b8b72114b1",
+    "modelSha256": "6eaa699dfa8e3b7b01e0f4b44a7ab4b4dda703d1135d46ca319258514a98357e",
+    "dataSha256": "ee8f934744e0e673848e706a8e5a1edda58305d08ef4c7a49921bcfdc18bc6d0",
     "settingsSha256": "bdc6f29f3ab8db55cbdcd861fee4cd280103b18c5dcf231a96575decff8b96cd",
     "codeSha256": "934eeebbabd2b60effb47d65859b1b2adbb16fcfa2c036730ec51cc21390ed37",
     "evaluation": {
       "kind": "rolling_historical_procedure",
       "requestedMatches": 120,
-      "targets": 120,
-      "commonMatches": 120,
+      "targets": 123,
+      "commonMatches": 123,
       "excludedFromAll": 0,
       "from": "2026-10-10",
-      "to": "2026-12-27",
+      "to": "2026-12-29",
       "metrics": {
         "candidate": {
-          "n": 120,
-          "brier": 0.6120208056820674,
-          "logloss": 1.0170662452187893,
-          "accuracy": 0.48333333333333334
+          "n": 123,
+          "brier": 0.6174870283312907,
+          "logloss": 1.024743834560279,
+          "accuracy": 0.4715447154471545
         },
         "v1": {
-          "n": 120,
-          "brier": 0.6302974340300902,
-          "logloss": 1.0455866200246873,
-          "accuracy": 0.4666666666666667
+          "n": 123,
+          "brier": 0.6358273770516641,
+          "logloss": 1.0540501140584544,
+          "accuracy": 0.45528455284552843
         },
         "base": {
-          "n": 120,
-          "brier": 0.6541522689905519,
-          "logloss": 1.0806576563925767,
-          "accuracy": 0.45
+          "n": 123,
+          "brier": 0.6568599059503848,
+          "logloss": 1.0844727057834327,
+          "accuracy": 0.43902439024390244
         }
       },
-      "poissonFitSeconds": 0.1289909939999987
+      "poissonFitSeconds": 0.07596753400000011
     },
-    "durationSeconds": 0.6756732229999969,
+    "durationSeconds": 0.411965103,
     "promotedToDefault": false,
     "prospectiveValidationRequired": true,
-    "computeSeconds": 0.574372437000001,
+    "computeSeconds": 0.35467086400000625,
     "timings": {
-      "referencePreparationSeconds": 0.4170522910000045,
-      "historicalValidationSeconds": 0.14192847099999994,
-      "finalFitSeconds": 0.004263037000001191,
-      "dataLoadSeconds": 0.10127880599999628
+      "referencePreparationSeconds": 0.26140434500000254,
+      "historicalValidationSeconds": 0.08384680099999997,
+      "finalFitSeconds": 0.0029264910000037503,
+      "dataLoadSeconds": 0.057284604999999544
     },
-    "trainingFingerprint": "d07b08a4d19def6db7ac0e9e041d7b4612d8a8d4fff90500d6f8f1aab89abbe7",
+    "trainingFingerprint": "5ea1f0055ed8c839250875d85ceb50270411d90638a3a738012a92ef4eac2477",
     "repository": "FoXsYsOfficial1909/Footpredict",
-    "runId": "52922732038",
+    "runId": "53031397466",
     "runAttempt": "1",
     "sourceCommit": "e4469d0994817436814f68781d2d789b0b6326c1",
-    "runUrl": "https://github.com/FoXsYsOfficial1909/Footpredict/actions/runs/52922732038",
-    "artifactsUrl": "https://github.com/FoXsYsOfficial1909/Footpredict/actions/runs/52922732038#artifacts",
-    "modelUrl": "https://raw.githubusercontent.com/FoXsYsOfficial1909/Footpredict/training-reports/models/10186e0fda98a75249c3a3b7510fc19655b3248a1bb2fe57f82efa3f2d6dc608.json"
+    "runUrl": "https://github.com/FoXsYsOfficial1909/Footpredict/actions/runs/53031397466",
+    "artifactsUrl": "https://github.com/FoXsYsOfficial1909/Footpredict/actions/runs/53031397466#artifacts",
+    "modelUrl": "https://raw.githubusercontent.com/FoXsYsOfficial1909/Footpredict/training-reports/models/6eaa699dfa8e3b7b01e0f4b44a7ab4b4dda703d1135d46ca319258514a98357e.json"
   },
   "latestSuccessful": {
     "schemaVersion": 1,
     "protocol": "nightly-fixed-settings-1",
     "status": "success",
     "asOf": "2026-12-31",
-    "generatedAt": "2026-12-31T07:22:03.690164+00:00",
+    "generatedAt": "2026-12-31T20:13:43.832956+00:00",
     "trainingCutoffExclusive": "2026-12-30",
-    "latestTrainingMatch": "2026-12-27",
-    "trainingMatches": 4350,
-    "poissonTrainingMatches": 1116,
-    "modelVersion": "ensemble-candidate-2026-12-31-5cc865627c17",
-    "modelSha256": "10186e0fda98a75249c3a3b7510fc19655b3248a1bb2fe57f82efa3f2d6dc608",
-    "dataSha256": "372dbead1cc770a0b9dc9ddb7683e0c8cde56e901810dd3628376c75b5587c24",
+    "latestTrainingMatch": "2026-12-29",
+    "trainingMatches": 4353,
+    "poissonTrainingMatches": 1119,
+    "modelVersion": "ensemble-candidate-2026-12-31-87b8b72114b1",
+    "modelSha256": "6eaa699dfa8e3b7b01e0f4b44a7ab4b4dda703d1135d46ca319258514a98357e",
+    "dataSha256": "ee8f934744e0e673848e706a8e5a1edda58305d08ef4c7a49921bcfdc18bc6d0",
     "settingsSha256": "bdc6f29f3ab8db55cbdcd861fee4cd280103b18c5dcf231a96575decff8b96cd",
     "codeSha256": "934eeebbabd2b60effb47d65859b1b2adbb16fcfa2c036730ec51cc21390ed37",
     "evaluation": {
       "kind": "rolling_historical_procedure",
       "requestedMatches": 120,
-      "targets": 120,
-      "commonMatches": 120,
+      "targets": 123,
+      "commonMatches": 123,
       "excludedFromAll": 0,
       "from": "2026-10-10",
-      "to": "2026-12-27",
+      "to": "2026-12-29",
       "metrics": {
         "candidate": {
-          "n": 120,
-          "brier": 0.6120208056820674,
-          "logloss": 1.0170662452187893,
-          "accuracy": 0.48333333333333334
+          "n": 123,
+          "brier": 0.6174870283312907,
+          "logloss": 1.024743834560279,
+          "accuracy": 0.4715447154471545
         },
         "v1": {
-          "n": 120,
-          "brier": 0.6302974340300902,
-          "logloss": 1.0455866200246873,
-          "accuracy": 0.4666666666666667
+          "n": 123,
+          "brier": 0.6358273770516641,
+          "logloss": 1.0540501140584544,
+          "accuracy": 0.45528455284552843
         },
         "base": {
-          "n": 120,
-          "brier": 0.6541522689905519,
-          "logloss": 1.0806576563925767,
-          "accuracy": 0.45
+          "n": 123,
+          "brier": 0.6568599059503848,
+          "logloss": 1.0844727057834327,
+          "accuracy": 0.43902439024390244
         }
       },
-      "poissonFitSeconds": 0.1289909939999987
+      "poissonFitSeconds": 0.07596753400000011
     },
-    "durationSeconds": 0.6756732229999969,
+    "durationSeconds": 0.411965103,
     "promotedToDefault": false,
     "prospectiveValidationRequired": true,
-    "computeSeconds": 0.574372437000001,
+    "computeSeconds": 0.35467086400000625,
     "timings": {
-      "referencePreparationSeconds": 0.4170522910000045,
-      "historicalValidationSeconds": 0.14192847099999994,
-      "finalFitSeconds": 0.004263037000001191,
-      "dataLoadSeconds": 0.10127880599999628
+      "referencePreparationSeconds": 0.26140434500000254,
+      "historicalValidationSeconds": 0.08384680099999997,
+      "finalFitSeconds": 0.0029264910000037503,
+      "dataLoadSeconds": 0.057284604999999544
     },
-    "trainingFingerprint": "d07b08a4d19def6db7ac0e9e041d7b4612d8a8d4fff90500d6f8f1aab89abbe7",
+    "trainingFingerprint": "5ea1f0055ed8c839250875d85ceb50270411d90638a3a738012a92ef4eac2477",
     "repository": "FoXsYsOfficial1909/Footpredict",
-    "runId": "52922732038",
+    "runId": "53031397466",
     "runAttempt": "1",
     "sourceCommit": "e4469d0994817436814f68781d2d789b0b6326c1",
-    "runUrl": "https://github.com/FoXsYsOfficial1909/Footpredict/actions/runs/52922732038",
-    "artifactsUrl": "https://github.com/FoXsYsOfficial1909/Footpredict/actions/runs/52922732038#artifacts",
-    "modelUrl": "https://raw.githubusercontent.com/FoXsYsOfficial1909/Footpredict/training-reports/models/10186e0fda98a75249c3a3b7510fc19655b3248a1bb2fe57f82efa3f2d6dc608.json"
+    "runUrl": "https://github.com/FoXsYsOfficial1909/Footpredict/actions/runs/53031397466",
+    "artifactsUrl": "https://github.com/FoXsYsOfficial1909/Footpredict/actions/runs/53031397466#artifacts",
+    "modelUrl": "https://raw.githubusercontent.com/FoXsYsOfficial1909/Footpredict/training-reports/models/6eaa699dfa8e3b7b01e0f4b44a7ab4b4dda703d1135d46ca319258514a98357e.json"
   },
   "latestCheck": {
     "schemaVersion": 1,
     "protocol": "continuous-training-1",
-    "checkedAt": "2026-12-31T07:22:02.010833+00:00",
+    "checkedAt": "2026-12-31T20:13:42.423095+00:00",
     "asOf": "2026-12-31",
     "league": "PL",
     "division": "E0",
     "method": "goals",
     "promotedToDefault": false,
-    "trainingFingerprint": "d07b08a4d19def6db7ac0e9e041d7b4612d8a8d4fff90500d6f8f1aab89abbe7",
-    "inputMatches": 4350,
+    "trainingFingerprint": "5ea1f0055ed8c839250875d85ceb50270411d90638a3a738012a92ef4eac2477",
+    "inputMatches": 4353,
     "trainingCutoffExclusive": "2026-12-30",
-    "latestInputMatch": "2026-12-27",
+    "latestInputMatch": "2026-12-29",
     "status": "trained",
-    "modelSha256": "10186e0fda98a75249c3a3b7510fc19655b3248a1bb2fe57f82efa3f2d6dc608",
+    "modelSha256": "6eaa699dfa8e3b7b01e0f4b44a7ab4b4dda703d1135d46ca319258514a98357e",
     "reason": "inputs_settings_code_or_daily_cutoff_changed",
     "repository": "FoXsYsOfficial1909/Footpredict",
-    "runId": "52922732038",
+    "runId": "53031397466",
     "runAttempt": "1",
     "sourceCommit": "e4469d0994817436814f68781d2d789b0b6326c1",
-    "runUrl": "https://github.com/FoXsYsOfficial1909/Footpredict/actions/runs/52922732038"
+    "runUrl": "https://github.com/FoXsYsOfficial1909/Footpredict/actions/runs/53031397466"
   }
 }
