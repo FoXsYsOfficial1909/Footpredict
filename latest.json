@@ -5,14 +5,14 @@
     "schemaVersion": 1,
     "protocol": "corner-candidate-1",
     "status": "success",
-    "asOf": "2026-12-30",
-    "trainingCutoffExclusive": "2026-12-29",
+    "asOf": "2026-12-31",
+    "trainingCutoffExclusive": "2026-12-30",
     "latestTrainingMatch": "2026-12-27",
     "trainingMatches": 4350,
     "pairedCornerMatches": 4350,
-    "modelTrainingMatches": 1122,
-    "modelVersion": "corners-league-2026-12-30-1b243909cfa7",
-    "modelSha256": "c1ea130bab0a074726f58116250aaf3c2dba1ff462d957c2343e19ab36ed6065",
+    "modelTrainingMatches": 1116,
+    "modelVersion": "corners-league-2026-12-31-f03fe4dc7e1d",
+    "modelSha256": "33583399ab57dfb4a9973299c0eef67e9673c8e1bda65980c369b68fc2dded7d",
     "settings": {
       "id": "empirical-league",
       "family": "empirical",
@@ -388,7 +388,7 @@
         "challenger": {
           "n": 120,
           "brier": 0.23351593944261906,
-          "logloss": 0.6595961447440937,
+          "logloss": 0.6595961447440938,
           "accuracy": 0.6222222222222222,
           "meanAbsoluteError": 2.5562789143781584,
           "predictiveIntervalCoverage": 0.8083333333333333,
@@ -403,7 +403,7 @@
             "9.5": {
               "n": 120,
               "brier": 0.24861620445148389,
-              "logloss": 0.690384071014634,
+              "logloss": 0.6903840710146341,
               "accuracy": 0.5416666666666666
             },
             "10.5": {
@@ -417,7 +417,7 @@
         "baseline": {
           "n": 120,
           "brier": 0.23351593944261906,
-          "logloss": 0.6595961447440937,
+          "logloss": 0.6595961447440938,
           "accuracy": 0.6222222222222222,
           "meanAbsoluteError": 2.5562789143781584,
           "predictiveIntervalCoverage": 0.8083333333333333,
@@ -432,7 +432,7 @@
             "9.5": {
               "n": 120,
               "brier": 0.24861620445148389,
-              "logloss": 0.690384071014634,
+              "logloss": 0.6903840710146341,
               "accuracy": 0.5416666666666666
             },
             "10.5": {
@@ -687,7 +687,7 @@
         "not_used": "Target-match statistics and future corner counts never enter their own prediction."
       }
     ],
-    "durationSeconds": 1.387535462999999,
+    "durationSeconds": 1.4437820160000001,
     "promotedToDefault": false,
     "prospectiveValidationRequired": true,
     "limitations": [
@@ -697,28 +697,28 @@
       "Target and immediately preceding calendar-day observations are excluded.",
       "Weather, injuries, actual lineups and unverified workload are not numeric corner predictors."
     ],
-    "computeSeconds": 0.06945067699999896,
-    "generatedAt": "2026-12-30T07:20:58.080002+00:00",
+    "computeSeconds": 0.0964636890000179,
+    "generatedAt": "2026-12-31T07:25:42.133658+00:00",
     "repository": "FoXsYsOfficial1909/Footpredict",
-    "runId": "52702129121",
+    "runId": "52923273281",
     "runAttempt": "1",
     "sourceCommit": "e4469d0994817436814f68781d2d789b0b6326c1",
-    "runUrl": "https://github.com/FoXsYsOfficial1909/Footpredict/actions/runs/52702129121",
-    "artifactsUrl": "https://github.com/FoXsYsOfficial1909/Footpredict/actions/runs/52702129121#artifacts",
-    "modelUrl": "https://raw.githubusercontent.com/FoXsYsOfficial1909/Footpredict/corner-reports/models/c1ea130bab0a074726f58116250aaf3c2dba1ff462d957c2343e19ab36ed6065.json"
+    "runUrl": "https://github.com/FoXsYsOfficial1909/Footpredict/actions/runs/52923273281",
+    "artifactsUrl": "https://github.com/FoXsYsOfficial1909/Footpredict/actions/runs/52923273281#artifacts",
+    "modelUrl": "https://raw.githubusercontent.com/FoXsYsOfficial1909/Footpredict/corner-reports/models/33583399ab57dfb4a9973299c0eef67e9673c8e1bda65980c369b68fc2dded7d.json"
   },
   "latestSuccessful": {
     "schemaVersion": 1,
     "protocol": "corner-candidate-1",
     "status": "success",
-    "asOf": "2026-12-30",
-    "trainingCutoffExclusive": "2026-12-29",
+    "asOf": "2026-12-31",
+    "trainingCutoffExclusive": "2026-12-30",
     "latestTrainingMatch": "2026-12-27",
     "trainingMatches": 4350,
     "pairedCornerMatches": 4350,
-    "modelTrainingMatches": 1122,
-    "modelVersion": "corners-league-2026-12-30-1b243909cfa7",
-    "modelSha256": "c1ea130bab0a074726f58116250aaf3c2dba1ff462d957c2343e19ab36ed6065",
+    "modelTrainingMatches": 1116,
+    "modelVersion": "corners-league-2026-12-31-f03fe4dc7e1d",
+    "modelSha256": "33583399ab57dfb4a9973299c0eef67e9673c8e1bda65980c369b68fc2dded7d",
     "settings": {
       "id": "empirical-league",
       "family": "empirical",
@@ -1094,7 +1094,7 @@
         "challenger": {
           "n": 120,
           "brier": 0.23351593944261906,
-          "logloss": 0.6595961447440937,
+          "logloss": 0.6595961447440938,
           "accuracy": 0.6222222222222222,
           "meanAbsoluteError": 2.5562789143781584,
           "predictiveIntervalCoverage": 0.8083333333333333,
@@ -1109,7 +1109,7 @@
             "9.5": {
               "n": 120,
               "brier": 0.24861620445148389,
-              "logloss": 0.690384071014634,
+              "logloss": 0.6903840710146341,
               "accuracy": 0.5416666666666666
             },
             "10.5": {
@@ -1123,7 +1123,7 @@
         "baseline": {
           "n": 120,
           "brier": 0.23351593944261906,
-          "logloss": 0.6595961447440937,
+          "logloss": 0.6595961447440938,
           "accuracy": 0.6222222222222222,
           "meanAbsoluteError": 2.5562789143781584,
           "predictiveIntervalCoverage": 0.8083333333333333,
@@ -1138,7 +1138,7 @@
             "9.5": {
               "n": 120,
               "brier": 0.24861620445148389,
-              "logloss": 0.690384071014634,
+              "logloss": 0.6903840710146341,
               "accuracy": 0.5416666666666666
             },
             "10.5": {
@@ -1393,7 +1393,7 @@
         "not_used": "Target-match statistics and future corner counts never enter their own prediction."
       }
     ],
-    "durationSeconds": 1.387535462999999,
+    "durationSeconds": 1.4437820160000001,
     "promotedToDefault": false,
     "prospectiveValidationRequired": true,
     "limitations": [
@@ -1403,14 +1403,14 @@
       "Target and immediately preceding calendar-day observations are excluded.",
       "Weather, injuries, actual lineups and unverified workload are not numeric corner predictors."
     ],
-    "computeSeconds": 0.06945067699999896,
-    "generatedAt": "2026-12-30T07:20:58.080002+00:00",
+    "computeSeconds": 0.0964636890000179,
+    "generatedAt": "2026-12-31T07:25:42.133658+00:00",
     "repository": "FoXsYsOfficial1909/Footpredict",
-    "runId": "52702129121",
+    "runId": "52923273281",
     "runAttempt": "1",
     "sourceCommit": "e4469d0994817436814f68781d2d789b0b6326c1",
-    "runUrl": "https://github.com/FoXsYsOfficial1909/Footpredict/actions/runs/52702129121",
-    "artifactsUrl": "https://github.com/FoXsYsOfficial1909/Footpredict/actions/runs/52702129121#artifacts",
-    "modelUrl": "https://raw.githubusercontent.com/FoXsYsOfficial1909/Footpredict/corner-reports/models/c1ea130bab0a074726f58116250aaf3c2dba1ff462d957c2343e19ab36ed6065.json"
+    "runUrl": "https://github.com/FoXsYsOfficial1909/Footpredict/actions/runs/52923273281",
+    "artifactsUrl": "https://github.com/FoXsYsOfficial1909/Footpredict/actions/runs/52923273281#artifacts",
+    "modelUrl": "https://raw.githubusercontent.com/FoXsYsOfficial1909/Footpredict/corner-reports/models/33583399ab57dfb4a9973299c0eef67e9673c8e1bda65980c369b68fc2dded7d.json"
   }
 }
