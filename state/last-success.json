@@ -1,18 +1,18 @@
 {
   "schemaVersion": 1,
-  "inputFingerprint": "8eb28a329d7c897872175309e1bb8d66565d174b131bc4d44ba2d6bbb14b6604",
-  "reportSha256": "a883e0f9461f290613dade65cead491cb793e8d6f0a0b01c0a3d09583bbc6513",
+  "inputFingerprint": "8faf64dc6741a14152fd36bc9b3b0134817757c771f25da9dcda554871bc8857",
+  "reportSha256": "d32a5959df93aae3e75ea6a7f010ebf67624f8b822cb91a44e59ad9ade53e337",
   "report": {
     "schemaVersion": 1,
     "protocol": "automatic-experiments-1",
     "status": "success",
-    "generatedAt": "2026-12-31T20:14:10.186820+00:00",
-    "evaluatedAt": "2026-12-31T20:14:10.186820+00:00",
-    "inputFingerprint": "8eb28a329d7c897872175309e1bb8d66565d174b131bc4d44ba2d6bbb14b6604",
-    "dataSha256": "1840c2ab3c86b10886b3c44c6bea5dabf3e2c83fa3c81c12e9f22f96d2e6bce3",
+    "generatedAt": "2027-01-01T07:39:46.550557+00:00",
+    "evaluatedAt": "2027-01-01T07:39:46.550557+00:00",
+    "inputFingerprint": "8faf64dc6741a14152fd36bc9b3b0134817757c771f25da9dcda554871bc8857",
+    "dataSha256": "95913e5a9bd6d34cd498b95857de251b97372f17671c5aca5fd4cc603e81e63b",
     "planSha256": "3f419f00e4084dda224fad419f4add21afe151dee14cdcbeff0c50fc3a42fd78",
     "codeSha256": "a7afbee42a7e473e079d7f7e17b6a151d9b158e004c7b622a49c4be049e32914",
-    "evaluationCutoffExclusive": "2026-12-30",
+    "evaluationCutoffExclusive": "2026-12-31",
     "selection": {
       "baseline": {
         "n": 736,
@@ -57,7 +57,7 @@
         }
       ],
       "chosen": null,
-      "inputFingerprint": "8eb28a329d7c897872175309e1bb8d66565d174b131bc4d44ba2d6bbb14b6604",
+      "inputFingerprint": "8faf64dc6741a14152fd36bc9b3b0134817757c771f25da9dcda554871bc8857",
       "planSha256": "3f419f00e4084dda224fad419f4add21afe151dee14cdcbeff0c50fc3a42fd78",
       "codeSha256": "a7afbee42a7e473e079d7f7e17b6a151d9b158e004c7b622a49c4be049e32914",
       "auditComputedAfterSelection": true
@@ -69,20 +69,20 @@
       "missingXg": 100,
       "latestXgDate": "2026-10-25",
       "latestResultDate": "2026-12-30",
-      "dataAgeDays": 67,
+      "dataAgeDays": 68,
       "incomplete": true,
       "sourceStatus": "stale",
       "sourceCheckedAt": "2026-12-31T08:34:13.474714Z",
       "sourceDataStatus": "stale",
-      "cohortCutoffExclusive": "2026-12-30",
+      "cohortCutoffExclusive": "2026-12-31",
       "eligibleForEvaluation": {
         "season": 2026,
-        "completedMatches": 173,
+        "completedMatches": 180,
         "matchedXg": 80,
-        "missingXg": 93,
+        "missingXg": 100,
         "latestXgDate": "2026-10-25",
-        "latestResultDate": "2026-12-29",
-        "dataAgeDays": 67,
+        "latestResultDate": "2026-12-30",
+        "dataAgeDays": 68,
         "incomplete": true
       }
     },
@@ -286,7 +286,7 @@
       "xgSource": {
         "schemaVersion": 1,
         "normalizedMatchesSha256": "4fc439e87c145c44bd0d970c8ccb2339be91b0a64d360285c3716097d0254153",
-        "preparedAt": "2026-12-31T20:14:09.800154+00:00",
+        "preparedAt": "2027-01-01T07:39:46.101209+00:00",
         "sourceUrl": "https://raw.githubusercontent.com/FoXsYsOfficial1909/Footpredict/xg-data-reports/datasets/4fc439e87c145c44bd0d970c8ccb2339be91b0a64d360285c3716097d0254153.json",
         "sourceReportSha256": "78ca1e888e5dbd4be39bbac70c529eaa4b756639391cd96e89129cc402cae6cb",
         "acceptedSource": {
@@ -382,7 +382,7 @@
           "sourceCheckedAt": "2026-12-31T08:34:13.474714Z",
           "lastAcceptedAt": "2026-11-06T04:05:14.787131Z",
           "dataLastMatchDate": "2026-10-25",
-          "dataAgeDays": 67,
+          "dataAgeDays": 68,
           "season": 2026,
           "completedMatches": 180,
           "matchedXg": 80,
@@ -832,19 +832,19 @@
       }
     },
     "recentMonitoring": {
-      "commonMatches": 162,
-      "targets": 173,
+      "commonMatches": 169,
+      "targets": 180,
       "metrics": {
         "baseline": {
-          "n": 162,
-          "brier": 0.6230198967195948,
-          "logloss": 1.034506292447069,
-          "accuracy": 0.47530864197530864
+          "n": 169,
+          "brier": 0.6164370609625431,
+          "logloss": 1.025450728731966,
+          "accuracy": 0.48520710059171596
         }
       },
       "errorAnalysis": {
-        "commonMatches": 162,
-        "incorrectTopOutcomes": 85,
+        "commonMatches": 169,
+        "incorrectTopOutcomes": 87,
         "confusionMatrix": {
           "labels": [
             "home",
@@ -855,9 +855,9 @@
           "columns": "actual",
           "counts": [
             [
-              58,
-              34,
-              26
+              59,
+              35,
+              27
             ],
             [
               0,
@@ -867,7 +867,7 @@
             [
               9,
               16,
-              19
+              23
             ]
           ]
         },
@@ -937,11 +937,11 @@
       }
     },
     "cacheStats": {
-      "hits": 2830,
-      "misses": 3,
+      "hits": 2833,
+      "misses": 7,
       "corrupt": 0,
       "fits": 1
     },
-    "durationSeconds": 8.416929495999995
+    "durationSeconds": 10.578404505000002
   }
 }
