@@ -10719,6 +10719,15 @@
         "away": 4
       },
       "actual": 2
+    },
+    "560724": {
+      "status": "settled",
+      "checkedAt": "2027-01-02T03:07:32.247Z",
+      "score": {
+        "home": 3,
+        "away": 1
+      },
+      "actual": 0
     }
   },
   "training": {
